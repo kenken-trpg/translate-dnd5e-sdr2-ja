@@ -1,0 +1,3787 @@
+{
+  "label": "クラス",
+  "mapping": {
+    "activities": {
+      "path": "system.activities",
+      "converter": "activities"
+    },
+    "effects": {
+      "path": "effects",
+      "converter": "mergeEffects"
+    },
+    "advancement": {
+      "path": "system.advancement",
+      "converter": "advancementById"
+    }
+  },
+  "folders": {
+    "Barbarian": "［仮］Barbarian",
+    "Bard": "［仮］Bard",
+    "Champion": "［仮］Champion",
+    "Circle of Land": "［仮］Circle of Land",
+    "Class Features": "［仮］Class Features",
+    "Cleric": "［仮］Cleric",
+    "Draconic Sorcery": "［仮］Draconic Sorcery",
+    "Druid": "［仮］Druid",
+    "Eldritch Invocation Options": "［仮］Eldritch Invocation Options",
+    "Evoker": "［仮］Evoker",
+    "Fiend Patron": "［仮］Fiend Patron",
+    "Fighter": "［仮］Fighter",
+    "Hunter": "［仮］Hunter",
+    "Life Domain": "［仮］Life Domain",
+    "Lore": "［仮］Lore",
+    "Metamagic Options": "［仮］Metamagic Options",
+    "Monk": "［仮］Monk",
+    "Oath of Devotion": "［仮］Oath of Devotion",
+    "Paladin": "［仮］Paladin",
+    "Path of the Berserker": "［仮］Path of the Berserker",
+    "Ranger": "［仮］Ranger",
+    "Rogue": "［仮］Rogue",
+    "Sorcerer": "［仮］Sorcerer",
+    "Subclass Features": "［仮］Subclass Features",
+    "Thief": "［仮］Thief",
+    "Warlock": "［仮］Warlock",
+    "Warrior of the Open Hand": "［仮］Warrior of the Open Hand",
+    "Wizard": "［仮］Wizard"
+  },
+  "entries": {
+    "phbClcPotentSpel": {
+      "name": "［仮］Golpes benditos: Lanzamiento de conjuros potente",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @abilities.wis.mod]]</p>",
+      "activities": {
+        "2ADklkzUUW3aAeOt": {
+          "name": "［仮］Daño"
+        }
+      }
+    },
+    "phbDivineOrderPr": {
+      "name": "［仮］Orden divina: Protector",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "Mvzn4plDBs9fDfph": {
+          "name": "［仮］Orden Divina: Protector"
+        }
+      }
+    },
+    "phbDivineOrderTh": {
+      "name": "［仮］Orden divina: Taumaturgo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj]{Lista de conjuros de clérigo}</p><p>[[lookup @abilities.wis.mod]]</p>",
+      "effects": {
+        "7fucT9vgkryEEoxI": {
+          "name": "［仮］Taumaturgo"
+        }
+      }
+    },
+    "phbDivineStrike0": {
+      "name": "［仮］Golpes benditos: Golpe divino",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbclcImprovedBl]{Golpes benditos mejorados}</p>",
+      "activities": {
+        "uYVz8MBW0EZ2X0zD": {
+          "name": "［仮］Golpe Divino Necrótico"
+        },
+        "MbCGfaQAeW2rzNWb": {
+          "name": "［仮］Golpe Divino Radiante"
+        }
+      }
+    },
+    "phbFuryPotentSpe": {
+      "name": "［仮］Furia elemental: Lanzamiento de conjuros potente",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @abilities.wis.mod]]</p>"
+    },
+    "phbFuryPrimalStr": {
+      "name": "［仮］Furia elemental: Golpe primordial",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 1d8 type=cold]]</p><p>[[/damage 1d8 type=fire]]</p><p>[[/damage 1d8 type=lightning]]</p><p>[[/damage 1d8 type=thunder]]</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbdrdImprovedEl]{Furia elemental mejorada}</p>",
+      "activities": {
+        "lHdiTksQmeJBFrf7": {
+          "name": "［仮］Golpe Primordial"
+        }
+      }
+    },
+    "phbPrimalOrderMa": {
+      "name": "［仮］Orden primordial: Mago",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.LhvuDQEyrCdg5EfU#cantrip]{lista de conjuros de druida}</p><p>[[lookup @abilities.wis.mod]]</p>",
+      "effects": {
+        "IqjrvuQ2ORv65hxB": {
+          "name": "［仮］Mago"
+        }
+      }
+    },
+    "phbPrimalOrderWa": {
+      "name": "［仮］Orden primordial: Guardián",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "j6MsESItx2TEvDju": {
+          "name": "［仮］Orden Primordial: Guardián"
+        }
+      }
+    },
+    "phbbrbBarbarian0": {
+      "name": "［仮］Bárbaro",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreataxe00]{Hacha a dos manos}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepHandaxe000]{Hacha de mano}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagExplorersPa]{Mochila de explorador}</p><p>[[/award 15GP]]</p><p>[[/award 75GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbbrbBarbarian0 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "JsGU20wwFmwSQ5He": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Hc3cNal60BVZjgi5": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "c07WAYE7J6zHt0yk": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "vbNdqiHqN2qTbnUw": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "MUU3y634K3edUdyL": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "YzgEeP9pAA0c3bbn": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "49KNhnvoZJduJaOI": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ALO7yStJ7IHDxOss": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Xl4k2CTxTMhAZbGt": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "JNtXQqEZhCUM1NLJ": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "5S7821U8Dtg9egZu": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "5hgfh1Zcyct9PXLy": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "zqXib0MKbaqrTTVR": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "YYXyPXHTKRgnPswF": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "SI7lbuRXd2YfXXEi": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "e5XIkDQYhqNDImgs": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "WlOoBbYeEoCTcD0t": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "vsCiTVHhgLseNJjr": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "WB74p7CaIJKZVoNK": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "n7u8pfM928PJ8Mkd": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "joUosIRgww6atx7N": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "llft9LHzCcVGZr1R": {
+          "title": "Subclase"
+        },
+        "yRMpy6l9CCzZfkmT": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "x68sQAjEcrIug4VO": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Q4crzEug7m7VK51P": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "HKfpwmpBxd4539HK": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "yj2VgvjKystoRCK6": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "oxhsE5PIGxe6mO4s": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "UJdrH9cjLqpQrLCz": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "WYkWGiSyjLN4WC4x": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "EUfvF7zVF9ooQGUg": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "6FTnn7DjW37STeW6": {
+          "title": "Furias"
+        },
+        "Ab9IuXTuVV9GY2s0": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbbrbBerserker0": {
+      "name": "［仮］Senda del berserker",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "F2EPRo00Nf6Ds8Lk": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "2AGvW4P2FHYxDTmU": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "HPirEn8oG5KFLosG": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "GouI4YrjO1nFz4uM": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbbrbBrutalStri": {
+      "name": "［仮］Golpe brutal",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/item Reckless Attack]]</p><p>[[lookup @scale.barbarian.brutal-strike]]</p><p>&amp;Reference[Opportunity Attacks]</p>",
+      "activities": {
+        "nN5gsB6AcSQ4uQPN": {
+          "name": "［仮］Golpe Brutal"
+        }
+      },
+      "effects": {
+        "bg9jWpPRIJ0Q2vPY": {
+          "name": "［仮］Agarrotado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbbrbDangerSens": {
+      "name": "［仮］Sentir el peligro",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated]</p>",
+      "effects": {
+        "lTOwmIJoE8GLm1oy": {
+          "name": "［仮］Sentido del Peligro",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated]</p>"
+        }
+      }
+    },
+    "phbbrbEpicBoon00": {
+      "name": "［仮］Dote épica",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p><p>@UUID[Compendium.dnd5e.feats24.Item.phbBoonofIrresis]{Don de ofensiva irresistible}</p>"
+    },
+    "phbbrbExtraAttac": {
+      "name": "［仮］Ataque adicional",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbbrbFastMoveme": {
+      "name": "［仮］Movimiento rápido",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "Ln2upWfCALSwthX1": {
+          "name": "［仮］Movimiento Rápido"
+        }
+      }
+    },
+    "phbbrbFeralInsti": {
+      "name": "［仮］Instinto feroz",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "CaV1VYMaVjjPceJs": {
+          "name": "［仮］Instinto Feroz"
+        }
+      }
+    },
+    "phbbrbFrenzy0000": {
+      "name": "［仮］Frenesí",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "myPBq8xozti108Mc": {
+          "name": "［仮］Daño"
+        }
+      }
+    },
+    "phbbrbImp2Brutal": {
+      "name": "［仮］Golpe brutal mejorado (2)",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbbrbImpBrutalS": {
+      "name": "［仮］Golpe brutal mejorado",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "I30qGlPDcyKwz65H": {
+          "name": "［仮］Golpe Tambaleante"
+        },
+        "UmRlsf4QWW98I4FS": {
+          "name": "［仮］Golpe Desgarrador"
+        }
+      },
+      "effects": {
+        "L9N4evZo1jt46dap": {
+          "name": "［仮］Tambaleado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "tUyuyTQGmpUqMcFe": {
+          "name": "［仮］Desgarrado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbbrbIndomitabl": {
+      "name": "［仮］Poderío Indómito",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbbrbInstinctiv": {
+      "name": "［仮］Embestida instintiva",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbbrbIntimidati": {
+      "name": "［仮］Presencia intimidante",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Frightened]</p>",
+      "activities": {
+        "ZRHT8mOlea6T8XpP": {
+          "name": "［仮］Salvación"
+        },
+        "Qr0vi4CEDfbdMNMa": {
+          "name": "［仮］Recargar con Furia"
+        }
+      },
+      "effects": {
+        "3LofAPFLZJMQJirN": {
+          "name": "［仮］Intimidado"
+        }
+      }
+    },
+    "phbbrbMindlessRa": {
+      "name": "［仮］Furia irracional",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed]</p><p>&amp;Reference[Frightened]</p>",
+      "effects": {
+        "Y9LOXK6Q4vot2cxi": {
+          "name": "［仮］Furia Irracional"
+        }
+      }
+    },
+    "phbbrbPersistent": {
+      "name": "［仮］Furia persistente",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Unconscious]</p><p>&amp;Reference[Incapacitated]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Recargar Furia Al Tirar Iniciativa"
+        }
+      }
+    },
+    "phbbrbPrimalCham": {
+      "name": "［仮］Campeón primordial",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "apkonPAaBjVFh5eF": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbbrbPrimalKnow": {
+      "name": "［仮］Conocimiento primordial",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "ufbJRsGGW3REMmJm": {
+          "name": "［仮］Conocimiento Primordial"
+        }
+      }
+    },
+    "phbbrbRage000000": {
+      "name": "［仮］Furia",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @scale.barbarian.rages]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Gastar Furia"
+        }
+      },
+      "effects": {
+        "G5XZTi4zYTFiHVll": {
+          "name": "［仮］Furia"
+        }
+      }
+    },
+    "phbbrbRecklessAt": {
+      "name": "［仮］Ataque temerario",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "XA0GhXVB54U2IuRP": {
+          "name": "［仮］Temerario"
+        }
+      }
+    },
+    "phbbrbRelentless": {
+      "name": "［仮］Furia implacable",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity100": {
+          "name": "［仮］Salvación"
+        },
+        "Y2xWUsWmpklWLtVT": {
+          "name": "［仮］Curar"
+        }
+      }
+    },
+    "phbbrbRetaliatio": {
+      "name": "［仮］Represalia",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Represaliar"
+        }
+      }
+    },
+    "phbbrbUnarmedStr": {
+      "name": "［仮］Golpe sin armas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.xJjJ4lhymAYXAOvO]{Golpe sin armas}</p>",
+      "activities": {
+        "rzJNP8887XkduayP": {
+          "name": "［仮］Ataque"
+        },
+        "56xkATs6DZLyRJH7": {
+          "name": "［仮］Agarrar/Empujar"
+        }
+      },
+      "effects": {
+        "I62g7t7ytl0V3dTE": {
+          "name": "［仮］Agarrado"
+        },
+        "l2B6aDyEF8l9FCME": {
+          "name": "［仮］Tumbado"
+        }
+      }
+    },
+    "phbbrbUnarmoredD": {
+      "name": "［仮］Defensa sin armadura",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "2nOM7nl6sd6UAxA1": {
+          "name": "［仮］Defensa Sin Armadura"
+        }
+      }
+    },
+    "phbbrbWeaponMast": {
+      "name": "［仮］Maestría con armas",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbbrdBard000000": {
+      "name": "［仮］Bardo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{Armadura de cuero}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Daga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagEntertainer]{Mochila de artista}</p><p>[[/award 19gp]]</p><p>[[/award 90GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbbrdBard000000 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "e0FUZL9SxuBimLv3": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "eHieMgibvVLqVjY8": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "L3wEIpgyQxfW3Cbu": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ZxvWh6VVEyxNXBkx": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "hqCCMUsYBCaBxjd1": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "B8ZYPClljGmIdxjl": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "GXUFneKrn7jWh8FI": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "7R1ktICniomiGkiZ": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "qs1yWeyecJMaX17E": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "9n9yDwqtG7foinNB": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "G2PRnWVCjP5c3Cm7": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "A5T1rsj28aK7qQdm": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "jhPf4YuOvE1POUaX": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "afzqphkin9YZOIBf": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "zHtnbRgLICltyy8V": {
+          "title": "Pericia"
+        },
+        "e8hDmktYGVFiT6M0": {
+          "title": "Habilidades"
+        },
+        "U0u27jvpuWGcbhV5": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "tOHyKfroR3MU9nUq": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "pqZADBERYfrNsOMx": {
+          "title": "Subclase"
+        },
+        "fc1RwzQMT6qSaH5v": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "NGtmmsYBnIAGKUSn": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "iFuxb8gJBCVtfegb": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "2ew4StamPWWfQYsf": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "5Dar82bZhYxSpxG7": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "kPeKGxUo8GJygCJG": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "n0aMUQr79P5Pkjpf": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "TW8tZRiPnGbJ0hCU": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbbrdBardicInsp": {
+      "name": "［仮］Inspiración bárdica",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @scale.bard.inspiration.die]]</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbbrdFontOfInsp]{Fuente de inspiración}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Inspirar"
+        }
+      },
+      "effects": {
+        "WIHaOwkGqnX71mK1": {
+          "name": "［仮］Inspirado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbbrdBonusProfi": {
+      "name": "［仮］Competencias adicionales",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbbrdCountercha": {
+      "name": "［仮］Contracanto",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      }
+    },
+    "phbbrdCuttingWor": {
+      "name": "［仮］Palabras hirientes",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Cortar con Palabras"
+        }
+      }
+    },
+    "phbbrdEpicBoon00": {
+      "name": "［仮］Dote épica",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p>"
+    },
+    "phbbrdExpertise0": {
+      "name": "［仮］Pericia",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Expertise]</p>"
+    },
+    "phbbrdFontOfInsp": {
+      "name": "［仮］Fuente de inspiración",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "MTIru0Pv58RveWan": {
+          "name": "［仮］Recargar con Espacio de Conjuro"
+        }
+      }
+    },
+    "phbbrdJackOfAllT": {
+      "name": "［仮］Aprendiz de todo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "c7gWn9MMrBQb8ygm": {
+          "name": "［仮］Aprendiz de Todo"
+        }
+      }
+    },
+    "phbbrdLore000000": {
+      "name": "［仮］Colegio del Saber",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "0Wn8ilqxVDetcEJb": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "yiYMrVRwPpGHPk0N": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "P34BmKnqAYXUdYol": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "zXNjqYhloLv46FqV": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbbrdMagicalDis": {
+      "name": "［仮］Descubrimientos mágicos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj]{Lista de conjuros de clérigo}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.LhvuDQEyrCdg5EfU]{Lista de conjuros de druida}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz]{Lista de conjuros de mago}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbBard000000000.JournalEntryPage.V8pqIWlaL9GhY61t#equipment]{Bard Features}</p>"
+    },
+    "phbbrdMagicalSec": {
+      "name": "［仮］Secretos mágicos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.wwia6Wwo4BgE9GSI]{Lista de conjuros de bardo}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj]{Lista de conjuros de clérigo}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.LhvuDQEyrCdg5EfU]{Lista de conjuros de druida}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz]{Lista de conjuros de mago}</p>"
+    },
+    "phbbrdPeerlessSk": {
+      "name": "［仮］Habilidad sin par",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      }
+    },
+    "phbbrdSpellcasti": {
+      "name": "［仮］Lanzamiento de conjuros",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.b2QVn25z2N1ykWpf]{Adquirir conjuros}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.wwia6Wwo4BgE9GSI]{Lista de conjuros de bardo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDancingLig]{Luces danzantes}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplViciousMoc]{Burla dañina}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbBard000000000.JournalEntryPage.V8pqIWlaL9GhY61t#class-features]{Bard Features}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCharmPerso]{Hechizar persona}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplColorSpray]{Rociada de color}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDissonantW]{Susurros discordantes}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHealingWor]{Palabra de curación}</p>"
+    },
+    "phbbrdSuperiorIn": {
+      "name": "［仮］Inspiración superior",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbbrdWordsOfCre": {
+      "name": "［仮］Palabras de creación",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPowerWordH]{Palabra de poder: sanar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPowerWordK]{Palabra de poder: matar}</p>"
+    },
+    "phbclcBlessedHea": {
+      "name": "［仮］Sanador bendito",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "65RBpJDqkywCR90I": {
+          "name": "［仮］Curar"
+        }
+      }
+    },
+    "phbclcBlessedStr": {
+      "name": "［仮］Golpes benditos",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbclcChannelDiv": {
+      "name": "［仮］Canalizar Divinidad",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "UdbUwbvrWwgDuNy9": {
+          "name": "［仮］Chispa Divina: Curar"
+        },
+        "OY9UrTXvlRL0JUoI": {
+          "name": "［仮］Chispa Divina: Salvación"
+        },
+        "aOptL5pMaj3WtR8S": {
+          "name": "［仮］Ahuyentar A los Muertos Vivientes"
+        }
+      },
+      "effects": {
+        "iUeSbfduM7K8XrCF": {
+          "name": "［仮］Ahuyentado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {
+        "uFauTQi3ls40bO1J": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbclcCleric0000": {
+      "name": "［仮］Clérigo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmChainShirt]{Camisote de malla}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmShield0000]{Escudo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepMace000000]{Maza}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Símbolo sagrado (varía)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPriestsPack]{Mochila de sacerdote}</p><p>[[/award 7GP]]</p><p>[[/award 110GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbclcCleric0000 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "NCN5ZAV8TtveRR4d": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "rQCM2OtE22hoSikN": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "sbC9gYqIKyBudLEX": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "iyByIlgOSTkVdiIb": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "fMMlnS7XNj4jHolA": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "db2RJZ0xSSbbOPIk": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ilTop8eaoKLL9KVJ": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "bwCLOdauuzoHofil": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mRSh9oUVjLU33e7p": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mhZh3LfLMa15tXee": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FOf5CkGnSs0OlppY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ivrX9MYiE52lFZLI": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "jMZmkkMc9XLsde4W": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FjHGiO7BkbHTcQ2J": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "X3bKJF53QCfKsonV": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "V8GfnoZYTe1PLXPI": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "C9ABIfTHZkeFpUva": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "14RcvdtbvXnTdR9P": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "xtHP27K3z3naIFTi": {
+          "title": "Subclase"
+        },
+        "Z9K5kHYMLvroIMpT": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "2wUNkQzS4vL9nR6D": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "U6GGwY4ZKiXqXBQN": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "KfX42cnLxFc9gUxU": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "8mdNRciTyktb4g40": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbclcDiscipleOf": {
+      "name": "［仮］Discípulo de la vida",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "Dm91WPfNiRty1bXv": {
+          "name": "［仮］Curar"
+        }
+      }
+    },
+    "phbclcDivineInte": {
+      "name": "［仮］Intervención divina",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj]{Lista de conjuros de clérigo}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      }
+    },
+    "phbclcDivineOrde": {
+      "name": "［仮］Orden divina",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj]{Lista de conjuros de clérigo}</p>"
+    },
+    "phbclcEpicBoon00": {
+      "name": "［仮］Dote épica",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p><p>@UUID[Compendium.dnd5e.feats24.Item.phbBoonofFate000]{Don del destino}</p>"
+    },
+    "phbclcGreaterDiv": {
+      "name": "［仮］Intervención divina superior",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p><p>[[/r 2d4]]</p>",
+      "activities": {
+        "QF0ngRPf1dAyycw1": {
+          "name": "［仮］Usar"
+        }
+      }
+    },
+    "phbclcImprovedBl": {
+      "name": "［仮］Golpes benditos mejorados",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "Uy2oHO5lqVlXgVaE": {
+          "name": "［仮］Lanzamiento de Conjuros Potente: Curar"
+        }
+      }
+    },
+    "phbclcLifeDomain": {
+      "name": "［仮］Dominio de la Vida",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "xGJEF0anyVTaO02x": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Qkx3Cd07TGIwBX91": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "fke7bQihEBwKmOXP": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "MOUCVB3JGazDiUI3": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "zfcT1xCvqRLRZXiH": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "1FttAn0lw9lBpofn": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "iYrz7E0p8N6pp5Uy": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbclcLifeSpells": {
+      "name": "［仮］Conjuros del Dominio de la Vida",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAid0000000]{Auxilio}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{Bendición}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Curar heridas}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLesserRest]{Restablecimiento menor}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMassHealin]{Palabra de curación en masa}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplRevivify00]{Revivir}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAuraofLife]{Aura de vida}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDeathWard0]{Guarda contra la muerte}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Restablecimiento mayor}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMassCureWo]{Curar heridas en masa}</p>"
+    },
+    "phbclcPreserveLi": {
+      "name": "［仮］Preservar vida",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Bloodied]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Curar"
+        }
+      }
+    },
+    "phbclcSearUndead": {
+      "name": "［仮］Abrasmar no muertos",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @abilities.wis.mod]]</p>",
+      "activities": {
+        "fW3U8L8Ca9a6O9Wx": {
+          "name": "［仮］Canalizar Divinidad: Ahuyentar A los No Muertos"
+        }
+      },
+      "effects": {
+        "OftTd0Eiwnls76cX": {
+          "name": "［仮］Ahuyentar A los No Muertos"
+        }
+      }
+    },
+    "phbclcSpellcasti": {
+      "name": "［仮］Lanzamiento de conjuros",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.b2QVn25z2N1ykWpf]{Adquirir conjuros}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj]{Lista de conjuros de clérigo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGuidance00]{Guía}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSacredFlam]{Llama sagrada}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplThaumaturg]{Taumaturgia}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbCleric0000000.JournalEntryPage.acPyA6A4DQBSnuZB#class-features]{Cleric Features}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{Bendición}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Curar heridas}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGuidingBol]{Saeta guía}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplShieldofFa]{Escudo de fe}</p>"
+    },
+    "phbclcSupremeHea": {
+      "name": "［仮］Curación suprema",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbdrdArchdruid0": {
+      "name": "［仮］Archidruida",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Mago de la Naturaleza"
+        },
+        "xqLZdQ13RBZkeACB": {
+          "name": "［仮］Recargar Al Tirar Iniciativa"
+        }
+      }
+    },
+    "phbdrdBeastSpell": {
+      "name": "［仮］Conjuros bestiales",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbdrdCirland000": {
+      "name": "［仮］Círculo de la Tierra",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "amRVULpFLpOQ2gPC": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "9l1ICcnaGx27bdOp": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "tQpnSPCulIWNV3ZV": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "tdzTZSOWJgyhnk5X": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "3QzkY4MkeL5QLWfM": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbdrdDruid00000": {
+      "name": "［仮］Druida",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{Armadura de cuero}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmShield0000]{Escudo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepSickle0000]{Hoz}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagDruidicFocu]{Foco druídico (varía)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastón (Quarterstaff)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagExplorersPa]{Mochila de explorador}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbtulHerbalismK]{Kit de herboristería}</p><p>[[/award 9GP]]</p><p>[[/award 50GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbdrdDruid00000 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "wp38UtjwG71SVceB": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "P65WodekLKSPQLGZ": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "hmO24ovOBpmXAb4U": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "J2JpbQEZhVD3Dnjz": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "2G5tFifGdMns95Jw": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "uNjxqZQ9lZuOKmU7": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "3DZ1Olv41g5BzP4z": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "K72jypxSpzVJRXDh": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "bwCLOdauuzoHofil": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mRSh9oUVjLU33e7p": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mhZh3LfLMa15tXee": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FOf5CkGnSs0OlppY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "JoHnvnMWRhadHGwf": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "VmNGSY7Jbmy4AwBb": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "pIfdGSkqdp00omkE": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "MIVwoANGkc6gmUWN": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "EoM7g9kruaS8VvhA": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "SpGvDfOabbJrOR3K": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "NpBpNlHOO43gMD0U": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "HYDmnuNUbI5liP08": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "W0d3c6X31SgnFFYM": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "jOMGuG8a0KfmaeJd": {
+          "title": "Subclase"
+        },
+        "Kx19MYNjomUt6m4p": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ail7EZ56O8d037cL": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Eq4uHvKtlKorid7h": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "wB9ulPjnFnueTfr5": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "iqdFykNhppeEsmtM": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "fwwJ7sF6UAsgWaLf": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "gLRZK2OjtSnWNVJv": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbdrdDruidic000": {
+      "name": "［仮］Druídico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithA]{Hablar con los animales}</p><p>[[/check inv 15]]</p>"
+    },
+    "phbdrdElementalF": {
+      "name": "［仮］Furia elemental",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 1d8 type=cold]]</p><p>[[/damage 1d8 type=fire]]</p><p>[[/damage 1d8 type=lightning]]</p><p>[[/damage 1d8 type=thunder]]</p>"
+    },
+    "phbdrdEpicBoon00": {
+      "name": "［仮］Dote épica",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p><p>@UUID[Compendium.dnd5e.feats24.Item.phbBoonofDimensi]{Don de viaje dimensional}</p>"
+    },
+    "phbdrdImprovedEl": {
+      "name": "［仮］Furia elemental mejorada",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbdrdLandSpells": {
+      "name": "［仮］Conjuros del Círculo de la Tierra",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplBlur000000]{Contorno borroso}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplBurningHan]{Manos ardientes}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireBolt00]{Descarga de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplBlight0000]{Marchitar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofSton]{Muro de piedra}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFogCloud00]{Nube de oscurecimiento}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldPerson]{Inmovilizar persona}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofFrost]{Rayo de escarcha}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSleetStorm]{Tormenta de aguanieve}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplIceStorm00]{Tormenta de hielo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplConeofCold]{Cono de frío}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{Paso brumoso}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplShockingGr]{Agarre electrizante}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSleep00000]{Dormir}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{Relámpago}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFreedomofM]{Libertad de movimiento}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplTreeStride]{Paso arbóreo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAcidSplash]{Salpicadura ácida}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofSickn]{Rayo nauseabundo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWeb0000000]{Telaraña}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Nube apestosa}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Polimorfar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplInsectPlag]{Plaga de insectos}</p>"
+    },
+    "phbdrdLandsAid00": {
+      "name": "［仮］Ayuda de la tierra",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/healing @scale.land.lands-aid]]</p><p>[[lookup @scale.land.lands-aid]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        },
+        "LI4RB1gsoHK0bS5n": {
+          "name": "［仮］Curar"
+        }
+      }
+    },
+    "phbdrdNaturalRec": {
+      "name": "［仮］Recuperación natural",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @classes.druid.levels]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Lanzar Conjuro"
+        },
+        "u0UF6WePUutyp6e6": {
+          "name": "［仮］Recuperar Espacios de Conjuro"
+        }
+      }
+    },
+    "phbdrdNaturesSan": {
+      "name": "［仮］Santuario de la naturaleza",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Árboles y Enredaderas Espectrales"
+        },
+        "oV51RLBkYFH4MPrS": {
+          "name": "［仮］Mover"
+        }
+      },
+      "effects": {
+        "h0xW0mOYF8frKgHf": {
+          "name": "［仮］Guardián de la Naturaleza: Árido"
+        },
+        "7YVMASgXswIFXNs2": {
+          "name": "［仮］Guardián de la Naturaleza: Polar"
+        },
+        "Gqgjm2NswU6f7qVL": {
+          "name": "［仮］Guardián de la Naturaleza: Templado"
+        },
+        "LKxwXqkEIXJR2XAa": {
+          "name": "［仮］Guardián de la Naturaleza: Tropical"
+        }
+      }
+    },
+    "phbdrdNaturesWar": {
+      "name": "［仮］Guardián de la naturaleza",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "WWAuOh7qyAZgchmL": {
+          "name": "［仮］Guardián de la Naturaleza"
+        },
+        "J6hYOcVvZlLKuWab": {
+          "name": "［仮］Guardián de la Naturaleza: Árido"
+        },
+        "XLIRgAYPO1ARo5pb": {
+          "name": "［仮］Guardián de la Naturaleza: Polar"
+        },
+        "yruAlaBCduO8AcnU": {
+          "name": "［仮］Guardián de la Naturaleza: Templado"
+        },
+        "lDVYGRNqqw3HwcKM": {
+          "name": "［仮］Guardián de la Naturaleza: Tropical"
+        }
+      }
+    },
+    "phbdrdPrimalOrde": {
+      "name": "［仮］Orden primordial",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbdrdSpellcasti": {
+      "name": "［仮］Lanzamiento de conjuros",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.b2QVn25z2N1ykWpf]{Adquirir conjuros}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.LhvuDQEyrCdg5EfU]{Lista de conjuros de druida}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDruidcraft]{Saber Druidico}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplProduceFla]{Crear llama}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbDruid00000000.JournalEntryPage.UCOh3zlvGxyk5jLr#class-features]{Druid Features}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAnimalFrie]{Encantar animal}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Curar heridas}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Fuego feérico}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplThunderwav]{Ola atronadora}</p>"
+    },
+    "phbdrdWildCompan": {
+      "name": "［仮］Compañero salvaje",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFindFamili]{Encontrar familiar}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar con Espacio de Conjuro"
+        },
+        "jKEcwnfOpZdxX2JV": {
+          "name": "［仮］Invocar con Forma Salvaje"
+        }
+      }
+    },
+    "phbdrdWildResurg": {
+      "name": "［仮］Resurgimiento salvaje",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "7nAgPNN2dth7SR0D": {
+          "name": "［仮］Recuperar Forma Salvaje"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Recuperar Espacio de Conjuro"
+        }
+      }
+    },
+    "phbdrdWildShape0": {
+      "name": "［仮］Forma salvaje",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @classes.druid.levels]]</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbDruid00000000.JournalEntryPage.UCOh3zlvGxyk5jLr#class-features]{Druid Features}</p><p>[[lookup @scale.druid.wild-shape-uses]]</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmRat00000000000]{Rat}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmRidingHorse000]{Riding Horse}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmSpider00000000]{Spider}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmWolf0000000000]{Wolf}</p><p>[[lookup @scale.druid.known-forms]]</p><p>[[lookup @scale.druid.wild-shape]]</p>",
+      "activities": {
+        "FsDnynyqno8XNHgf": {
+          "name": "［仮］Transformarse"
+        }
+      }
+    },
+    "phbfstBlessedWar": {
+      "name": "［仮］Guerrero bendito",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj#cantrip]{trucos de clérigo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGuidance00]{Guía}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSacredFlam]{Llama sagrada}</p>",
+      "advancement": {
+        "6dwyqBA13Ui6p4Bf": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbfstDruidicWar": {
+      "name": "［仮］Guerrero druídico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.LhvuDQEyrCdg5EfU]{Lista de conjuros de druida}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGuidance00]{Guía}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplStarryWisp]{Voluta estelar}</p>",
+      "advancement": {
+        "6dwyqBA13Ui6p4Bf": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbftrActionSurg": {
+      "name": "［仮］Oleada de acción",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "jtpVG47zPBUI0CZ5": {
+          "name": "［仮］Usar"
+        }
+      }
+    },
+    "phbftrAdditional": {
+      "name": "［仮］Estilo de combate adicional",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{Dotes de estilo de combate}</p>"
+    },
+    "phbftrChampion00": {
+      "name": "［仮］Campeón",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "1uBHnM7yyltYiGYr": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "WS2baKDHOKdTHvn4": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ifmHcVXF9ZqyVhXa": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "DNwHuSG5CFe5o94z": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "nAg9H5fvgytySqaf": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "F4BJnjlTZ7nAuzjg": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbftrEpicBoon00": {
+      "name": "［仮］Dote épica",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p><p>@UUID[Compendium.dnd5e.feats24.Item.phbBoonofCombatP]{Don de destreza en combate}</p>"
+    },
+    "phbftrExtraAttac": {
+      "name": "［仮］Ataque adicional",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbftrFighter000": {
+      "name": "［仮］Guerrero",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmChainMail0]{Cota de malla}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatsword]{Espadón}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepFlail00000]{Mayal}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepJavelin000]{Jabalina}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagDungeoneers]{Mochila de explorador de mazmorras}</p><p>[[/award 4GP]]</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmStuddedLea]{Armadura de cuero tachonado}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Espada corta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongbow000]{Arco largo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Flechas}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Carcaj}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagDungeoneers]{Mochila de explorador de mazmorras}</p><p>[[/award 11GP]]</p><p>[[/award 155GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbftrFighter000 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "zvm19nuuM9qRHGrR": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "15eBHWfn4f7qB8mA": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "T2FovyKDjcIGMPCW": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "9UkcNtQ0HwJhmwKQ": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "wKoM6KOIKl1HWVpR": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "gxbvTuKFKDsuzCmp": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "pUT3XfEF6U1xeY18": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "knLMZh9N1O50qEcV": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "bwCLOdauuzoHofil": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mRSh9oUVjLU33e7p": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mhZh3LfLMa15tXee": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FOf5CkGnSs0OlppY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "54UFgRZAnd1Qo9dp": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "a70EF7pL9l3Y48QL": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "x1gr4ONIHZo6bjX8": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "iJ9JidHgTldknGgK": {
+          "title": "Indomable"
+        },
+        "yEH3vVRip4nzxnN9": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mpkUwD60nPpNaKsg": {
+          "title": "Subclase"
+        },
+        "B05A1ijLPQMNlb3m": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "UaSYMl2io5kbXNOY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "TsqDRDOepHDmgYjZ": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "XNba1RiASLSxoS8e": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "fK62ORkG9cOsa3XL": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Nl6NkDxsiWjv7MfC": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mJnrjhWpEz2lMDq4": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "EmTANp6x6GfXFTmU": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "n08OgNequzQOoUMV": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "oQeuiFaWAVOPtJPt": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "4QKhDAuuM8x78quv": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "YSAbsXV9zn9eX9p7": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "gf1iwlMYsK0HHV0X": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbftrFightingSt": {
+      "name": "［仮］Estilo de combate",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{Dotes de estilo de combate}</p><p>@UUID[Compendium.dnd5e.feats24.Item.phbfstDefense000]{Defensa}</p>"
+    },
+    "phbftrHeroicWarr": {
+      "name": "［仮］Guerrero heroico",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbftrImprovedCr": {
+      "name": "［仮］Crítico mejorado",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "fbCF0jqdt3NMZdkc": {
+          "name": "［仮］Crítico Mejorado"
+        }
+      }
+    },
+    "phbftrIndomitabl": {
+      "name": "［仮］Indomable",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @classes.fighter.levels]]</p>",
+      "activities": {
+        "84EBzlT1nDmNqhqM": {
+          "name": "［仮］Usar"
+        }
+      }
+    },
+    "phbftrRemarkable": {
+      "name": "［仮］Atleta notable",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "1f8R9CFfhsetkhF5": {
+          "name": "［仮］Atleta Notable"
+        }
+      }
+    },
+    "phbftrSecondWind": {
+      "name": "［仮］Segundo aliento",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFighter000000.JournalEntryPage.wDELe3k25FQvYdrq#class-features]{Fighter Features}</p>",
+      "activities": {
+        "zumaUC11cpntqme1": {
+          "name": "［仮］Curar"
+        }
+      }
+    },
+    "phbftrStudiedAtt": {
+      "name": "［仮］Ataques estudiados",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbftrSuperiorCr": {
+      "name": "［仮］Crítico superior",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "kKOE6KCEE0v4a5lw": {
+          "name": "［仮］Crítico Superior"
+        }
+      }
+    },
+    "phbftrSurvivor00": {
+      "name": "［仮］Superviviente",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Bloodied]</p><p>&amp;Reference[Bloodied]</p>",
+      "activities": {
+        "5Fo0QwzexIPyLP3W": {
+          "name": "［仮］Curar"
+        }
+      }
+    },
+    "phbftrTacticalMa": {
+      "name": "［仮］Maestro táctico",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "9Dwnc4r39iE997j0": {
+          "name": "［仮］Maestro Táctico"
+        }
+      }
+    },
+    "phbftrTacticalMi": {
+      "name": "［仮］Mente táctica",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "VVEGPoQePVprCF9A": {
+          "name": "［仮］Gastar Segundo Aliento"
+        }
+      }
+    },
+    "phbftrTacticalSh": {
+      "name": "［仮］Cambio táctico",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbftrThreeExtra": {
+      "name": "［仮］Tres ataques adicionales",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbftrTwoExtraAt": {
+      "name": "［仮］Dos ataques adicionales",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbftrWeaponMast": {
+      "name": "［仮］Maestría con armas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFighter000000.JournalEntryPage.wDELe3k25FQvYdrq#class-features]{Fighter Features}</p>"
+    },
+    "phbinvAgonizingB": {
+      "name": "［仮］Ráfaga agónica",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbinvArmorofSha": {
+      "name": "［仮］Armadura de sombras",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMageArmor0]{Armadura de mago}</p>",
+      "activities": {
+        "XKx7cpBQ8AvRs6Kl": {
+          "name": "［仮］Armadura de Mago"
+        }
+      },
+      "effects": {
+        "3UaxEJx1X9kDrR65": {
+          "name": "［仮］Armadura de Mago",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbinvAscendantS": {
+      "name": "［仮］Paso ascendente",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLevitate00]{Levitar}</p>",
+      "activities": {
+        "9TIykaE656Kb0blI": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "GYjbKCZHH2Yl0vTI": {
+          "name": "［仮］Levitando",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbinvDevilsSigh": {
+      "name": "［仮］Visión del diablo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "Qfe7snyNHXLJHp4G": {
+          "name": "［仮］Visión del Diablo"
+        }
+      }
+    },
+    "phbinvDevouringB": {
+      "name": "［仮］Hoja devoradora",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbinvThirstingB]{Hoja sedienta}</p>"
+    },
+    "phbinvEldritchMi": {
+      "name": "［仮］Mente arcana",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "yiLpNgz92fezlhAG": {
+          "name": "［仮］Mente Arcana"
+        }
+      }
+    },
+    "phbinvEldritchSm": {
+      "name": "［仮］Castigo arcano",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbinvPactBlade0]{Pacto de la hoja}</p><p>&amp;Reference[Prone]</p>",
+      "activities": {
+        "CXJlzDUkMYU9w9i9": {
+          "name": "［仮］Castigar"
+        }
+      }
+    },
+    "phbinvEldritchSp": {
+      "name": "［仮］Lanza arcana",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "8MSXmrGSgc6xHotB": {
+          "name": "［仮］Aumentar Alcance"
+        }
+      },
+      "effects": {
+        "IY7BiUpe3kGLWk9L": {
+          "name": "［仮］Lanza Arcana"
+        }
+      }
+    },
+    "phbinvFiendishVi": {
+      "name": "［仮］Vigor infernal",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFalseLife0]{Falsa vida}</p>",
+      "activities": {
+        "fORgQlbeidLbJ4lv": {
+          "name": "［仮］Vida Falsa"
+        }
+      }
+    },
+    "phbinvGazeofTwoM": {
+      "name": "［仮］Mirada de dos mentes",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "TqjZeWzJpT25ZX8s": {
+          "name": "［仮］Mirada de Dos Mentes"
+        }
+      }
+    },
+    "phbinvGiftoftheD": {
+      "name": "［仮］Don de las profundidades",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWaterBreat]{Respirar bajo el agua}</p>",
+      "activities": {
+        "cfps5v1q7nFqc2EO": {
+          "name": "［仮］Don: Respiración Acuática"
+        }
+      },
+      "effects": {
+        "IEhxOF5rtwJ3xhOA": {
+          "name": "［仮］Respiración Acuática"
+        }
+      }
+    },
+    "phbinvGiftoftheP": {
+      "name": "［仮］Don de los protectores",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbinvPactTome00]{Pacto del tomo}</p><p>@UUID[Compendium.dnd5e.items.Item.CwWbeQ6XyqFzbMYw]{Libro de las sombras}</p>",
+      "activities": {
+        "HAifNbM6tCWfgkgk": {
+          "name": "［仮］Proteger"
+        },
+        "OpTVpSocFQtVBROc": {
+          "name": "［仮］Escribir Nombre"
+        },
+        "cRjGFIPOcDcUcsjl": {
+          "name": "［仮］Borrar Nombre"
+        }
+      }
+    },
+    "phbinvInvestment": {
+      "name": "［仮］Inversión del maestro de la cadena",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbinvPactChain0]{Pacto de la cadena}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFindFamili]{Encontrar familiar}</p>",
+      "activities": {
+        "wk5D1U5DnMRJ40KK": {
+          "name": "［仮］Encontrar Familiar con Vuelo"
+        },
+        "uehA2kfgOCKRIqAs": {
+          "name": "［仮］Encontrar Familiar con Nado"
+        },
+        "fHEY2QcPTBaT4lBF": {
+          "name": "［仮］Investir con Resistencia"
+        }
+      },
+      "effects": {
+        "Ziuu5P6LoAvevtuN": {
+          "name": "［仮］Inversión de Vuelo"
+        },
+        "VxM3FsirIcd3Of7q": {
+          "name": "［仮］Inversión de Nado"
+        },
+        "chVfpaM9kmt2hOWW": {
+          "name": "［仮］Resistir Ácido"
+        },
+        "SzrV0ZUdpHCl8ury": {
+          "name": "［仮］Resistir Contundente"
+        },
+        "dNB2b7C34xZ8f1VC": {
+          "name": "［仮］Resistir Frío"
+        },
+        "J9HrAcFSX8Oiz5Os": {
+          "name": "［仮］Resistir Fuego"
+        },
+        "931L7kMtCmfeKCke": {
+          "name": "［仮］Resistir Fuerza"
+        },
+        "ftnhEVvBRxrbAfa3": {
+          "name": "［仮］Resistir Relámpago"
+        },
+        "wNoq81xzNrVLdSGT": {
+          "name": "［仮］Resistir Necrótico"
+        },
+        "8tJH6UHt7riDLp1q": {
+          "name": "［仮］Resistir Perforante"
+        },
+        "W1jLBRVt0gryqFMJ": {
+          "name": "［仮］Resistir Veneno"
+        },
+        "XYrQSl0kdJtV6Bf0": {
+          "name": "［仮］Resistir Psíquico"
+        },
+        "hNA4gzQMT9cM2ALU": {
+          "name": "［仮］Resistir Radiante"
+        },
+        "QDl6CxMONYK8Kru1": {
+          "name": "［仮］Resistir Cortante"
+        },
+        "0vsrMfL3s6IQtWcM": {
+          "name": "［仮］Resistir Trueno"
+        }
+      }
+    },
+    "phbinvLessonsoft": {
+      "name": "［仮］Lecciones de los Primeros",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{Dotes de origen}</p>"
+    },
+    "phbinvLifedrinke": {
+      "name": "［仮］Bebedor de vida",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbinvPactBlade0]{Pacto de la hoja}</p>",
+      "activities": {
+        "LDIKT3JVs25qBVuL": {
+          "name": "［仮］Daño"
+        },
+        "emx17h6kO4xmSqC6": {
+          "name": "［仮］Curar (Dado de Golpe Mayor)"
+        },
+        "oMHxbcnQh38wZEKU": {
+          "name": "［仮］Curar (Dado de Golpe Menor)"
+        }
+      }
+    },
+    "phbinvMaskofMany": {
+      "name": "［仮］Máscara de muchas caras",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDisguiseSe]{Disfrazarse}</p>",
+      "activities": {
+        "RgprqPZmHBQwULjl": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "swd1Kj9AAVBjVTCv": {
+          "name": "［仮］Disfrazado",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=inv]]</p>"
+        }
+      }
+    },
+    "phbinvMasterofMy": {
+      "name": "［仮］Maestro de las formas infinitas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAlterSelf0]{Alterar el propio aspecto}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Adaptación Acuática"
+        },
+        "wQGpfux8qzcvwsDo": {
+          "name": "［仮］Cambiar Apariencia"
+        },
+        "dQnMvyjoGqhgl9wP": {
+          "name": "［仮］Armas Naturales"
+        },
+        "SEwXqOHdPCyejSYR": {
+          "name": "［仮］Ataque: Garras"
+        },
+        "osceJQzUOQPJ9CLn": {
+          "name": "［仮］Ataque: Colmillos/Cuernos"
+        },
+        "eHtpASAnamFUc69H": {
+          "name": "［仮］Ataque: Pezuñas"
+        }
+      },
+      "effects": {
+        "6SL9vuAkx7nAfS5D": {
+          "name": "［仮］Adaptación Acuática",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "1jrUeJtfZMGhJOZa": {
+          "name": "［仮］Apariencia Alterada"
+        },
+        "baEBDez6IgWNpkSX": {
+          "name": "［仮］Arma Natural",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbinvMistyVisio": {
+      "name": "［仮］Visiones brumosas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSilentImag]{Imagen silenciosa}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      }
+    },
+    "phbinvOnewithSha": {
+      "name": "［仮］Uno con las sombras",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Dim Light]</p><p>&amp;Reference[Darkness]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]{Invisibilidad}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "9svfDetqjhsFP3ey": {
+          "name": "［仮］Invisible",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbinvOtherworld": {
+      "name": "［仮］Salto de otro mundo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplJump000000]{Salto}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "Esyd01OZ3NCv8gtp": {
+          "name": "［仮］Salto",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbinvPactBlade0": {
+      "name": "［仮］Pacto de la hoja",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "8MSXmrGSgc6xHotB": {
+          "name": "［仮］Forjar Arma de Pacto"
+        },
+        "UTEfakL3rBtTIu1K": {
+          "name": "［仮］Ataque con Lanzamiento de Conjuros"
+        }
+      },
+      "effects": {
+        "QElum2XYhYUYQ5l2": {
+          "name": "［仮］Arma de Pacto"
+        }
+      }
+    },
+    "phbinvPactChain0": {
+      "name": "［仮］Pacto de la cadena",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFindFamili]{Encontrar familiar}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmImp00000000000]{Imp}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmPseudodragon00]{Pseudodragon}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmQuasit00000000]{Quasit}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmSkeleton000000]{Skeleton}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmSphinxOfWonder]{Sphinx of Wonder}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmSprite00000000]{Sprite}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmVenomousSnake0]{Venomous Snake}</p>",
+      "activities": {
+        "uehA2kfgOCKRIqAs": {
+          "name": "［仮］Encontrar Familiar"
+        },
+        "5W78W2Opzhax0Jcf": {
+          "name": "［仮］Encontrar Familiar (Opciones Ampliadas)"
+        }
+      }
+    },
+    "phbinvPactTome00": {
+      "name": "［仮］Pacto del tomo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbwlkBookOfShad]{Libro de las sombras}</p>"
+    },
+    "phbinvRepellingB": {
+      "name": "［仮］Ráfaga repelente",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "OXhI1TDQxORrGAgc": {
+          "name": "［仮］Hacer Repelente"
+        }
+      },
+      "effects": {
+        "DShZGDAUy0w9RUzS": {
+          "name": "［仮］Ráfaga Repelente",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbinvThirstingB": {
+      "name": "［仮］Hoja sedienta",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbinvPactBlade0]{Pacto de la hoja}</p>"
+    },
+    "phbinvVisionsOfD": {
+      "name": "［仮］Visiones de reinos lejanos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplArcaneEye0]{Ojo arcano}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      }
+    },
+    "phbinvWhispersOf": {
+      "name": "［仮］Susurros de la tumba",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithD]{Hablar con los muertos}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Susurrar"
+        }
+      }
+    },
+    "phbinvWitchSight": {
+      "name": "［仮］Vista de bruja",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "CkC8PmrUFz70FTwS": {
+          "name": "［仮］Vista de Bruja"
+        }
+      }
+    },
+    "phbmmoCarefulSpe": {
+      "name": "［仮］Conjuro cuidadoso",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @abilities.cha.mod]]</p>",
+      "activities": {
+        "jD3THRjOL2ILRYuM": {
+          "name": "［仮］Conjuro Cuidadoso"
+        }
+      }
+    },
+    "phbmmoDistantSpe": {
+      "name": "［仮］Conjuro distante",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "WMoNZCe0IyHlRLM4": {
+          "name": "［仮］Conjuro Distante"
+        }
+      }
+    },
+    "phbmmoEmpoweredS": {
+      "name": "［仮］Conjuro potenciado",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @abilities.cha.mod]]</p>",
+      "activities": {
+        "NkEwJOEFigqsdbZy": {
+          "name": "［仮］Conjuro Potenciado"
+        }
+      }
+    },
+    "phbmmoExtendedSp": {
+      "name": "［仮］Conjuro extendido",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "WGQHGHweOlSpZDHp": {
+          "name": "［仮］Conjuro Extendido"
+        }
+      }
+    },
+    "phbmmoHeightened": {
+      "name": "［仮］Conjuro intensificado",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "uHwIuPfMDD9sxVa9": {
+          "name": "［仮］Conjuro Intensificado"
+        }
+      }
+    },
+    "phbmmoQuickenedS": {
+      "name": "［仮］Conjuro acelerado",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "leFbHb9SZwDix2TU": {
+          "name": "［仮］Conjuro Acelerado"
+        }
+      }
+    },
+    "phbmmoSeekingSpe": {
+      "name": "［仮］Conjuro certero",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "vudKvHh2PbAiDXSE": {
+          "name": "［仮］Conjuro Certero"
+        }
+      }
+    },
+    "phbmmoSubtleSpel": {
+      "name": "［仮］Conjuro sutil",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "9jWUnfRzs0TqKWC2": {
+          "name": "［仮］Conjuro Sutil"
+        }
+      }
+    },
+    "phbmmoTransmuted": {
+      "name": "［仮］Conjuro transmutado",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "FT1V43gRA47fCA51": {
+          "name": "［仮］Conjuro Transmutado"
+        }
+      }
+    },
+    "phbmmoTwinnedSpe": {
+      "name": "［仮］Conjuro gemelo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "WsG9JmGU7gRGiTRq": {
+          "name": "［仮］Conjuro Gemelo"
+        }
+      }
+    },
+    "phbmnkAcrobaticM": {
+      "name": "［仮］Movimiento acrobático",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmnkBodyAndMin": {
+      "name": "［仮］Cuerpo y mente",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmnkDeflectAtt": {
+      "name": "［仮］Desviar ataques",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "rQwRKkuZ7WhnB7v7": {
+          "name": "［仮］Reducir"
+        },
+        "dJv36KHyIVsbD00p": {
+          "name": "［仮］Redirigir"
+        }
+      }
+    },
+    "phbmnkDeflectEne": {
+      "name": "［仮］Desviar energía",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "F7NbTRmkUTDDZxj7": {
+          "name": "［仮］Reducir"
+        },
+        "AnEiO80Ga3etD595": {
+          "name": "［仮］Redirigir"
+        }
+      }
+    },
+    "phbmnkDiscipline": {
+      "name": "［仮］Superviviente disciplinado",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "P38SXEOizo5QaG8h": {
+          "name": "［仮］Consumir Punto de Concentración"
+        }
+      },
+      "effects": {
+        "Js4phYMTL714onqn": {
+          "name": "［仮］Superviviente Disciplinado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbmnkEmpoweredS": {
+      "name": "［仮］Golpes potenciados",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @scale.monk.die]]</p>",
+      "activities": {
+        "fBW26ceybofkx8Ua": {
+          "name": "［仮］Golpe Potenciado"
+        }
+      }
+    },
+    "phbmnkEpicBoon00": {
+      "name": "［仮］Don épico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC#boon-of-irresistible-offense]{Boon of Irresistible Offense}</p>"
+    },
+    "phbmnkEvasion000": {
+      "name": "［仮］Evasión",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated]</p>"
+    },
+    "phbmnkExtraAttac": {
+      "name": "［仮］Ataque adicional",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmnkFleetStep0": {
+      "name": "［仮］Paso veloz",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmnkHeightened": {
+      "name": "［仮］Concentración intensificada",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "XLma1NEOJNEBD6mH": {
+          "name": "［仮］Ráfaga de Golpes"
+        },
+        "x5fBC7ybAnr79AxK": {
+          "name": "［仮］Defensa Paciente"
+        }
+      }
+    },
+    "phbmnkMartialArt": {
+      "name": "［仮］Artes marciales",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @scale.monk.die]]</p>",
+      "activities": {
+        "x7fKZy0kgRTMACTa": {
+          "name": "［仮］Dominar Arma Simple"
+        },
+        "uCIVkZurvxHYJ0h0": {
+          "name": "［仮］Dominar Arma Marcial Ligera"
+        }
+      },
+      "effects": {
+        "VnV6opO1b3apq6wt": {
+          "name": "［仮］Ataques Diestros y Daño de Artes Marciales",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @scale.monk.die]]</p>"
+        }
+      }
+    },
+    "phbmnkMonk000000": {
+      "name": "［仮］Monje",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepSpear00000]{Lanza}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Daga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagExplorersPa]{Mochila de explorador}</p><p>[[/award 11GP]]</p><p>[[/award 50GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbmnkMonk000000 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "LfwDqrjK9TQZpwDU": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "IeCvD9wvP0cOa6kt": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mrRoW8wNhjYbeqH1": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ms2HaCjkdW9DV3KG": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "8tQG3hCcquAKQaPI": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "W4pBCGfpgL3LjHT0": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "TIzNw6t61wYmtj6V": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Rfq6ZXQhdFm3Zmjx": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "26AlznyWcDuaFTCY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "H32KYn1ozuG9jgYH": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "p4M4GK8yYVPY4Nsc": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "l5WJg41iXSVd88sd": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "9EzbkaZcskpZqLAv": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "BJBdi5OYKS2pvCeV": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "DOmTqz4RzFr3Scvj": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "bwCLOdauuzoHofil": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mRSh9oUVjLU33e7p": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mhZh3LfLMa15tXee": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FOf5CkGnSs0OlppY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "lk5OJhSpicsPoiL2": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ddtuQmULKmXOQU4i": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "wMwMS7RC49lh1hp2": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "OGo9kMbx7cFuGx00": {
+          "title": "Subclase"
+        },
+        "Sz3XH2IWUeXzTNib": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "LD3eEVw9tmZUHaXO": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "iohrMAJkjQtDeSXa": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "XoLzEcH6CBYyK9qz": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "lWLJqkOpz8hzx5Vo": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "dokQUBtDxJjjzJIt": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbmnkMonksFocus": {
+      "name": "［仮］Concentración del monje",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "0MuRZ0Ur95xQTKFq": {
+          "name": "［仮］Paso del Viento"
+        },
+        "2ghJTBhilLrFn9xT": {
+          "name": "［仮］Ráfaga de Golpes"
+        },
+        "EFzidO6yAapw8d60": {
+          "name": "［仮］Defensa Paciente"
+        },
+        "7xj7b6e8tDznDSrE": {
+          "name": "［仮］Defensa Paciente (Punto de Concentración)"
+        }
+      },
+      "effects": {
+        "UYHRNxrU74xiUJAy": {
+          "name": "［仮］Defensa Paciente (Punto de Concentración)"
+        },
+        "92bFICMzRpJmnO56": {
+          "name": "［仮］Retirado"
+        }
+      }
+    },
+    "phbmnkOpenHandTe": {
+      "name": "［仮］Técnica de la mano abierta",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Prone]</p>",
+      "activities": {
+        "1jdSaWanuRrdkVs3": {
+          "name": "［仮］Aturdir"
+        },
+        "XoaS0RtDCGAqrQsf": {
+          "name": "［仮］Empujar"
+        },
+        "5Qgc0K3TfuonkPIG": {
+          "name": "［仮］Derribar"
+        }
+      },
+      "effects": {
+        "uQ474o5Wsv3sEAJK": {
+          "name": "［仮］Aturdido"
+        },
+        "E1A8QE6kPsLgqTAP": {
+          "name": "［仮］Derribado"
+        }
+      }
+    },
+    "phbmnkOpenHandWa": {
+      "name": "［仮］Guerrero de la mano abierta",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "VeL49OqjttBKjx3J": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "KKc6VtzWsSGh2NnC": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "M7cvHrnI6p0Yo150": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "1kqB8Z5f6UcgmGjY": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbmnkPerfectFoc": {
+      "name": "［仮］Concentración perfecta",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmnkQuiveringP": {
+      "name": "［仮］Palma vibrante",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "O1mQr2rPpzRpB3yJ": {
+          "name": "［仮］Implantar Vibraciones"
+        },
+        "lBn87Q4yyJXWzLqg": {
+          "name": "［仮］Terminar Vibraciones"
+        }
+      },
+      "effects": {
+        "GnIJc9uI54mfAQz8": {
+          "name": "［仮］Vibraciones Letales"
+        }
+      }
+    },
+    "phbmnkSlowFall00": {
+      "name": "［仮］Caída lenta",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "cWpSb7kUmzdpFoc4": {
+          "name": "［仮］Reducir"
+        }
+      }
+    },
+    "phbmnkStunningSt": {
+      "name": "［仮］Golpe aturdidor",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Stunned]</p>",
+      "activities": {
+        "Xto99a8Zt46VLwaR": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "vofnieSTB0l8rpRg": {
+          "name": "［仮］Aturdido"
+        },
+        "cj9HhBNKtF6iOsH4": {
+          "name": "［仮］Ralentizado"
+        }
+      }
+    },
+    "phbmnkSuperiorDe": {
+      "name": "［仮］Defensa superior",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated]</p>",
+      "activities": {
+        "tED3Z5V5ZlCkyzWU": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "zAtnsWRpAcTIkjpz": {
+          "name": "［仮］Defensa Superior"
+        }
+      }
+    },
+    "phbmnkUnarmedStr": {
+      "name": "［仮］Golpe sin armas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbmnkMartialArt]{Artes marciales}</p>",
+      "activities": {
+        "H9sA759bPJSda7L3": {
+          "name": "［仮］Ataque"
+        },
+        "Sl673lS0oweTsTHf": {
+          "name": "［仮］Agarrar/Empujar"
+        }
+      },
+      "effects": {
+        "OM3Rt1nQv3WKS0pc": {
+          "name": "［仮］Agarrado"
+        },
+        "OgkonP6JL0AdFtQN": {
+          "name": "［仮］Caído"
+        }
+      }
+    },
+    "phbmnkUnarmoredD": {
+      "name": "［仮］Defensa sin armadura",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "m2RCcVkc0YkCXNEb": {
+          "name": "［仮］Defensa Sin Armadura"
+        }
+      }
+    },
+    "phbmnkUnarmoredM": {
+      "name": "［仮］Movimiento sin armadura",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @scale.monk.unarmored-movement]]</p>",
+      "effects": {
+        "OEYjH4cLYd0VPaKm": {
+          "name": "［仮］Movimiento Sin Armadura"
+        }
+      }
+    },
+    "phbmnkUncannyMet": {
+      "name": "［仮］Metabolismo insólito",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "RfyAj9VDmzAJkTL3": {
+          "name": "［仮］Metabolismo Insólito"
+        }
+      }
+    },
+    "phbmnkWholenessO": {
+      "name": "［仮］Plenitud del cuerpo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "CoatPmjognJHbfZ6": {
+          "name": "［仮］Curar"
+        }
+      }
+    },
+    "phbpdnAbjureFoes": {
+      "name": "［仮］Abjurar enemigos",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Frightened]</p>",
+      "activities": {
+        "coLSoQzZ6lGbXtIw": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "iY8KgqafX22tiBVw": {
+          "name": "［仮］Abjurado"
+        }
+      }
+    },
+    "phbpdnAuraExpans": {
+      "name": "［仮］Expansión del aura",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbpdnChannelDiv": {
+      "name": "［仮］Canalización divina",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHallow0000]{Consagrar}</p>",
+      "activities": {
+        "kjHydAAcspH9wVPI": {
+          "name": "［仮］Sentido Divino"
+        }
+      },
+      "effects": {
+        "hr8wnlgs3uXphCnI": {
+          "name": "［仮］Sentido Divino"
+        }
+      }
+    },
+    "phbpdnCourageAur": {
+      "name": "［仮］Aura de valor",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "1z8NAZt2O22XPbGw": {
+          "name": "［仮］Aura de Valor"
+        }
+      },
+      "effects": {
+        "cJtDumOL6RUzrBHA": {
+          "name": "［仮］Valeroso"
+        }
+      }
+    },
+    "phbpdnDevotionAu": {
+      "name": "［仮］Aura de devoción",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed]</p>",
+      "effects": {
+        "iKPJ2nBT687zLvTc": {
+          "name": "［仮］Devoto"
+        }
+      }
+    },
+    "phbpdnDevotionSp": {
+      "name": "［仮］Conjuros del Juramento de devoción",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr]{Protección contra el bien y el mal}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplShieldofFa]{Escudo de fe}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAid0000000]{Auxilio}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplZoneofTrut]{Zona de la verdad}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplBeaconofHo]{Señal de esperanza}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Disipar magia}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFreedomofM]{Libertad de movimiento}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGuardianof]{Guardián de la fe}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommune000]{Comunión}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFlameStrik]{Castigo flamígero}</p>"
+    },
+    "phbpdnEpicBoon00": {
+      "name": "［仮］Don épico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p><p>@UUID[Compendium.dnd5e.feats24.Item.phbBoonofTruesig]{Don de visión veraz}</p>"
+    },
+    "phbpdnExtraAttac": {
+      "name": "［仮］Ataque adicional",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbpdnFaithfulSt": {
+      "name": "［仮］Corcel fiel",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFindSteed0]{Hallar corcel}</p>"
+    },
+    "phbpdnFightingSt": {
+      "name": "［仮］Estilo de combate",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{Dotes de estilo de combate}</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbfstBlessedWar caption=false]</p>"
+    },
+    "phbpdnHolyNimbus": {
+      "name": "［仮］Nimbus sagrado",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "k6gGbWQBoLTgqbSG": {
+          "name": "［仮］Nimbus Sagrado"
+        },
+        "V0uofujMuoG0bIfp": {
+          "name": "［仮］Recuperar Uso"
+        }
+      },
+      "effects": {
+        "aWH0EeuCWFgttRma": {
+          "name": "［仮］Nimbus Sagrado"
+        }
+      }
+    },
+    "phbpdnLayOnHands": {
+      "name": "［仮］Imposición de manos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "gXZh9aGHcywV9huC": {
+          "name": "［仮］Curar"
+        },
+        "K6UeXQwTyDHWvis8": {
+          "name": "［仮］Eliminar Veneno"
+        }
+      }
+    },
+    "phbpdnOathOfDevo": {
+      "name": "［仮］Juramento de devoción",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "jxzvTfXzjLzIvQbF": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "jix1tV556sLlpGYr": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "3t0heVzpZV6AClAz": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "1Koj8mZO5gVtRril": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "vplzciS9QHhcjdQt": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "9rAVikjK0DFEkhXH": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "K8RRsq7vmiYuKAAv": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "VuZSFzUklRDrpP5g": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Qji0iHmIWmCZcKt8": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbpdnPaladin000": {
+      "name": "［仮］Paladín",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmChainMail0]{Cota de malla}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmShield0000]{Escudo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongsword0]{Espada larga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepJavelin000]{Jabalina}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Símbolo sagrado (varía)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPriestsPack]{Mochila de sacerdote}</p><p>[[/award 9GP]]</p><p>[[/award 150GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbpdnPaladin000 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "H67dh2nWpE6JMoS2": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Cu9TxxKJqfAOPURY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "AKkVlHKAVYHNqf6q": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "8I26b7hyVhhTyCho": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ETE0AFEPZYVKhGeV": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "4ZvtY8dxJGz7VaDN": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "S2e43900sVur7sOK": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "7Nhpo9BJt103peym": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "sBD0PwAIuNSCs9Px": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "G6XicWkWUTdMTmC9": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "dChGldRqBZQFRIoP": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "bwCLOdauuzoHofil": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mRSh9oUVjLU33e7p": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mhZh3LfLMa15tXee": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FOf5CkGnSs0OlppY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "xNrNjQXdjdqudAk8": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "K0m33nbxbp3BfUKd": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "czWJhEH2Xw1gaXzl": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "tU89l5dpMkYJBBJ5": {
+          "title": "Subclase"
+        },
+        "eK65opSkuSD1C22h": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "WdtO0qeppSNvtel8": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "iZReGwulhKjVqgRD": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "2sq0pcazOXs74X5l": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "dSjz0J0F5cQLvWTd": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "TZP9M5VqcBv8D313": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "g88kf6OtX8abBt5c": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "H2wzREytOuzt7qqC": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "dZtoyI6cd2vRIicZ": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbpdnPaladinsSm": {
+      "name": "［仮］Castigo del paladín",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDivineSmit]{Castigo divino}</p>"
+    },
+    "phbpdnProtection": {
+      "name": "［仮］Aura de protección",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated apply=false]</p><p>[[lookup @abilities.cha.mod]]</p>",
+      "activities": {
+        "nwLsJcC3bXA6i7QZ": {
+          "name": "［仮］Aura de Protección"
+        }
+      },
+      "effects": {
+        "WOJ5r71FCDRmElea": {
+          "name": "［仮］Protegido"
+        }
+      }
+    },
+    "phbpdnRadiantStr": {
+      "name": "［仮］Golpes radiantes",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "peNRQizvyp2vL84H": {
+          "name": "［仮］Golpes Radiantes"
+        }
+      }
+    },
+    "phbpdnRestoringT": {
+      "name": "［仮］Toque restaurador",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "PgTPWedvQHDlQ7LQ": {
+          "name": "［仮］Usar"
+        }
+      }
+    },
+    "phbpdnSacredWeap": {
+      "name": "［仮］Arma sagrada",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "Ew70lNTD8dR3vREt": {
+          "name": "［仮］Encantar"
+        }
+      },
+      "effects": {
+        "sEWDFOuWn47L5860": {
+          "name": "［仮］Arma Sagrada"
+        }
+      }
+    },
+    "phbpdnSmiteOfPro": {
+      "name": "［仮］Castigo de protección",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDivineSmit]{Castigo divino}</p>",
+      "effects": {
+        "EyWEQv8qPwbXyDmA": {
+          "name": "［仮］Castigo de Protección"
+        }
+      }
+    },
+    "phbpdnSpellcasti": {
+      "name": "［仮］Lanzamiento de conjuros",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.b2QVn25z2N1ykWpf]{Adquirir conjuros}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.8yD9Jgp404hfZ9ie]{Lista de conjuros de paladín}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbPaladin000000.JournalEntryPage.A34CXe4HdzXHoBEl#class-features]{tabla de Rasgos de paladín}</p>"
+    },
+    "phbpdnWeaponMast": {
+      "name": "［仮］Dominio de armas",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgeCunningAct": {
+      "name": "［仮］Acción astuta",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Dash]</p><p>&amp;Reference[Disengage]</p><p>&amp;Reference[Hide]</p>",
+      "activities": {
+        "NiI5qEhg9TepZxMh": {
+          "name": "［仮］Esconderse"
+        },
+        "NtS3iThuWWwm8O62": {
+          "name": "［仮］Correr"
+        },
+        "AeCciDTvw3kS583a": {
+          "name": "［仮］Retirarse"
+        }
+      },
+      "effects": {
+        "YLfpwyCVUObRTopP": {
+          "name": "［仮］Ocultándose"
+        }
+      }
+    },
+    "phbrgeCunningStr": {
+      "name": "［仮］Golpe astuto",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned]</p><p>&amp;Reference[Prone]</p>",
+      "activities": {
+        "n64fvJMT9fPUy7DH": {
+          "name": "［仮］Veneno"
+        },
+        "dWcCw1vTWRMx4YzD": {
+          "name": "［仮］Derribar"
+        },
+        "m2bRZ1YeD3yf9nV7": {
+          "name": "［仮］Retirada"
+        },
+        "jR7KqMuPOZYUCDyO": {
+          "name": "［仮］Ataque Furtivo Astuto"
+        }
+      },
+      "effects": {
+        "RazTM6biKVtNtjEW": {
+          "name": "［仮］Golpe Astuto: Envenenado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "La47n2N3VtECtnA9": {
+          "name": "［仮］Golpe Astuto: Derribado"
+        }
+      }
+    },
+    "phbrgeDeviousStr": {
+      "name": "［仮］Golpes taimados",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Unconscious]</p><p>&amp;Reference[Blinded]</p><p>[[/item Cunning Strike activity=Cunning Sneak Attack]]</p>",
+      "activities": {
+        "4TnBjQTJzt9UjUos": {
+          "name": "［仮］Aturdir"
+        },
+        "3eq7lcmpkJJBU2KO": {
+          "name": "［仮］Noquear"
+        },
+        "ki4lIPVGNA0HjEzH": {
+          "name": "［仮］Ofuscar"
+        }
+      },
+      "effects": {
+        "wWFV1p8u9C1TUPg5": {
+          "name": "［仮］Golpes Taimados: Aturdido",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "C2IGgt4PnRMxZVey": {
+          "name": "［仮］Golpes Taimados: Noqueado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "Fb1n6Yk2MlOAckf0": {
+          "name": "［仮］Golpes Taimados: Cegado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbrgeElusive000": {
+      "name": "［仮］Escurridizo",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgeEpicBoon00": {
+      "name": "［仮］Don épico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p><p>@UUID[Compendium.dnd5e.feats24.Item.phbBoonoftheNigh]{Don del espíritu nocturno}</p>"
+    },
+    "phbrgeEvasion000": {
+      "name": "［仮］Evasión",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgeExpertise0": {
+      "name": "［仮］Pericia",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgeFastHands0": {
+      "name": "［仮］Manos rápidas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "G2QVu7o56FSQvuhy": {
+          "name": "［仮］Juego de Manos"
+        },
+        "g6OUYMMm32iPjgCB": {
+          "name": "［仮］Herramientas de Ladrón"
+        },
+        "5pHgM0ZQStN6rIGE": {
+          "name": "［仮］Usar Un Objeto"
+        }
+      }
+    },
+    "phbrgeImprovedCu": {
+      "name": "［仮］Golpe astuto mejorado",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/item Cunning Strike activity=Cunning Sneak Attack]]</p>"
+    },
+    "phbrgeReliableTa": {
+      "name": "［仮］Talento fiable",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "TIw25thHBYEPdKR1": {
+          "name": "［仮］Talento Fiable"
+        }
+      }
+    },
+    "phbrgeRogue00000": {
+      "name": "［仮］Pícaro",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{Armadura de cuero}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Daga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Espada corta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepShortbow00]{Arco corto}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Flechas}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Carcaj}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbtulThievesToo]{Herramientas de ladrón}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBurglarsPac]{Mochila de ladrón}</p><p>[[/award 8GP]]</p><p>[[/award 100GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbrgeRogue00000 inline classes=\"free-rules-embed\"]</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbRogue00000000.JournalEntryPage.gJV8iDqdNhRMLi5r#class-features]{tabla Rasgos de pícaro}</p>",
+      "advancement": {
+        "6zkx7K1uPW2IQ5JA": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "4lvoA3fvGLv15lyc": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "MWgIb29krlDy6YW6": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "py3wJiuRo9A5PlZb": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "hsOIIBWwSrWJvTuc": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "6lgPpApxgrLKsNdH": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "G8gk2pfQ2FIn6lX9": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "bUBIV36rJZHw5GKr": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mC2Y1MpLlQ7uSnvk": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "n1IVdZzKh3PPG915": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Rb7qWhNRuua2brG0": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "bwCLOdauuzoHofil": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mRSh9oUVjLU33e7p": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mhZh3LfLMa15tXee": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FOf5CkGnSs0OlppY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "PbZFa8JfPdQcvr1Q": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "4doj2kFD8sIYiX8X": {
+          "title": "Pericia"
+        },
+        "sqWH6tnUg7jiGaEj": {
+          "title": "Pericia"
+        },
+        "4uOxepnMxb2TYDY4": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "IHbn6EXoBfxHdj7c": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FiaNLovfP6tnY4tD": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "YW6yxOO45ACMgnJT": {
+          "title": "Subclase"
+        },
+        "yp6ZCsT10nGs4J4q": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "OJXVOKQhi05P672u": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "xE00qAIjMdw63Kja": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "q22sm4VsezAltuqE": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "N5TGZDRu7NwVSaq6": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "UH1CrcBv6JRJJxsQ": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "tSxdQdTxlNVE1kdD": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "8tx2HViuTjfSr4D9": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbrgeSecondstor": {
+      "name": "［仮］Trabajo de segunda planta",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Jumping]</p>",
+      "effects": {
+        "qPdh1z9RMd6oBcoj": {
+          "name": "［仮］Trabajo de Segunda Planta"
+        }
+      }
+    },
+    "phbrgeSlipperyMi": {
+      "name": "［仮］Mente escurridiza",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgeSneakAttac": {
+      "name": "［仮］Ataque furtivo",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[lookup @scale.rogue.sneak-attack]]</p>",
+      "activities": {
+        "a1T6nHaqmvbLpyJr": {
+          "name": "［仮］Daño"
+        }
+      }
+    },
+    "phbrgeSteadyAim0": {
+      "name": "［仮］Puntería firme",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "VGVYnecMRcu0f5Sq": {
+          "name": "［仮］Puntería Firme"
+        }
+      }
+    },
+    "phbrgeStrokeOfLu": {
+      "name": "［仮］Golpe de suerte",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "y4PG8Ow1eNEle580": {
+          "name": "［仮］Golpe de Suerte"
+        }
+      }
+    },
+    "phbrgeSupremeSne": {
+      "name": "［仮］Sigilo supremo",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Hide]</p><p>&amp;Reference[Three-Quarters Cover]</p><p>&amp;Reference[Total Cover]</p>"
+    },
+    "phbrgeThief00000": {
+      "name": "［仮］Ladrón",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "52x82ltPXCgmrh1K": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "MlEcUhyGRGitfiUJ": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "aNcqA4J0puHsYiyv": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Q45sJX4IS3NbsrtV": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbrgeThiefsRefl": {
+      "name": "［仮］Reflejos de ladrón",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgeThievesCan": {
+      "name": "［仮］Jerga de ladrones",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbCreatingAChar.JournalEntryPage.t1WP9VEevo4TOTXw#choose-languages]{Creación de personaje}</p>"
+    },
+    "phbrgeUncannyDod": {
+      "name": "［仮］Esquiva asombrosa",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "7krJIcGhZl9RqzYl": {
+          "name": "［仮］Esquiva Asombrosa"
+        }
+      }
+    },
+    "phbrgeUseMagicDe": {
+      "name": "［仮］Usar objeto mágico",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d6]]</p><p>[[/skill arc]]</p>",
+      "effects": {
+        "FZWFvTtuOvMIj003": {
+          "name": "［仮］Bonificación de Vinculación",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbrgeWeaponMast": {
+      "name": "［仮］Dominio de armas",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgrDefensiveT": {
+      "name": "［仮］Tácticas defensivas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "ioagLQG0o1axCBtr": {
+          "name": "［仮］Defensa Contra Múltiples Ataques"
+        }
+      },
+      "effects": {
+        "oviiTMxQRTnne9oc": {
+          "name": "［仮］Defensa Contra Múltiples Ataques"
+        }
+      }
+    },
+    "phbrgrDeftExplor": {
+      "name": "［仮］Explorador diestro",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgrEpicBoon00": {
+      "name": "［仮］Don épico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p><p>@UUID[Compendium.dnd5e.feats24.Item.phbBoonofDimensi]{Don de viaje dimensional}</p>"
+    },
+    "phbrgrExpertise0": {
+      "name": "［仮］Pericia",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgrExtraAttac": {
+      "name": "［仮］Ataque adicional",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgrFavoredEne": {
+      "name": "［仮］Enemigo predilecto",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHuntersMar]{Marca del cazador}</p>"
+    },
+    "phbrgrFeralSense": {
+      "name": "［仮］Sentidos ferales",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "ji48r1IGeRKQhpi9": {
+          "name": "［仮］Sentidos Ferales"
+        }
+      }
+    },
+    "phbrgrFightingSt": {
+      "name": "［仮］Estilo de combate",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.sbHImaCB8ZMEHYkb]{Dotes de estilo de combate}</p><p>@Embed[Compendium.dnd5e.classes24.Item.phbfstDruidicWar caption=false]</p>"
+    },
+    "phbrgrFoeSlayer0": {
+      "name": "［仮］Azote de enemigos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHuntersMar]{Marca del cazador}</p>",
+      "activities": {
+        "GG4mc3Bw4ArJEUJY": {
+          "name": "［仮］Daño Mejorado de Marca del Cazador"
+        }
+      }
+    },
+    "phbrgrHunter0000": {
+      "name": "［仮］Cazador",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "wacj6x75L5ZaZUky": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "4nA7C6uQhBJBtWdS": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "gBE1JZA0jf6dglQu": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "1P4RbYyrzFoutFrj": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbrgrHuntersLor": {
+      "name": "［仮］Saber del cazador",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgrHuntersPre": {
+      "name": "［仮］Presa del cazador",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "Ek6m8ZY5Df7Mp6DO": {
+          "name": "［仮］Daño"
+        }
+      }
+    },
+    "phbrgrNaturesVei": {
+      "name": "［仮］Velo de la naturaleza",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "E54BKGckr7WLLLqf": {
+          "name": "［仮］Velo"
+        }
+      },
+      "effects": {
+        "NOSQczI2MCQ5Ha8F": {
+          "name": "［仮］Velado"
+        }
+      }
+    },
+    "phbrgrPreciseHun": {
+      "name": "［仮］Cazador preciso",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgrRanger0000": {
+      "name": "［仮］Explorador",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmStuddedLea]{Armadura de cuero tachonado}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Espada corta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongbow000]{Arco largo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Flechas}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Carcaj}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagDruidicFocu]{Foco druídico (varía)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbdfcSprigofmis]{Ramita de muérdago}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagExplorersPa]{Mochila de explorador}</p><p>[[/award 7GP]]</p><p>[[/award 150GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbrgrRanger0000 inline classes=\"free-rules-embed\"]</p>",
+      "advancement": {
+        "tGf0hPcdu2TIQdgN": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "R77BAIzMfcPq0urg": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "0XJhkNDTm9P3K5n3": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "onoWzEIWhrrG4QJt": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "fEmkkyi2Z6qGfYOZ": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "fy2LFc8UC9PTq4aF": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Yscwm2LPBUNjW0pk": {
+          "title": "Pericia"
+        },
+        "tfv4CeK2F4fdZMMi": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "yMKZmo7nE6oSFMD0": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "zurYQjBBNQW92SAz": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "c3CqyzFeTFA5Yq8u": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "e1EWIvBos04kIm4n": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "M9VOxnHqo0qYtwGb": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "bwCLOdauuzoHofil": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mRSh9oUVjLU33e7p": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mhZh3LfLMa15tXee": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FOf5CkGnSs0OlppY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "DOENALOWWjAUHzb7": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FksFWNV4X4lTFlvO": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "PLqssMc398jEsEW4": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "wzh6lW4bOlQy4geS": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "2Wma1d7xii6GUWC9": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "iYdu1uOqAnHGWIZY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "eJTiCO9yVqCP1Ptd": {
+          "title": "Subclase"
+        },
+        "3trTn2JpXbZ6X24q": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "H1iv8RH9TOVH30qO": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "knFte4PvZAtHAcFJ": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "TehnIJlh1drGLjpj": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "491B9spyMvoNt2ij": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "AtKKnCoTLBqSxhCh": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "cvPNAaphQTdoQqAb": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "wXbfWOQp62GRMMlZ": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Fu3uIg8onmQ45JBX": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbrgrRelentless": {
+      "name": "［仮］Cazador implacable",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbrgrRoving0000": {
+      "name": "［仮］Errante",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "J9RWCSmYGnP0fkn1": {
+          "name": "［仮］Errante"
+        }
+      }
+    },
+    "phbrgrSpellcasti": {
+      "name": "［仮］Lanzamiento de conjuros",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.b2QVn25z2N1ykWpf]{Adquirir conjuros}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.5HnIk6HsrSxkvkz5]{Lista de conjuros de explorador}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbRanger0000000.JournalEntryPage.fgzoeAJE4EEUSOYQ#class-features]{tabla Rasgos de explorador}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Curar heridas}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplEnsnaringS]{Castigo apresador}</p>"
+    },
+    "phbrgrSuperiorDe": {
+      "name": "［仮］Defensa superior del cazador",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "KAgnJeRtqjDeYJ2S": {
+          "name": "［仮］Resistencias"
+        }
+      },
+      "effects": {
+        "jZGIulxQFLY7uRDe": {
+          "name": "［仮］Defensa del Cazador: Ácido"
+        },
+        "HybTLXiZgGa3t61e": {
+          "name": "［仮］Defensa del Cazador: Contundente"
+        },
+        "6z5fLOHiOiHHcuac": {
+          "name": "［仮］Defensa del Cazador: Frío"
+        },
+        "DW6JJBsbBtR1Z75R": {
+          "name": "［仮］Defensa del Cazador: Fuego"
+        },
+        "2kTlaPSpacxduIm7": {
+          "name": "［仮］Defensa del Cazador: Fuerza"
+        },
+        "5ZizSWuVy8cy77K1": {
+          "name": "［仮］Defensa del Cazador: Relámpago"
+        },
+        "fcFLysPw4llFTQsg": {
+          "name": "［仮］Defensa del Cazador: Necrótico"
+        },
+        "8Uf0Dw8A3l7CI8Fd": {
+          "name": "［仮］Defensa del Cazador: Perforante"
+        },
+        "PpWYucbhugNEIBJ7": {
+          "name": "［仮］Defensa del Cazador: Veneno"
+        },
+        "BbvC3rh4RDmi06XI": {
+          "name": "［仮］Defensa del Cazador: Psíquico"
+        },
+        "IFg9ae4ZyhMDPa3m": {
+          "name": "［仮］Defensa del Cazador: Radiante"
+        },
+        "30KWef6vBjF8RChr": {
+          "name": "［仮］Defensa del Cazador: Cortante"
+        },
+        "P7YUT6Y1NXGpo5Er": {
+          "name": "［仮］Defensa del Cazador: Trueno"
+        }
+      }
+    },
+    "phbrgrSuperiorHu": {
+      "name": "［仮］Presa superior del cazador",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "yqOAxbsX16RkOx06": {
+          "name": "［仮］Daño"
+        }
+      }
+    },
+    "phbrgrTireless00": {
+      "name": "［仮］Incansable",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "T17ZXCxvxeDwPoz5": {
+          "name": "［仮］Puntos de Golpe Temporales"
+        },
+        "y2cSZJxteG7Yew0u": {
+          "name": "［仮］Reducir Agotamiento"
+        }
+      }
+    },
+    "phbrgrWeaponMast": {
+      "name": "［仮］Dominio de armas",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbscrArcaneApot": {
+      "name": "［仮］Apoteosis arcana",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbscrDraconicRe": {
+      "name": "［仮］Resiliencia dracónica",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "ZoJYjZ3KGM30khz3": {
+          "name": "［仮］Resiliencia Dracónica: Armadura"
+        },
+        "vMrqtNbCcIgCcl1Q": {
+          "name": "［仮］Resiliencia Dracónica: Puntos de Golpe"
+        }
+      }
+    },
+    "phbscrDraconicSo": {
+      "name": "［仮］Hechicería dracónica",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "L6ggzptPm0jk4nxC": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "3ptQZs8Z30J3e8MH": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Rr3BfHIS9JdX6c5X": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "zWNxZUTJugO6duSj": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "EgVTydL5IkLS1uph": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "VLhcXqbjyXnCbXTP": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "nQwB2GYHgvg5IRhf": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "zKCculAFWxVPXhnA": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "8UnvG3X4TR3MpCGe": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbscrDraconicSp": {
+      "name": "［仮］Conjuros dracónicos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAlterSelf0]{Alterar el propio aspecto}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplChromaticO]{Orbe cromático}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Orden imperiosa}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDragonsBre]{Aliento de dragón}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFear000000]{Terror}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFly0000000]{Volar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplArcaneEye0]{Ojo arcano}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCharmMonst]{Hechizar monstruo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLegendLore]{Conocer las leyendas}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSummonDrag]{Invocar dragón}</p>"
+    },
+    "phbscrDragonComp": {
+      "name": "［仮］Compañero dracónico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSummonDrag]{Invocar dragón}</p>",
+      "activities": {
+        "8HTVZ32kirDLNqOu": {
+          "name": "［仮］Gastar Uso"
+        }
+      }
+    },
+    "phbscrDragonWing": {
+      "name": "［仮］Alas de dragón",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "W3TaYUpTcgqAtLD7": {
+          "name": "［仮］Alas de Dragón"
+        },
+        "j52NY9ULfqEFdnDm": {
+          "name": "［仮］Recuperar Uso"
+        }
+      },
+      "effects": {
+        "RZklxO114TnQQDyG": {
+          "name": "［仮］Alado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbscrElementalA": {
+      "name": "［仮］Afinidad elemental",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "RDl054AHObOn4Lf9": {
+          "name": "［仮］Ácido"
+        },
+        "8c416jhRGbwBaFtn": {
+          "name": "［仮］Frío"
+        },
+        "QtWZ4Z7tGn9FhBMI": {
+          "name": "［仮］Fuego"
+        },
+        "HIZjwCtrr9r9EDet": {
+          "name": "［仮］Relámpago"
+        },
+        "SV6ewryKJ1bBxeyD": {
+          "name": "［仮］Veneno"
+        }
+      }
+    },
+    "phbscrEpicBoon00": {
+      "name": "［仮］Don épico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p><p>@UUID[Compendium.dnd5e.feats24.Item.phbBoonofDimensi]{Don de viaje dimensional}</p>"
+    },
+    "phbscrFontOfMagi": {
+      "name": "［仮］Fuente de magia",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "rYDgagyWjp6f3jtO": {
+          "name": "［仮］Recuperar Espacio de Conjuro"
+        },
+        "qAphJay1yKd7VWxH": {
+          "name": "［仮］Recuperar Puntos de Hechicería"
+        }
+      }
+    },
+    "phbscrInnateSorc": {
+      "name": "［仮］Hechicería innata",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "mh49lCJGuCDeiyB8": {
+          "name": "［仮］Hechicería Innata"
+        }
+      },
+      "effects": {
+        "WtiHwWONdmCOeSDR": {
+          "name": "［仮］Hechicería Innata",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbscrMetamagic0": {
+      "name": "［仮］Metamagia",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbscrSorcerer00": {
+      "name": "［仮］Hechicero",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepSpear00000]{Lanza}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Daga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Foco arcano (varía)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcCrystal000]{Cristal}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagDungeoneers]{Mochila de explorador de mazmorras}</p><p>[[/award 28GP]]</p><p>[[/award 50GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbscrSorcerer00 inline classes=\"free-rules-embed\"]</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSorcerer00000.JournalEntryPage.fsqRUA4acVXH4I3O#class-features]{tabla Rasgos de hechicero}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbCreatingAChar.JournalEntryPage.vcs4jfEKRxPCsgXm]{Multiclase}</p>",
+      "advancement": {
+        "wu4INYdfnMUSeDqH": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "preISmaDhLpsoWqy": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "c5fRAxTbRHamZM7M": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "SihgGDvXjAktGkt1": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "vGoDRNITjHNqxW1z": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "g3PLJU1zYyUrHCY0": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "bwCLOdauuzoHofil": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mRSh9oUVjLU33e7p": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mhZh3LfLMa15tXee": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FOf5CkGnSs0OlppY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "DUHZI0oND7OQ6lox": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "zMjMi0B3XrcQMqAS": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "nIaa61I4SSnwAQvz": {
+          "title": "Metamagia"
+        },
+        "q7N6Am8hFSq15JTl": {
+          "title": "Subclase"
+        },
+        "XzTd1a6iGhCAqMs3": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "7xtY4ilruYHMPFfM": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "nFvwOhQGBMwm07Fa": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mQyTV3LMkMQT1zfO": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "EgWvwpbMp6gDqqiT": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbscrSorcerousR": {
+      "name": "［仮］Restauración hechiceril",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "H8hZYUmd4BHU3mek": {
+          "name": "［仮］Restaurar Puntos de Hechicería"
+        }
+      }
+    },
+    "phbscrSorceryInc": {
+      "name": "［仮］Hechicería encarnada",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "qSLk2DaH21SNZxve": {
+          "name": "［仮］Restaurar Hechicería Innata"
+        }
+      }
+    },
+    "phbscrSpellcasti": {
+      "name": "［仮］Lanzamiento de conjuros",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.b2QVn25z2N1ykWpf]{Adquirir conjuros}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.VfZ5mH2ZuyFq82Ga]{Lista de conjuros de hechicero}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLight00000]{Luz}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{Prestidigitación}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplShockingGr]{Agarre electrizante}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSorcerousB]{Estallido mágico}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSorcerer00000.JournalEntryPage.fsqRUA4acVXH4I3O#class-features]{tabla Rasgos de hechicero}</p>"
+    },
+    "phbwlkBookOfShad": {
+      "name": "［仮］Libro de las sombras",
+      "activities": {
+        "EJ5pgHCVyUKpX00e": {
+          "name": "［仮］Ataque"
+        }
+      }
+    },
+    "phbwlkContactPat": {
+      "name": "［仮］Contactar con el patrón",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplContactOth]{Contactar con otro plano}</p>"
+    },
+    "phbwlkDarkOnesBl": {
+      "name": "［仮］Bendición del Oscuro",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "p3YSnjGDlLIbiLpC": {
+          "name": "［仮］Curar"
+        }
+      }
+    },
+    "phbwlkDarkOnesOw": {
+      "name": "［仮］Suerte propia del Oscuro",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "4A1lkH3i3azHU1YQ": {
+          "name": "［仮］Suerte"
+        }
+      }
+    },
+    "phbwlkEldritchIn": {
+      "name": "［仮］Invocaciones arcanas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.classes24.Item.phbinvPactTome00]{Pacto del tomo}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbWarlock000000.JournalEntryPage.FA4hxx49eazhISIt]{Opciones de invocaciones sobrenaturales}</p><p>[[lookup @scale.warlock.invocations-known]]</p>"
+    },
+    "phbwlkEldritchMa": {
+      "name": "［仮］Maestro arcano",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "ySE8596WjBPyBt2W": {
+          "name": "［仮］Maestro Arcano"
+        }
+      }
+    },
+    "phbwlkEpicBoon00": {
+      "name": "［仮］Don épico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p><p>@UUID[Compendium.dnd5e.feats24.Item.phbBoonofFate000]{Don del destino}</p>"
+    },
+    "phbwlkFiendPatro": {
+      "name": "［仮］Patrón infernal",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "EyDjHPlaiU9pcKWc": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "pkjDsDeyI1xHOSDb": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "hEHLXeuzpfLUyPbb": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "BXdX73NWYsGIrZyc": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "BL0KO6NHMdWDzORz": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "RQGbS50hbBG90d1e": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "HI0odgqJuVranhPH": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "Aqu6VkaM9Z70GTtM": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbwlkFiendSpell": {
+      "name": "［仮］Conjuros infernales",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplBurningHan]{Manos ardientes}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Orden imperiosa}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplScorchingR]{Rayo abrasador}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSuggestion]{Sugestión}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Nube apestosa}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireShield]{Escudo de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofFire]{Muro de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGeas000000]{Geas}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplInsectPlag]{Plaga de insectos}</p>"
+    },
+    "phbwlkFiendishRe": {
+      "name": "［仮］Resiliencia infernal",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "JdULzod722VVpgZx": {
+          "name": "［仮］Resiliencia Infernal: Ácido"
+        },
+        "JjA9Jda2qeK6Tpxk": {
+          "name": "［仮］Resiliencia Infernal: Contundente"
+        },
+        "rhUc7IVz5XTphPRp": {
+          "name": "［仮］Resiliencia Infernal: Frío"
+        },
+        "GvzW5wzRBfjFqye7": {
+          "name": "［仮］Resiliencia Infernal: Fuego"
+        },
+        "UZ00jXoUKfevQhxQ": {
+          "name": "［仮］Resiliencia Infernal: Relámpago"
+        },
+        "iMBfFAs7UwqdgSI5": {
+          "name": "［仮］Resiliencia Infernal: Necrótico"
+        },
+        "G0Ed5szAi1vUFCf7": {
+          "name": "［仮］Resiliencia Infernal: Perforante"
+        },
+        "3Uw7a9ldJtxHam1x": {
+          "name": "［仮］Resiliencia Infernal: Veneno"
+        },
+        "loTaIaBwUsMSzpdW": {
+          "name": "［仮］Resiliencia Infernal: Psíquico"
+        },
+        "F8szMcfuxVxXJ7sf": {
+          "name": "［仮］Resiliencia Infernal: Radiante"
+        },
+        "7oATkYAfEZzx6F5P": {
+          "name": "［仮］Resiliencia Infernal: Cortante"
+        },
+        "6BHlD7hrfHUEfum5": {
+          "name": "［仮］Resiliencia Infernal: Trueno"
+        }
+      }
+    },
+    "phbwlkHurlThroug": {
+      "name": "［仮］Arrojar a través del Infierno",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated]</p>",
+      "activities": {
+        "vIY5Deb2vCh5POdP": {
+          "name": "［仮］Arrojar A Través del Infierno"
+        },
+        "0e3VQjiAyCisCoxN": {
+          "name": "［仮］Recuperar Uso"
+        }
+      }
+    },
+    "phbwlkMagicalCun": {
+      "name": "［仮］Astucia mágica",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "EK3yOTVml5LbmpmQ": {
+          "name": "［仮］Recuperar Espacios de Conjuro de Pacto"
+        }
+      }
+    },
+    "phbwlkMysticArca": {
+      "name": "［仮］Arcano místico",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "vU3Qgfor0qryKp5Q": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "QYz2YofPZodLOxWE": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "IpPxk9slDo87T3Pj": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "1KvdZINFnTrQEsqx": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbwlkPactMagic0": {
+      "name": "［仮］Magia de pacto",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.iBFe4NyaCUinDoz3]{reglas de lanzamiento de conjuros}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.sSzagq8GvYXpfmfs]{Lista de conjuros de brujo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplEldritchBl]{Descarga sobrenatural}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPrestidigi]{Prestidigitación}</p><p>[[lookup @scale.warlock.cantrips-known]]</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbWarlock000000.JournalEntryPage.znue6EaGDDXgeQb0#class-features]{tabla Rasgos de brujo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCharmPerso]{Hechizar persona}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHex0000000]{Maleficio}</p><p>[[lookup @scale.warlock.max-prepared]]</p>"
+    },
+    "phbwlkWarlock000": {
+      "name": "［仮］Brujo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{Armadura de cuero}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepSickle0000]{Hoz}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Daga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Foco arcano (varía)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcOrb0000000]{Orbe}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phiPN9UzkXk3i5xh]{Libro}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagScholarsPac]{Mochila de erudito}</p><p>[[/award 15GP]]</p><p>[[/award 100GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbwlkWarlock000 inline classes=\"free-rules-embed\"]</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbWarlock000000.JournalEntryPage.znue6EaGDDXgeQb0#class-features]{tabla Rasgos de brujo}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbCreatingAChar.JournalEntryPage.vcs4jfEKRxPCsgXm]{Multiclase}</p>",
+      "advancement": {
+        "viu0ntZhrve35HNy": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "yjm7B73po6OV5DPi": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "IUkGspfJYbVXFLjw": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "sDYsem2WwWHtRGj9": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "T6SDpQI1L8qivGUw": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "E698BngQ7tgxYG9T": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "bwCLOdauuzoHofil": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mRSh9oUVjLU33e7p": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mhZh3LfLMa15tXee": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FOf5CkGnSs0OlppY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "HucmTSEzIq7OeJr7": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "dZ29O2QGbIsj25Vg": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "KTLPtUpPuGbXWiap": {
+          "title": "Subclase"
+        },
+        "v3lym1uxhRr5SHcH": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "xMtpuEuf5g6C8cqA": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "pNAJJ0MCkjHO2ZK1": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "W9auMtMHTf0KV1Xw": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "9LblGv17rkWDNni2": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "4XUbrDNUSRAH6TqT": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "yB5RTWToMnl2sB6c": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "8I38hJ6buQAYd1QL": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbwzdArcaneReco": {
+      "name": "［仮］Recuperación arcana",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[(@classes.wizard.levels / 2)]]</p>"
+    },
+    "phbwzdEmpoweredE": {
+      "name": "［仮］Evocación potenciada",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "24lZHflqzcwoBev5": {
+          "name": "［仮］Daño"
+        }
+      }
+    },
+    "phbwzdEpicBoon00": {
+      "name": "［仮］Don épico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbFeats00000000.JournalEntryPage.GxfrwkJbrIvn7reC]{Dotes de don épico}</p><p>@UUID[Compendium.dnd5e.feats24.Item.phbBoonofSpellRe]{Don de recuerdo de conjuros}</p>"
+    },
+    "phbwzdEvocationS": {
+      "name": "［仮］Erudito en evocación",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz]{Lista de conjuros de mago}</p>"
+    },
+    "phbwzdEvoker0000": {
+      "name": "［仮］Evocador",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "advancement": {
+        "NElqwo5qeP2KjewN": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "MnGUHDUfl1pqbwJK": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "vyrvNKiCAYyJcR9l": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "GeBj8GgEaEGUkxxL": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    },
+    "phbwzdMemorizeSp": {
+      "name": "［仮］Memorizar conjuro",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbwzdOverchanne": {
+      "name": "［仮］Sobrecargar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "w09009Qtx2IuGeS9": {
+          "name": "［仮］Primer Uso"
+        },
+        "yPyi96Y94w5DannJ": {
+          "name": "［仮］Segundo+ Uso"
+        }
+      }
+    },
+    "phbwzdPotentCant": {
+      "name": "［仮］Truco potente",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbwzdRitualAdep": {
+      "name": "［仮］Adepto a los rituales",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.YSB1QtxZW2BI9f4Y#casting-without-slots]{Ritual}</p>"
+    },
+    "phbwzdScholar000": {
+      "name": "［仮］Erudito",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbwzdSculptSpel": {
+      "name": "［仮］Esculpir conjuros",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbwzdSignatureS": {
+      "name": "［仮］Conjuros característicos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "XFWgZtgTNIvimlWz": {
+          "name": "［仮］Hacer Característicos"
+        },
+        "wdegZibcbQM4SzRI": {
+          "name": "［仮］Gastar Primer Conjuro"
+        },
+        "LKpjpqgxudgXOIIZ": {
+          "name": "［仮］Gastar Segundo Conjuro"
+        }
+      },
+      "effects": {
+        "FTQVlTQlkrgD3rwq": {
+          "name": "［仮］Característicos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "phbwzdSpellMaste": {
+      "name": "［仮］Maestría de conjuros",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "bT2LjQRvFei2uzIl": {
+          "name": "［仮］Dominar Conjuro"
+        }
+      },
+      "effects": {
+        "P5SxPZNi4KPzW8dD": {
+          "name": "［仮］Dominado"
+        }
+      }
+    },
+    "phbwzdSpellcasti": {
+      "name": "［仮］Lanzamiento de conjuros",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.b2QVn25z2N1ykWpf]{Adquirir conjuros}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz]{Lista de conjuros de mago}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLight00000]{Luz}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMageHand00]{Mano de mago}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofFrost]{Rayo de escarcha}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbWizard0000000.JournalEntryPage.g7cMRWzsgAsEF7zC#class-features]{tabla Rasgos de mago}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplIdentify00]{Identificar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Detectar magia}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFeatherFal]{Caída de pluma}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMageArmor0]{Armadura de mago}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi]{Proyectil mágico}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSleep00000]{Dormir}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplThunderwav]{Ola atronadora}</p>"
+    },
+    "phbwzdWizard0000": {
+      "name": "［仮］Mago",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Daga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Foco arcano (varía)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastón (Quarterstaff)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Toga}</p><p>@UUID[Compendium.dnd5e.items.Item.LBajgahniRJbAgDr]{Libro de conjuros}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagScholarsPac]{Mochila de erudito}</p><p>[[/award 5GP]]</p><p>[[/award 55GP]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.phbAppendixClass.JournalEntryPage.phbwzdWizard0000 inline classes=\"free-rules-embed\"]</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbWizard0000000.JournalEntryPage.g7cMRWzsgAsEF7zC#class-features]{tabla Rasgos de mago}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbCreatingAChar.JournalEntryPage.vcs4jfEKRxPCsgXm]{Multiclase}</p>",
+      "advancement": {
+        "a16u6wgnJQq8HMoq": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "2whBHO3s8fBYBEWi": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "JTCSb4dfm8Auy6WD": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "tQSiUAW1DhfY3Idi": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "rZqSZS149KxDBwjI": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ssLPH7qn9DUncfJ1": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "bwCLOdauuzoHofil": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mRSh9oUVjLU33e7p": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "mhZh3LfLMa15tXee": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "FOf5CkGnSs0OlppY": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "EvuUhx2TrDAsAxgN": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ZTnATJgznTj4W6ZG": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "S1H3INPWaAiRkB6G": {
+          "title": "Erudito"
+        },
+        "KTYjh1MKLvOtrZ3u": {
+          "title": "Subclase"
+        },
+        "4ImCjedK6yWbC2ni": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "73lag0NN0ElcSq94": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "IxWyp7l1BPCaw3jl": {
+          "title": "［日本語プレースホルダー］"
+        },
+        "ZIWoRmmzRs9v7AWv": {
+          "title": "［日本語プレースホルダー］"
+        }
+      }
+    }
+  }
+}

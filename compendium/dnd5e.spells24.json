@@ -1,0 +1,5340 @@
+{
+  "label": "呪文",
+  "folders": {
+    "1st Level": "［仮］1st Level",
+    "2nd Level": "［仮］2nd Level",
+    "3rd Level": "［仮］3rd Level",
+    "4th Level": "［仮］4th Level",
+    "5th Level": "［仮］5th Level",
+    "6th Level": "［仮］6th Level",
+    "7th Level": "［仮］7th Level",
+    "8th Level": "［仮］8th Level",
+    "9th Level": "［仮］9th Level",
+    "Cantrips": "［仮］Cantrips",
+    "Supplemental Items": "［仮］Supplemental Items"
+  },
+  "entries": {
+    "phbEvilAndGoodPr": {
+      "name": "［仮］Protección contra el bien y el mal",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>",
+      "activities": {
+        "zFTMr0vFdY214UIY": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "0WW6DMPuabIZh1Tv": {
+          "name": "［仮］Protegido",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbFaithfulHound": {
+      "name": "［仮］Mastín fiel de Mordenkainen",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "oXwEMXLXZLw2Ub0g": {
+          "name": "［仮］Invocar"
+        },
+        "vIOe9RHtAUBrnsR6": {
+          "name": "［仮］Mover Mastín"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbMagnificentMa": {
+      "name": "［仮］Mansión magnífica de Mordenkainen",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "N0agqO0OhJMU6cEB": {
+          "name": "［仮］Crear Puerta"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbPhantasmalFor": {
+      "name": "［仮］Fuerza fantasmal",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Study]</p><p>[[/check ability=int skill=inv dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "5LLVXOLZf1fTstUw": {
+          "name": "［仮］Lanzar"
+        },
+        "QCUpctimdMH6E6F8": {
+          "name": "［仮］Daño de la Fantasmagoría"
+        }
+      },
+      "effects": {
+        "QyPQcXhcl8sTDQ3d": {
+          "name": "［仮］Percibiendo Ilusiones",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Study]</p><p>[[/check ability=int skill=inv]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbPrivateSanctu": {
+      "name": "［仮］Sanctasanctórum privado de Mordenkainen",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Darkvision]</p>",
+      "activities": {
+        "MoyU67fLjbEiZLGE": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbProtectionFro": {
+      "name": "［仮］Protección contra energía",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "rIHvDrlENxFLbUQw": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "RrJ5b1A9TghFe5QK": {
+          "name": "［仮］Protección Contra Ácido",
+          "description": ""
+        },
+        "xDm8bqlMGiPq7nlt": {
+          "name": "［仮］Protección Contra Frío",
+          "description": ""
+        },
+        "DsflUNYKqETaLgxG": {
+          "name": "［仮］Protección Contra Fuego",
+          "description": ""
+        },
+        "0ODEqmz3M45lwd8q": {
+          "name": "［仮］Protección Contra Relámpago",
+          "description": ""
+        },
+        "M13rFIPjAIMwKzQp": {
+          "name": "［仮］Protección Contra Trueno",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbSanctuary0000": {
+      "name": "［仮］Santuario",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=wis dc=@attributes.spell.dc format=long]]</p>",
+      "activities": {
+        "2iUeoKysfdtmK0kZ": {
+          "name": "［仮］Lanzar"
+        },
+        "6TdVnZPI3lxQrycI": {
+          "name": "［仮］Salvación del Objetivo"
+        }
+      },
+      "effects": {
+        "OuM8iKhckcDKavOx": {
+          "name": "［仮］Protegido",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=wis format=long]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplAcidSplash": {
+      "name": "［仮］Salpicadura ácida",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "eOJpSDmq0JkmzpAV": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplAid0000000": {
+      "name": "［仮］Auxilio",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "2JEDs5yWXLOYGN9m": {
+          "name": "［仮］Curar"
+        }
+      },
+      "effects": {
+        "XyGKCCrIhrFlixG8": {
+          "name": "［仮］Nivel 2: +5 PG Máximos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "cTNQ2KRJLj4CRpQJ": {
+          "name": "［仮］Nivel 3: +10 PG Máximos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "6hOGzq87iQntkHE5": {
+          "name": "［仮］Nivel 4: +15 PG Máximos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "Fs7zeTW4u9SvteWO": {
+          "name": "［仮］Nivel 5: +20 PG Máximos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "o1Gvp7nIrEHqdn3g": {
+          "name": "［仮］Nivel 6: +25 PG Máximos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "n4jjrd9bNOaDkos7": {
+          "name": "［仮］Nivel 7: +30 PG Máximos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "EHMDA2J47jwUUTKu": {
+          "name": "［仮］Nivel 8: +35 PG Máximos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "YnQP5Rd6w5NwZVLN": {
+          "name": "［仮］Nivel 9: +40 PG Máximos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplAlarm00000": {
+      "name": "［仮］Alarma",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Lanzar Sobre Un Área"
+        },
+        "gXbhFkULaCTcB0WJ": {
+          "name": "［仮］Lanzar Sobre Puerta o Ventana"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplAlterSelf0": {
+      "name": "［仮］Alterar el propio aspecto",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Adaptación Acuática"
+        },
+        "wQGpfux8qzcvwsDo": {
+          "name": "［仮］Cambiar Apariencia"
+        },
+        "dQnMvyjoGqhgl9wP": {
+          "name": "［仮］Armas Naturales"
+        },
+        "SEwXqOHdPCyejSYR": {
+          "name": "［仮］Ataque: Garras"
+        },
+        "osceJQzUOQPJ9CLn": {
+          "name": "［仮］Ataque: Colmillos/Cuernos"
+        },
+        "eHtpASAnamFUc69H": {
+          "name": "［仮］Ataque: Pezuñas"
+        }
+      },
+      "effects": {
+        "6SL9vuAkx7nAfS5D": {
+          "name": "［仮］Adaptación Acuática",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "1jrUeJtfZMGhJOZa": {
+          "name": "［仮］Apariencia Alterada",
+          "description": ""
+        },
+        "baEBDez6IgWNpkSX": {
+          "name": "［仮］Arma Natural",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplAnimalFrie": {
+      "name": "［仮］Encantar animal",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[charmed apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "55NWwccKvMKQPL4h": {
+          "name": "［仮］Hechizado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[charmed apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplAnimalMess": {
+      "name": "［仮］Mensajero animal",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "jubviBNu11G84UZd": {
+          "name": "［仮］Portando Mensaje",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplAnimalShap": {
+      "name": "［仮］Aspectos animales",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "LvwieXlKiCmNPEZW": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplAnimateDea": {
+      "name": "［仮］Animar a los muertos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmSkeleton000000]{Esqueleto}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmZombie00000000]{Zombi}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplAnimateObj": {
+      "name": "［仮］Animar objetos",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Dodge]</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbtaoAnimatedOb]{Diminuto}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbsaoAnimatedOb]{Pequeño}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbmaoAnimatedOb]{Mediano}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phblaoAnimatedOb]{Grande}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbhaoAnimatedOb]{Enorme}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplAntilifeSh": {
+      "name": "［仮］Caparazón antivida",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "IrE5td3goSQtcc0U": {
+          "name": "［仮］Caparazón Antivida",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplAntimagicF": {
+      "name": "［仮］Campo antimagia",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Disipar magia}</p>",
+      "activities": {
+        "OxII9yaa3KpRduWZ": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplAntipathyS": {
+      "name": "［仮］Antipatía/simpatía",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Frightened apply=false]</p><p>&amp;Reference[Charmed apply=false]</p>",
+      "activities": {
+        "BcL0t9o1WyOIZ5El": {
+          "name": "［仮］Lanzar"
+        },
+        "VlGQ41g1j0LeL8QY": {
+          "name": "［仮］Salvación de Antipatía"
+        },
+        "J6kTEeQc2cCyfppj": {
+          "name": "［仮］Salvación de Simpatía"
+        }
+      },
+      "effects": {
+        "bW6xZzK4dmulRmUT": {
+          "name": "［仮］Antipatía",
+          "description": ""
+        },
+        "Cz9yMSQmtWRnz81Z": {
+          "name": "［仮］Simpatía",
+          "description": ""
+        },
+        "aNztI08V5rN4s5mF": {
+          "name": "［仮］Asustado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Frightened apply=false]</p><p>[[/save ability=wis format=long]]</p>"
+        },
+        "pkTbvXvccMakDjyU": {
+          "name": "［仮］Hechizado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplArcaneEye0": {
+      "name": "［仮］Ojo arcano",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplArcaneLock": {
+      "name": "［仮］Cerradura arcana",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplArcaneVigo": {
+      "name": "［仮］Vigor arcano",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "5paXkJ6hEw07yl8g": {
+          "name": "［仮］Lanzar"
+        },
+        "UnCRwxuITUjxr7On": {
+          "name": "［仮］Gastar D6 Dados de Golpe"
+        },
+        "VeaLn0Cz180Qr9Sg": {
+          "name": "［仮］Gastar D8 Dados de Golpe"
+        },
+        "784lF9gaalArLsPs": {
+          "name": "［仮］Gastar D10 Dados de Golpe"
+        },
+        "Kkp5dxHq1yK2WOGI": {
+          "name": "［仮］Gastar D12 Dados de Golpe"
+        },
+        "H7hUZ2QYED0myy5Z": {
+          "name": "［仮］Gastar D12 Dados de Golpe"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplAstralProj": {
+      "name": "［仮］Proyección astral",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Unconscious apply=false]</p>",
+      "activities": {
+        "YQhPsh74ZwPvYrWU": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "SRez59EeCZRy66QS": {
+          "name": "［仮］Animación Suspendida",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Unconscious apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplAugury0000": {
+      "name": "［仮］Augurio",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplAuraofLife": {
+      "name": "［仮］Aura de vida",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Crear Aura"
+        }
+      },
+      "effects": {
+        "GV4hKah5zwQ3Bisx": {
+          "name": "［仮］Aura de Vida",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/healing 1 type=healing]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplAwaken0000": {
+      "name": "［仮］Despertar",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.monsters.Actor.gaSTr7DFZJLmgI2J]{Arbusto despertado}</p><p>@UUID[Compendium.dnd5e.monsters.Actor.UR2gWLFHmFwG7ReH]{Árbol despertado}</p><p>&amp;Reference[Charmed]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplBane000000": {
+      "name": "［仮］Perdicion",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "7g3RcuidZG1x5Mvm": {
+          "name": "［仮］Perdicion",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplBanishment": {
+      "name": "［仮］Destierro",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "nwne4bDtD4pSWWPM": {
+          "name": "［仮］Desterrado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplBarkskin00": {
+      "name": "［仮］Piel Robliza",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "Vq0t8ts0lfPoGx6U": {
+          "name": "［仮］Piel Como Corteza",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplBeaconofHo": {
+      "name": "［仮］Señal de esperanza",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "5fziLN2CaamManlf": {
+          "name": "［仮］Esperanzado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplBefuddleme": {
+      "name": "［仮］Ofuscación",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Restablecimiento mayor}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHeal000000]{Curar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>",
+      "activities": {
+        "TAVpYz6KXNk1xZi1": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "KjjRlnccDwmAY7gG": {
+          "name": "［仮］Ofuscación",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=wis]]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Restablecimiento mayor}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHeal000000]{Curar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplBestowCurs": {
+      "name": "［仮］Imponer maldición",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Dodge]</p>",
+      "activities": {
+        "PYFPZ4aLWjKJ1tLZ": {
+          "name": "［仮］Maldición de Característica"
+        },
+        "azVyTkiGPeIqMzxu": {
+          "name": "［仮］Maldición de Ataques"
+        },
+        "nWXSXy8ybiVolvEP": {
+          "name": "［仮］Maldición de Acciones"
+        },
+        "fkQUKM8bxHgAUcg5": {
+          "name": "［仮］Maldición de Resistencia"
+        }
+      },
+      "effects": {
+        "2Xjz5PKhyDferpZ7": {
+          "name": "［仮］Carisma Maldito",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "BXWN6AGeNbxrRBUZ": {
+          "name": "［仮］Constitución Maldita",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "pG5HdDpW8VELR1O3": {
+          "name": "［仮］Destreza Maldita",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "eA7PgIuucNGqZ1AS": {
+          "name": "［仮］Inteligencia Maldita",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "m5aRx9iXnJi2WWPU": {
+          "name": "［仮］Fuerza Maldita",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "qLBTtRHOpGfv4IAb": {
+          "name": "［仮］Sabiduría Maldita",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "u7Yc7mxHYPDvipS1": {
+          "name": "［仮］Ataques Malditos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "T3x6XvQbSkg6kW6u": {
+          "name": "［仮］Acciones Malditas",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=wis dc=@attributes.spell.dc format=long]]</p><p>&amp;Reference[Dodge]</p>"
+        },
+        "DRsQi8p3Zvhte2G0": {
+          "name": "［仮］Resistencia Maldita",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 1d8 type=necrotic]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplBigbysHand": {
+      "name": "［仮］Mano de Bigby",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.actors24.Actor.phbsplBigbysHand.Item.phbaoiClenchedFi inline]</p><p>@Embed[Compendium.dnd5e.actors24.Actor.phbsplBigbysHand.Item.phbaoiForcefulHa inline]</p><p>@Embed[Compendium.dnd5e.actors24.Actor.phbsplBigbysHand.Item.phbaoiGraspingHa inline classes=\"no-secrets\"]</p><p>@Embed[Compendium.dnd5e.actors24.Actor.phbsplBigbysHand.Item.phbaoiInterposin inline]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplBladeBarri": {
+      "name": "［仮］Barrera de cuchillas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "Y0nT1EvDbg7IDovC": {
+          "name": "［仮］Muro de Cuchillas"
+        },
+        "SRwETzebAYXEJKux": {
+          "name": "［仮］Anillo de Cuchillas"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplBless00000": {
+      "name": "［仮］Bendición",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "1dzvDffEh8wZ0oQy": {
+          "name": "［仮］Bendecido",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplBlight0000": {
+      "name": "［仮］Marchitar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplBlindnessD": {
+      "name": "［仮］Sordera/Ceguera",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded apply=false]</p><p>&amp;Reference[Deafened apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "MIYqFloILx3luzwc": {
+          "name": "［仮］Ceguera",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=con]]</p>"
+        },
+        "XY351duUwtwqIGHC": {
+          "name": "［仮］Sordera",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=con]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplBlink00000": {
+      "name": "［仮］Desplazamiento",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d6]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "La5ofK0TnPSTL3iq": {
+          "name": "［仮］Etéreo",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplBlur000000": {
+      "name": "［仮］Contorno borroso",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[blindsight]</p><p>&amp;Reference[truesight]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "PsuBObX6WLcNEvUw": {
+          "name": "［仮］Desenfocado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplBurningHan": {
+      "name": "［仮］Manos ardientes",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCallLightn": {
+      "name": "［仮］Llamar al relámpagos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        },
+        "dnd5eactivity200": {
+          "name": "［仮］Daño"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCalmEmotio": {
+      "name": "［仮］Calmar emociones",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "xwyUvd93d4A5LHHH": {
+          "name": "［仮］Calmado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "cb3KFq1j9UkOUV2l": {
+          "name": "［仮］Indiferencia",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplChainLight": {
+      "name": "［仮］Relampago en cadena",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "3bSNutM8zsXK1UgP": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCharmMonst": {
+      "name": "［仮］Hechizar monstruo",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "CB1jIPB4yINOpjQX": {
+          "name": "［仮］Hechizado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplCharmPerso": {
+      "name": "［仮］Hechizar persona",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[charmed apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "78JcD7wFiSCOfmns": {
+          "name": "［仮］Hechizado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[charmed apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplChillTouch": {
+      "name": "［仮］Toque helado",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "mUy5EZouOr5kqvYN": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {
+        "zwks0mAqBHGZC1Pk": {
+          "name": "［仮］Curación Bloqueada",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplChromaticO": {
+      "name": "［仮］Orbe cromático",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[@item.level]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCircleofDe": {
+      "name": "［仮］Círculo de muerte",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "pgoDU7b0pl63pTw1": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplClairvoyan": {
+      "name": "［仮］Clarividencia",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[truesight]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplClone00000": {
+      "name": "［仮］Clon",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "pxc5ixVQ4cuxrY6x": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCloudkill0": {
+      "name": "［仮］Nube aniquiladora",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplColorSpray": {
+      "name": "［仮］Rociada de color",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[blinded apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "DKl58EVNaSX976co": {
+          "name": "［仮］Cegado",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplCommand000": {
+      "name": "［仮］Orden imperiosa",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCommune000": {
+      "name": "［仮］Comunión",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCommunewit": {
+      "name": "［仮］Comunión con la naturaleza",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplComprehend": {
+      "name": "［仮］Entender idiomas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "ANhwNb9xKRpWs4Q2": {
+          "name": "［仮］Comprensión",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplCompulsion": {
+      "name": "［仮］Compulsión",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "VMGUJweP1J6ZQUsG": {
+          "name": "［仮］Hechizado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>[[/save ability=wis]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplConeofCold": {
+      "name": "［仮］Cono de frío",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplConfusion0": {
+      "name": "［仮］Confusión",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.phbsplConfusionB rollable cite=false classes=\"caption-top\"]{Comportamiento del turno}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "VxmsgUz9OIUet6WC": {
+          "name": "［仮］Confundido",
+          "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.phbsplConfusionB rollable cite=false classes=\"caption-top\"]{Comportamiento del turno}</p><p>[[/save ability=wis]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplConjureAni": {
+      "name": "［仮］Conjurar animales",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        },
+        "dnd5eactivity100": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplConjureCel": {
+      "name": "［仮］Conjurar celestial",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "VjKltnyiWXZ0xDGZ": {
+          "name": "［仮］Conjurar Pilar"
+        },
+        "ke8eykrnAdAq5nfZ": {
+          "name": "［仮］Luz Sanadora"
+        },
+        "naMU3mLP7jLZu1IG": {
+          "name": "［仮］Luz Abrasadora"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplConjureEle": {
+      "name": "［仮］Conjurar elemental",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbsplConjuredEl]{aire (Relámpago)}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbConjuredEarth]{tierra (Trueno)}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbConjuredFireE]{fuego (Fuego)}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbConjuredWater]{agua (Frío)}</p><p>&amp;Reference[Restrained apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Conjurar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplConjureFey": {
+      "name": "［仮］Conjurar feérico",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Frightened]</p>",
+      "activities": {
+        "w2sWkRQ3xMVRf7g3": {
+          "name": "［仮］Invocar"
+        },
+        "sKmRcy0IDp9aOuAt": {
+          "name": "［仮］Teletransportar y Atacar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplConjureMin": {
+      "name": "［仮］Conjurar elementales menores",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[DifficultTerrain]</p>",
+      "activities": {
+        "VSwMJFQoi3KU3Ais": {
+          "name": "［仮］Lanzar"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Daño Adicional de Ataque"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplConjureWoo": {
+      "name": "［仮］Conjurar seres del bosque",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Disengage]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Lanzar"
+        },
+        "UkXLSgFbCBI9CHMf": {
+          "name": "［仮］Salvación de Emanación"
+        },
+        "GAQKUmYcWR3SjxiV": {
+          "name": "［仮］Destrabarse"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplContactOth": {
+      "name": "［仮］Contactar con otro plano",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Restablecimiento mayor}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplContagion0": {
+      "name": "［仮］Contagio",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>[[/save ability=con dc=@attributes.spell.dc format=long]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "S8jxTZQbT8KKSg5V": {
+          "name": "［仮］Infectado (Fuerza)",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>[[/save ability=con format=long]]</p><p>[[/save ability=con format=long]]</p>"
+        },
+        "pqGQCk5wZx196HuY": {
+          "name": "［仮］Infectado (Destreza)",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>[[/save ability=con format=long]]</p><p>[[/save ability=con format=long]]</p>"
+        },
+        "5aPQT5DlL6Igaxh4": {
+          "name": "［仮］Infectado (Constitución)",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>[[/save ability=con format=long]]</p><p>[[/save ability=con format=long]]</p>"
+        },
+        "EruTLG8AjsLULgHj": {
+          "name": "［仮］Infectado (Inteligencia)",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>[[/save ability=con format=long]]</p><p>[[/save ability=con format=long]]</p>"
+        },
+        "J77AMHW5tROddZQg": {
+          "name": "［仮］Infectado (Sabiduría)",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>[[/save ability=con format=long]]</p><p>[[/save ability=con format=long]]</p>"
+        },
+        "xewLYmHBxPTEKPlU": {
+          "name": "［仮］Infectado (Carisma)",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>[[/save ability=con format=long]]</p><p>[[/save ability=con format=long]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplContingenc": {
+      "name": "［仮］Contingencia",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "5pAraLGEhRIXjEgn": {
+          "name": "［仮］Crear Contingencia"
+        }
+      },
+      "effects": {
+        "NH2gXEd7ryyntWKE": {
+          "name": "［仮］Conjuro de Contingencia",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplContinualF": {
+      "name": "［仮］Llama permanente",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[brightlight]</p><p>&amp;Reference[dimlight]</p>",
+      "activities": {
+        "xRpB1tRGKRpzBwCV": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplControlWat": {
+      "name": "［仮］Controlar agua",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d100cs&lt;26#El vehículo vuelca]]</p><p>[[/check ability=str skill=ath dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Crear Remolino"
+        },
+        "uvlPi5Em9KSfKICT": {
+          "name": "［仮］Inundar, Separar o Redirigir"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplControlWea": {
+      "name": "［仮］Controlar el clima",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "VFttNSDq3q1qOwDJ": {
+          "name": "［仮］Lanzar y Controlar"
+        },
+        "ucJPCYAaXqiukPF9": {
+          "name": "［仮］Cambiar Condiciones"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCounterspe": {
+      "name": "［仮］Contrahechizo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCreateFood": {
+      "name": "［仮］Crear comida y agua",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCreateUnde": {
+      "name": "［仮］Crear muerto viviente",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.monsters.Actor.OBujQLLPSmlJiZnL]{Ghoul}</p><p>&amp;Reference[Dodge]</p><p>@UUID[Compendium.dnd5e.monsters.Actor.IyIybE5t2adMEVUM]{Ghasts}</p><p>@UUID[Compendium.dnd5e.monsters.Actor.rbyp54px2D0ql4QK]{Wights}</p><p>@UUID[Compendium.dnd5e.monsters.Actor.t8WYD7ak07X7xpx8]{Mummies}</p>",
+      "activities": {
+        "ExyqLKqLhGbaJVVd": {
+          "name": "［仮］Animar Cadáveres"
+        },
+        "BepVtap2tWyUwaxk": {
+          "name": "［仮］Reafirmar Control"
+        },
+        "CIv9t4XuVEcgmX9n": {
+          "name": "［仮］Ordenar Mentalmente"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCreateorDe": {
+      "name": "［仮］Crear o destruir agua",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCreation00": {
+      "name": "［仮］Creación",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplCureWounds": {
+      "name": "［仮］Curar heridas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Curar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDancingLig": {
+      "name": "［仮］Luces danzantes",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "7uE4AFHftJsK3rYK": {
+          "name": "［仮］Crear Luces"
+        },
+        "4a3L8r8Iobi24dBr": {
+          "name": "［仮］Mover Luces"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDarkness00": {
+      "name": "［仮］Oscuridad",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[darkness]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDarkvision": {
+      "name": "［仮］Visión en la oscuridad",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[darkvision]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "ZWNC1jxea2RuIRVc": {
+          "name": "［仮］Visión en la Oscuridad",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[darkvision]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDaylight00": {
+      "name": "［仮］Luz del día",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDeathWard0": {
+      "name": "［仮］Guarda contra la muerte",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "mLUL8mRFsCzleR5d": {
+          "name": "［仮］Guarda Contra la Muerte",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDelayedBla": {
+      "name": "［仮］Bola de fuego de explosión retardada",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "9yLyrnGNwM8EL6Uy": {
+          "name": "［仮］Crear Cuenta"
+        },
+        "iWd7zKpQIgWofJAp": {
+          "name": "［仮］Tocar Cuenta"
+        },
+        "9i14Jmun9em69EnX": {
+          "name": "［仮］Aumento de Daño Al Final del Turno"
+        },
+        "M15GlfjeWy7Cdiqn": {
+          "name": "［仮］Detonar Explosión"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDemiplane0": {
+      "name": "［仮］Semiplano",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Prone]</p>",
+      "activities": {
+        "BBwiQVm4TEsGq2HG": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDetectEvil": {
+      "name": "［仮］Detectar el bien y el mal",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHallow0000]{Consagrar}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "pOgbtXbKVGdbwjjE": {
+          "name": "［仮］Detectar el Bien y el Mal",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDetectMagi": {
+      "name": "［仮］Detectar magia",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "BHw91lQmVgdx39WZ": {
+          "name": "［仮］Detectar Magia",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDetectPois": {
+      "name": "［仮］Detectar venenos y enfermedades",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "zSS8rmsXm5JCaM5x": {
+          "name": "［仮］Detectar Venenos y Enfermedades",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDetectThou": {
+      "name": "［仮］Detectar pensamientos",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=arc dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "cNjNJvq5tlzmAjzM": {
+          "name": "［仮］Sentir Pensamientos"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Profundizar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDimensionD": {
+      "name": "［仮］Puerta dimensional",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Daño"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDisguiseSe": {
+      "name": "［仮］Disfrazarse",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Study]</p><p>[[/check ability=int skill=inv dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "SrIb7dbaZs5F4zi9": {
+          "name": "［仮］Disfrazado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Study]</p><p>[[/check ability=int skill=inv]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDisintegra": {
+      "name": "［仮］Desintegrar",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofForc]{Muro de fuerza}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplTrueResurr]{Resurrección verdadera}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>",
+      "activities": {
+        "nsJamHa2MpBw01mY": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDispelEvil": {
+      "name": "［仮］Disipar el bien y el mal",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed]</p><p>&amp;Reference[Frightened]</p>",
+      "activities": {
+        "0vS3We98acymzUXC": {
+          "name": "［仮］Lanzar"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Destierro"
+        },
+        "eBbyE0du7mEJWDbZ": {
+          "name": "［仮］Romper Encantamiento"
+        }
+      },
+      "effects": {
+        "RMeb9TUrFdhXMTzz": {
+          "name": "［仮］Disipando el Bien y el Mal",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDispelMagi": {
+      "name": "［仮］Disipar magia",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDissonantW": {
+      "name": "［仮］Susurros discordantes",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDivination": {
+      "name": "［仮］Adivinación",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDivineFavo": {
+      "name": "［仮］Favor divino",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "2vvUcsXMnaLKMB0s": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "xvEfaqPYJUNKaM58": {
+          "name": "［仮］Favor Divino",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDivineSmit": {
+      "name": "［仮］Castigo divino",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity200": {
+          "name": "［仮］Lanzar"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Daño A Criatura Impía"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDivineWord": {
+      "name": "［仮］Palabra divina",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p><p>&amp;Reference[Blinded apply=false]</p><p>&amp;Reference[Deafened apply=false]</p><p>&amp;Reference[Stunned apply=false]</p>",
+      "activities": {
+        "jImdta87M9XcUBkn": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "poB090Yp3gKXXcMH": {
+          "name": "［仮］Muerte",
+          "description": ""
+        },
+        "grWj3oo8iH8egvi1": {
+          "name": "［仮］Cegado, Ensordecido, Aturdido",
+          "description": ""
+        },
+        "8O8KymREuOZFi45g": {
+          "name": "［仮］Cegado, Ensordecido",
+          "description": ""
+        },
+        "qZvAfjU2H6Fg6y6M": {
+          "name": "［仮］Ensordecido",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDominateBe": {
+      "name": "［仮］Dominar bestia",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "PuOL8FylatY9CFzr": {
+          "name": "［仮］Dominado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>[[/save ability=wis]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDominateMo": {
+      "name": "［仮］Dominar monstruo",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p>",
+      "activities": {
+        "b1s2oESIl76fHcqA": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "aAbTb2vkRQiBp9Oz": {
+          "name": "［仮］Dominado",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=wis]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDominatePe": {
+      "name": "［仮］Dominar persona",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "Edq07kTLIVkuDjtn": {
+          "name": "［仮］Dominado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[charmed apply=false]</p><p>[[/save ability=wis]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDragonsBre": {
+      "name": "［仮］Aliento de dragón",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Lanzar"
+        },
+        "61nfYLT1M7MOTibf": {
+          "name": "［仮］Exhalar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDrawmijsIn": {
+      "name": "［仮］Invocación instantánea",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "GdcuXUpcT61NmgSw": {
+          "name": "［仮］Inscribir Marca"
+        },
+        "ASO8TzkhkDzSNQAD": {
+          "name": "［仮］Recuperar Objeto"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplDream00000": {
+      "name": "［仮］Ensueño",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "x52Ga7U45IJOPFxK": {
+          "name": "［仮］Estado de Trance",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplDruidcraft": {
+      "name": "［仮］Saber Druidico",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "q44z5qbBWBc0qUdc": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplEarthquake": {
+      "name": "［仮］Terremoto",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Prone]</p><p>[[/r 1d6]]</p><p>[[/r 1d10 * 10]]</p><p>[[/damage 50 type=bludgeoning]]</p><p>&amp;Reference[Prone apply=false]</p><p>[[/check ability=str skill=ath dc=20]]</p>",
+      "activities": {
+        "Z1voDdIYLdJfGwMH": {
+          "name": "［仮］Lanzar"
+        },
+        "2CCthCZliyjEoavy": {
+          "name": "［仮］Grietas Al Final del Turno"
+        },
+        "qQtXMvVJZDL3NtNF": {
+          "name": "［仮］Salvación por Derrumbe"
+        }
+      },
+      "effects": {
+        "6UanNy7OTib1zFSq": {
+          "name": "［仮］Enterrado Bajo Escombros",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Prone apply=false]</p><p>[[/check ability=str skill=ath dc=20]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplEldritchBl": {
+      "name": "［仮］Descarga sobrenatural",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[(floor((@details.level+1)/6)+1)]]</p>",
+      "activities": {
+        "bs1cjAs0zaHB959h": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplElementali": {
+      "name": "［仮］Elementalismo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "NND0Ry2h5vSfZgq5": {
+          "name": "［仮］Llamar Al Elemento"
+        },
+        "8IholW9syQX6TFOg": {
+          "name": "［仮］Esculpir Elemento"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplEnhanceAbi": {
+      "name": "［仮］Potenciar característica",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "gg9dU0SnvU03C803": {
+          "name": "［仮］Fuerza Mejorada",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "GGEj4zNginSIp6VV": {
+          "name": "［仮］Destreza Mejorada",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "NTaFTBr1uam93jHS": {
+          "name": "［仮］Inteligencia Mejorada",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "EGnngHgGBzTyThW6": {
+          "name": "［仮］Sabiduría Mejorada",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "e02u2XLDltCT5D5x": {
+          "name": "［仮］Carisma Mejorado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplEnlargeRed": {
+      "name": "［仮］Agrandar/Reducir",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "Wi2E10l7n6Ka8k6u": {
+          "name": "［仮］Agrandado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "NXdtOxX4HvPeodml": {
+          "name": "［仮］Reducido",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplEnsnaringS": {
+      "name": "［仮］Castigo apresador",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[restrained apply=false]</p><p>[[/check ability=str skill=ath dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        },
+        "ZWId9mbOE9zFnP6f": {
+          "name": "［仮］Daño Al Inicio del Turno"
+        }
+      },
+      "effects": {
+        "tFGMG3cjQTEeAhv2": {
+          "name": "［仮］Atrapado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[restrained apply=false]</p><p>[[/damage 1d6 type=piercing]]</p><p>[[/check ability=str skill=ath]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplEntangle00": {
+      "name": "［仮］Enmarañar",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[difficultterrain]</p><p>&amp;Reference[restrained apply=false]</p><p>[[/check ability=str skill=ath dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "wn7K2m4XhXhItgPT": {
+          "name": "［仮］Restringido",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=str skill=ath]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplEnthrall00": {
+      "name": "［仮］Embelesar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "Na1yaiXqMUEtCXGy": {
+          "name": "［仮］Distraído",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=wis skill=prc]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplEtherealne": {
+      "name": "［仮］Excursion eterea",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "goIEUkL18XKPxbiu": {
+          "name": "［仮］Entrar en el Etéreo Fronterizo"
+        }
+      },
+      "effects": {
+        "louTI4Z9bNUYBa8K": {
+          "name": "［仮］Excursion Eterea",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplEvardsBlac": {
+      "name": "［仮］Tentáculos negros",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[DifficultTerrain]</p><p>&amp;Reference[Restrained apply=false]</p><p>[[/check ability=str skill=ath dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "NDytclFrNmC418CS": {
+          "name": "［仮］Restringido",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p><p>[[/check ability=str skill=ath dc=@attributes.spell.dc]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplExpeditiou": {
+      "name": "［仮］Retirada expeditiva",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplEyebite000": {
+      "name": "［仮］Mal del ojo",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Unconscious apply=false]</p><p>&amp;Reference[Frightened apply=false]</p><p>&amp;Reference[Dash]</p><p>&amp;Reference[Poisoned apply=false]</p>",
+      "activities": {
+        "r5eaxtkEdeKOXeHb": {
+          "name": "［仮］Lanzamiento Inicial"
+        },
+        "3PZbzzH8sBJl3heA": {
+          "name": "［仮］Mientras Mantienes Concentración"
+        }
+      },
+      "effects": {
+        "5btX5iwwleMMzkvj": {
+          "name": "［仮］Dormido",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Unconscious apply=false]</p>"
+        },
+        "Kj1GwWXD5k0Zen75": {
+          "name": "［仮］En Pánico",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Frightened apply=false]</p><p>&amp;Reference[Dash]</p>"
+        },
+        "5ZKeVyumUK0i76am": {
+          "name": "［仮］Enfermo",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplFabricate0": {
+      "name": "［仮］Fabricar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFaerieFire": {
+      "name": "［仮］Fuego feérico",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dimlight]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "Y2i0OvwOixxag0ed": {
+          "name": "［仮］Delineado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dimlight]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplFalseLife0": {
+      "name": "［仮］Falsa vida",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salud Temporal"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFear000000": {
+      "name": "［仮］Terror",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[frightened apply=false]</p><p>&amp;Reference[dash]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "ijiWLu6EJZmEJPOZ": {
+          "name": "［仮］Terror",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[frightened apply=false]</p><p>&amp;Reference[dash]</p><p>[[/save ability=wis]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplFeatherFal": {
+      "name": "［仮］Caída de pluma",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFindFamili": {
+      "name": "［仮］Encontrar familiar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFindSteed0": {
+      "name": "［仮］Hallar corcel",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbmobOtherworld]{Corcel de otro mundo}</p><p>&amp;Reference[controllingamount]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar Corcel"
+        },
+        "o4YsONnsS8rOOEaS": {
+          "name": "［仮］Invocar Corcel Volador"
+        }
+      },
+      "effects": {
+        "SgNNVLaKxZOVKyKx": {
+          "name": "［仮］Corcel Volador",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplFindTraps0": {
+      "name": "［仮］Detectar trampas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFindthePat": {
+      "name": "［仮］Encontrar el camino",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "PHAUPcO1VMXTSyFm": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFingerofDe": {
+      "name": "［仮］Dedo de la muerte",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmZombie00000000]{Zombi}</p>",
+      "activities": {
+        "RQqMYphCIL15Sc46": {
+          "name": "［仮］Salvación Contra Energía Negativa"
+        },
+        "bfoGmw7iFaVObnn6": {
+          "name": "［仮］Alzar Zombi"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFireBolt00": {
+      "name": "［仮］Descarga de fuego",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "23hcoYMwc0GUIB6V": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFireShield": {
+      "name": "［仮］Escudo de fuego",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 2d8 type=fire]]</p><p>[[/damage 2d8 type=cold]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "YbUr13GTnMrootmf": {
+          "name": "［仮］Escudo Cálido",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 2d8 type=fire]]</p>"
+        },
+        "CMEUOmIT16kjGT5J": {
+          "name": "［仮］Escudo Gélido",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 2d8 type=cold]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplFireStorm0": {
+      "name": "［仮］Tormenta de fuego",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "H6SfndICBTe2AsDg": {
+          "name": "［仮］Crear Tormenta"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFireball00": {
+      "name": "［仮］Bola de fuego",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFlameBlade": {
+      "name": "［仮］Hoja de fuego",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "OIU1htXAoSF0cU3U": {
+          "name": "［仮］Evocar Hoja"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFlameStrik": {
+      "name": "［仮］Castigo flamígero",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFlamingSph": {
+      "name": "［仮］Esfera de llamas",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=dex dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        },
+        "dnd5eactivity100": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplFleshtoSto": {
+      "name": "［仮］De la carne a la piedra",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p><p>&amp;Reference[Petrified]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Restablecimiento mayor}</p>",
+      "activities": {
+        "g34TzvzMcBYBxqp4": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "Xt8AUh0PfYhGYBvY": {
+          "name": "［仮］Convirtiéndose en Piedra",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p><p>[[/save ability=con format=long]]</p><p>&amp;Reference[Petrified]</p>"
+        },
+        "sFyjp6wt9bjyIl9W": {
+          "name": "［仮］Incapaz de Moverse",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplFly0000000": {
+      "name": "［仮］Volar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "EHFLuTHqI6cXn1zb": {
+          "name": "［仮］Vuelo",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplFogCloud00": {
+      "name": "［仮］Nube de oscurecimiento",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[heavilyobscured]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Ráfaga de viento}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplForbiddanc": {
+      "name": "［仮］Prohibición",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPlaneShift]{Desplazamiento entre planos}</p>",
+      "activities": {
+        "T2XK004SAb09LvvP": {
+          "name": "［仮］Crear Salvaguarda"
+        },
+        "9IBiOeIf2PC1wcLp": {
+          "name": "［仮］Dañar Criatura Prohibida"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplForcecage0": {
+      "name": "［仮］Jaula de fuerza",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=cha dc=@attributes.spell.dc format=long]]</p>",
+      "activities": {
+        "gacP7LGiwvQBdnfU": {
+          "name": "［仮］Crear Jaula"
+        },
+        "xhJw5fRtiWP5p0DO": {
+          "name": "［仮］Crear Caja Sólida"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplForesight0": {
+      "name": "［仮］Presagio",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "R5VRso8g0xWgTq4S": {
+          "name": "［仮］Otorgar Presagio"
+        }
+      },
+      "effects": {
+        "P3m4C2ZVEsMzgb5q": {
+          "name": "［仮］Presagio",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplFreedomofM": {
+      "name": "［仮］Libertad de movimiento",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[DifficultTerrain]</p><p>&amp;Reference[Paralyzed apply=false]</p><p>&amp;Reference[Restrained apply=false]</p><p>&amp;Reference[Grappled apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "bcTPZ6dJ4kHwaBRD": {
+          "name": "［仮］Movimiento Sin Restricciones",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplGaseousFor": {
+      "name": "［仮］Forma gaseosa",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[prone apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "QeYsfnjEj2T9A3C8": {
+          "name": "［仮］Forma Gaseosa",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[prone apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplGate000000": {
+      "name": "［仮］Portal",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "2RkjJD6gPT6nVMUO": {
+          "name": "［仮］Portal Vertical Pequeño"
+        },
+        "rR2zwuw2IFFRTQhi": {
+          "name": "［仮］Portal Vertical Grande"
+        },
+        "iUhxzsW99W33R6di": {
+          "name": "［仮］Portal Horizontal Pequeño"
+        },
+        "B3wsBcXONvUm9pUR": {
+          "name": "［仮］Portal Horizontal Grande"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplGeas000000": {
+      "name": "［仮］Geas",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>[[/damage 5d10 type=psychic]]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplRemoveCurs]{Levantar maldición}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Restablecimiento mayor}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "TXwfzpj9bERo0X1r": {
+          "name": "［仮］Bajo Órdenes",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>[[/damage 5d10 type=psychic]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplGentleRepo": {
+      "name": "［仮］Dulce descanso",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplGiantInsec": {
+      "name": "［仮］Insecto gigante",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbmobGiantInsec]{Insecto gigante}</p><p>&amp;Reference[Dodge]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplGlibness00": {
+      "name": "［仮］Labia",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "wEOqrNcGoiHzIarr": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "tWt9b1JlQpDYbhfj": {
+          "name": "［仮］Elocuencia",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplGlobeofInv": {
+      "name": "［仮］Globo de invulnerabilidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[@item.level - 1]]</p>",
+      "activities": {
+        "IpIpOnE8YHIC7ywA": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplGlyphofWar": {
+      "name": "［仮］Glifo custodio",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=wis skill=prc dc=@attributes.spell.dc]]</p><p>[[/save ability=dex dc=@attributes.spell.dc]]</p><p>[[/damage (@item.level + 2)d8 type=acid]]</p><p>[[/damage (@item.level + 2)d8 type=acid]]</p><p>[[/damage (@item.level + 2)d8 type=acid]]</p><p>[[/damage (@item.level + 2)d8 type=acid]]</p><p>[[/damage (@item.level + 2)d8 type=acid]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Glifo de Conjuro"
+        },
+        "dnd5eactivity100": {
+          "name": "［仮］Runa Explosiva"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplGoodberry0": {
+      "name": "［仮］Buenas bayas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbutlMagicalBer]{Buenas bayas}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Crear Bayas"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplGrease0000": {
+      "name": "［仮］Grasa",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[difficultterrain]</p><p>&amp;Reference[prone]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplGreaterInv": {
+      "name": "［仮］Invisibilidad mejorada",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "NDpw6r63ZdEgks1a": {
+          "name": "［仮］Invisible",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplGreaterRes": {
+      "name": "［仮］Restablecimiento mayor",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Exhaustion]</p><p>&amp;Reference[Charmed]</p><p>&amp;Reference[Petrified]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplGuardianof": {
+      "name": "［仮］Guardián de la fe",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        },
+        "dnd5eactivity100": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplGuardsandW": {
+      "name": "［仮］Guardas y guardias",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Disipar magia}</p><p>&amp;Reference[HeavilyObscured]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplArcaneLock]{Cerradura arcana}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWeb0000000]{Telaraña}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDancingLig]{Luces danzantes}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMouth]{Boca mágica}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{Nube apestosa}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Ráfaga de viento}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSuggestion]{Sugestión}</p>",
+      "activities": {
+        "0UuktQmXxk0juJgb": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplGuidance00": {
+      "name": "［仮］Guía",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "R6Fs3rsgXlgHPOFn": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "GezMMzvZhWXEYyGm": {
+          "name": "［仮］Guía (Acrobacias)",
+          "description": ""
+        },
+        "y6aODSkiubtFt6Ap": {
+          "name": "［仮］Guía (Trato con Animales)",
+          "description": ""
+        },
+        "Vlfh8IFOezrSpeBZ": {
+          "name": "［仮］Guía (Arcano)",
+          "description": ""
+        },
+        "sPkLWVpkJ7NqDQT0": {
+          "name": "［仮］Guía (Atletismo)",
+          "description": ""
+        },
+        "Je4xWElmaiSDsOjU": {
+          "name": "［仮］Guía (Engaño)",
+          "description": ""
+        },
+        "cw02ZbuiRn6GyoEv": {
+          "name": "［仮］Guía (Historia)",
+          "description": ""
+        },
+        "VsU5vUhMioT9pCwG": {
+          "name": "［仮］Guía (Perspicacia)",
+          "description": ""
+        },
+        "UQixxmOdHUDjVYNh": {
+          "name": "［仮］Guía (Investigación)",
+          "description": ""
+        },
+        "Cpte6tynFFJbraX2": {
+          "name": "［仮］Guía (Intimidación)",
+          "description": ""
+        },
+        "Vl1YSG1DlZvx9nSI": {
+          "name": "［仮］Guía (Medicina)",
+          "description": ""
+        },
+        "IqxGXju1tYDWoda6": {
+          "name": "［仮］Guía (Naturaleza)",
+          "description": ""
+        },
+        "fCdLUO5DoSIT4wVK": {
+          "name": "［仮］Guía (Persuasión)",
+          "description": ""
+        },
+        "qPowjrduxnzKpH8x": {
+          "name": "［仮］Guía (Percepción)",
+          "description": ""
+        },
+        "E4BqoCkyoKLJbGmb": {
+          "name": "［仮］Guía (Interpretación)",
+          "description": ""
+        },
+        "jVKWknHHFuMwvTct": {
+          "name": "［仮］Guía (Religión)",
+          "description": ""
+        },
+        "pwFahx7uqM4DOgnu": {
+          "name": "［仮］Guía (Juego de Manos)",
+          "description": ""
+        },
+        "Vb4iRJ73Nw78UUMW": {
+          "name": "［仮］Guía (Sigilo)",
+          "description": ""
+        },
+        "A1T0X0DUFIxx3qhE": {
+          "name": "［仮］Guía (Supervivencia)",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplGuidingBol": {
+      "name": "［仮］Saeta guía",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {
+        "rHzZCeXfdeTcYyk8": {
+          "name": "［仮］Saeta Guía",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplGustofWind": {
+      "name": "［仮］Ráfaga de viento",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplHallow0000": {
+      "name": "［仮］Consagrar",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Frightened]</p><p>&amp;Reference[Frightened]</p><p>&amp;Reference[damageresistance]</p><p>&amp;Reference[damagevulnerability]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplHallucinat": {
+      "name": "［仮］Terreno alucinatorio",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=inv dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplHarm000000": {
+      "name": "［仮］Dañar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "m8KSieDGOHcM2hVw": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplHaste00000": {
+      "name": "［仮］Acelerar",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Lanzar"
+        },
+        "rBQrZnq7cHkSUAK9": {
+          "name": "［仮］Aplicar Letargo"
+        }
+      },
+      "effects": {
+        "NEFWcyysYgsE6de3": {
+          "name": "［仮］Acelerado",
+          "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHaste00000.ActiveEffect.S5XcFawnnNHO8bUr]{oleada de letargo}</p>"
+        },
+        "S5XcFawnnNHO8bUr": {
+          "name": "［仮］Letargo",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[incapacitated apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplHeal000000": {
+      "name": "［仮］Curar",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded]</p><p>&amp;Reference[Deafened]</p><p>&amp;Reference[Poisoned]</p>",
+      "activities": {
+        "YLzHNhuuaaJvKZDa": {
+          "name": "［仮］Curar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplHealingWor": {
+      "name": "［仮］Palabra de curación",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Curar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplHeatMetal0": {
+      "name": "［仮］Calentar metal",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "2jWlvr2titPfBMEm": {
+          "name": "［仮］Lanzar y Calentar"
+        },
+        "YPEmwJHX7g68307N": {
+          "name": "［仮］Recalentar"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación Al Recibir Daño"
+        }
+      },
+      "effects": {
+        "VVQbCUE5W44bF4QU": {
+          "name": "［仮］Metal Al Rojo",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=con format=long]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplHellishReb": {
+      "name": "［仮］Reprensión infernal",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplHeroesFeas": {
+      "name": "［仮］Festín de los héroes",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[damageResistance]</p><p>&amp;Reference[Frightened]</p><p>&amp;Reference[Poisoned]</p>",
+      "activities": {
+        "ooQ2IAF9MIDJssGp": {
+          "name": "［仮］Conjurar Banquete"
+        },
+        "6GsLAWV31TuE6ysp": {
+          "name": "［仮］Consumir Banquete"
+        }
+      },
+      "effects": {
+        "wGsbKojtJs43Pjyx": {
+          "name": "［仮］Beneficios del Banquete",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[damageResistance]</p><p>&amp;Reference[Frightened]</p><p>&amp;Reference[Poisoned]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplHeroism000": {
+      "name": "［仮］Heroísmo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Curar"
+        }
+      },
+      "effects": {
+        "zCpsdUyNz8bL3LF5": {
+          "name": "［仮］Valentía",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplHex0000000": {
+      "name": "［仮］Maleficio",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "Btl8HmGdooXEh2gP": {
+          "name": "［仮］Imponer Maldición"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Daño Adicional de Maleficio"
+        },
+        "E3f3Y8ULb3t5mBQu": {
+          "name": "［仮］Maldecir A Una Criatura Nueva"
+        }
+      },
+      "effects": {
+        "ljMTBKPVmEnLPX1b": {
+          "name": "［仮］Maleficio: Fuerza",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "Mmss2SPIy7wtt2PV": {
+          "name": "［仮］Maleficio: Destreza",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "XVQwGWbC0A1svBNm": {
+          "name": "［仮］Maleficio: Constitución",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "FfVB2Yyb7wfgpsQB": {
+          "name": "［仮］Maleficio: Inteligencia",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "k2569xtIeXKRReLU": {
+          "name": "［仮］Maleficio: Sabiduría",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "sC2IXWDs07oTt5JN": {
+          "name": "［仮］Maleficio: Carisma",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplHoldMonste": {
+      "name": "［仮］Inmovilizar monstruo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "vC7qgyy8cjgi3t0T": {
+          "name": "［仮］Paralizado",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=wis]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplHoldPerson": {
+      "name": "［仮］Inmovilizar persona",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[paralyzed apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "PklwZi3SKQ3JU2M2": {
+          "name": "［仮］Paralizado",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=wis]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplHolyAura00": {
+      "name": "［仮］Aura sagrada",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded apply=false]</p>",
+      "activities": {
+        "jbvvkjZ7szK9wjeA": {
+          "name": "［仮］Crear Aura"
+        },
+        "0kylpwRauH0WgW0G": {
+          "name": "［仮］Salvación de Infernal/No Muerto"
+        }
+      },
+      "effects": {
+        "csA26qg5YSsji1ZZ": {
+          "name": "［仮］Protección Sagrada",
+          "description": ""
+        },
+        "wqBjgsd2xRnmSm8Z": {
+          "name": "［仮］Cegado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplHuntersMar": {
+      "name": "［仮］Marca del cazador",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage]]</p><p>[[/check ability=wis skill=prc]]</p><p>[[/check ability=wis skill=sur]]</p>",
+      "activities": {
+        "vxr2JKuQ3jyMDTwb": {
+          "name": "［仮］Marcar Criatura"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Daño Adicional de la Marca"
+        },
+        "NQtVK0T5uwfMPGQL": {
+          "name": "［仮］Mover Marca"
+        }
+      },
+      "effects": {
+        "vPkln6UeePHnbLr4": {
+          "name": "［仮］Marca del Cazador",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 1d6 force]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplHypnoticPa": {
+      "name": "［仮］Patrón hipnótico",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[charmed apply=false]</p><p>&amp;Reference[incapacitated apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "mjAs8ssQlgp0AQOp": {
+          "name": "［仮］Hipnotizado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[charmed apply=false]</p><p>&amp;Reference[incapacitated apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplIceKnife00": {
+      "name": "［仮］Cuchillo de hielo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Ataque"
+        },
+        "dnd5eactivity100": {
+          "name": "［仮］Explosión de Esquirla"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplIceStorm00": {
+      "name": "［仮］Tormenta de hielo",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[DifficultTerrain]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplIdentify00": {
+      "name": "［仮］Identificar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplIllusorySc": {
+      "name": "［仮］Texto ilusorio",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[truesight]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplImprisonme": {
+      "name": "［仮］Cautiverio",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p><p>&amp;Reference[Unconscious apply=false]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Disipar magia}</p>",
+      "activities": {
+        "lQVWdTLYPGVts5eR": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "RCuPR9PN6DD1YDFc": {
+          "name": "［仮］Sepultura",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "VrrFIk47pnm9qKuX": {
+          "name": "［仮］Encadenamiento",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p>"
+        },
+        "6P8mzDayeidhwod7": {
+          "name": "［仮］Prisión Acotada",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "ApXXZFLy8fD2cWO0": {
+          "name": "［仮］Confinamiento Mínimo",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "R4BMRAXaadQwpvwk": {
+          "name": "［仮］Letargo",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Unconscious apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplIncendiary": {
+      "name": "［仮］Nube incendiaria",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[HeavilyObscured]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Ráfaga de viento}</p>",
+      "activities": {
+        "Hhw0octbLetO5Nsi": {
+          "name": "［仮］Crear Nube"
+        },
+        "lLAC6qfRLaes7956": {
+          "name": "［仮］Salvación por Turno"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplInflictWou": {
+      "name": "［仮］Infligir heridas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplInsectPlag": {
+      "name": "［仮］Plaga de insectos",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[LightlyObscured]</p><p>&amp;Reference[DifficultTerrain]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplInvisibili": {
+      "name": "［仮］Invisibilidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[invisible apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "9svfDetqjhsFP3ey": {
+          "name": "［仮］Invisible",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplJump000000": {
+      "name": "［仮］Salto",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "Esyd01OZ3NCv8gtp": {
+          "name": "［仮］Salto",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplKnock00000": {
+      "name": "［仮］Abrir",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplLegendLore": {
+      "name": "［仮］Conocer las leyendas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplLeomundsSe": {
+      "name": "［仮］Cofre oculto",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "qP3NfURHFwtvZLKC": {
+          "name": "［仮］Ocultar Cofre"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Recuperar Cofre"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplLeomundsTi": {
+      "name": "［仮］Pequeña choza",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dimlight]</p><p>&amp;Reference[darkness]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplLesserRest": {
+      "name": "［仮］Restablecimiento menor",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[blinded]</p><p>&amp;Reference[deafened]</p><p>&amp;Reference[paralyzed]</p><p>&amp;Reference[poisoned]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplLevitate00": {
+      "name": "［仮］Levitar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "axhLHcJQHprSpHRD": {
+          "name": "［仮］Levitando",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplLight00000": {
+      "name": "［仮］Luz",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "EnaiVH67oUJzyHsF": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplLightningB": {
+      "name": "［仮］Relámpago",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplLocateAnim": {
+      "name": "［仮］Localizar animales o plantas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplLocateCrea": {
+      "name": "［仮］Localizar criatura",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFleshtoSto]{De la carne a la piedra}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Polimorfar}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplLocateObje": {
+      "name": "［仮］Localizar objeto",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplLongstride": {
+      "name": "［仮］Zancada prodigiosa",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "I746neZVrgJFkRco": {
+          "name": "［仮］Zancada Prodigiosa",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMageArmor0": {
+      "name": "［仮］Armadura de mago",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "I59O22yjAwzqZOhN": {
+          "name": "［仮］Armadura de Mago",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMageHand00": {
+      "name": "［仮］Mano de mago",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "QdMC2s97UJKjUBoD": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMagicCircl": {
+      "name": "［仮］Mano de mago",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[charmed apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMagicJar00": {
+      "name": "［仮］Urna mágica",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Reaction]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr]{Protección contra el bien y el mal}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicCircl]{Mano de mago}</p>",
+      "activities": {
+        "rWrSlmlxvdtAcieq": {
+          "name": "［仮］Transferir Alma"
+        },
+        "Ak9GmFAQNh9o2ioq": {
+          "name": "［仮］Poseer Humanoide"
+        },
+        "lXTy3zj3DwBH2QJc": {
+          "name": "［仮］Regresar del Anfitrión"
+        }
+      },
+      "effects": {
+        "JUeiirjbzslhBtNL": {
+          "name": "［仮］Catatónico",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[reaction]</p>"
+        },
+        "rgKqVmb0inZoKREu": {
+          "name": "［仮］Alma Atrapada",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMagicMissi": {
+      "name": "［仮］Proyectil mágico",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[2 + @item.level]]</p><p>[[lookup @item.level]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Daño"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMagicMouth": {
+      "name": "［仮］Boca mágica",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMagicWeapo": {
+      "name": "［仮］Arma mágica",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Encantar"
+        }
+      },
+      "effects": {
+        "IMt1nMPrWppyRYMT": {
+          "name": "［仮］Arma Mágica +1",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "9zA6SFF8HKk9xNn2": {
+          "name": "［仮］Arma Mágica +2",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "AJQwm1dgXz7D333k": {
+          "name": "［仮］Arma Mágica +3",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMajorImage": {
+      "name": "［仮］Imagen mayor",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=inv dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMassCureWo": {
+      "name": "［仮］Curar heridas en masa",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Curar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMassHeal00": {
+      "name": "［仮］Curar en masa",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded]</p><p>&amp;Reference[Deafened]</p><p>&amp;Reference[Poisoned]</p>",
+      "activities": {
+        "eCa5jzMXR0Pgp3ZV": {
+          "name": "［仮］Curar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMassHealin": {
+      "name": "［仮］Palabra de curación en masa",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Curar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMassSugges": {
+      "name": "［仮］Sugestión en masa",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p>",
+      "activities": {
+        "OLcbp8SQOX4EwM13": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "kkxX701wci61fEvH": {
+          "name": "［仮］Hechizado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMaze000000": {
+      "name": "［仮］Laberinto",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "XUv40HG2L2uG3wM7": {
+          "name": "［仮］Desterrar Al Laberinto"
+        }
+      },
+      "effects": {
+        "y7cYsJ0DCzXt4Tvy": {
+          "name": "［仮］Desterrado",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=inv dc=20]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMeldintoSt": {
+      "name": "［仮］Fundirse con la piedra",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=wis skill=prc]]</p><p>[[/damage 6d6 type=force]]</p><p>[[/damage 50 type=force]]</p><p>&amp;Reference[prone]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Daño"
+        },
+        "dnd5eactivity200": {
+          "name": "［仮］Daño"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMelfsAcidA": {
+      "name": "［仮］Flecha ácida",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "UvDr2eESFyDiTwTX": {
+          "name": "［仮］Lanzar y Atacar"
+        },
+        "uAyE5DrJp0YpElcw": {
+          "name": "［仮］Daño de Ácido Persistente"
+        }
+      },
+      "effects": {
+        "NgglkyjzTbDh5Loa": {
+          "name": "［仮］Ácido Persistente",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 2d4 type=acid]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMending000": {
+      "name": "［仮］Reparar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "KWnXo7varYgjCDuk": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMessage000": {
+      "name": "［仮］Mensaje",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "j0gd96TwtJYUr0EE": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMeteorSwar": {
+      "name": "［仮］Tormenta de meteoritos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "AaMd4MdvLxg32RGK": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMindBlank0": {
+      "name": "［仮］Mente en blanco",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>",
+      "activities": {
+        "8KFEULolKHXsiv2u": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "po9iJIqq4OqhvMw0": {
+          "name": "［仮］Mente en Blanco",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMindSpike0": {
+      "name": "［仮］Clavo mental",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[invisible apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "AbNgTsT2gRxwmBpg": {
+          "name": "［仮］Marcado por Púa",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[invisible apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMinorIllus": {
+      "name": "［仮］Ilusión menor",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=inv dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "XkQLfFVopYW3SasN": {
+          "name": "［仮］Crear Ilusión"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMirageArca": {
+      "name": "［仮］Espejismo arcano",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Truesight]</p>",
+      "activities": {
+        "KaRjDCTLQy7DYIhS": {
+          "name": "［仮］Alterar Terreno"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMirrorImag": {
+      "name": "［仮］Imagen múltiple",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r (@flags.dnd-players-handbook.mirrorImages)d6kh1cs&gt;2#Duplicate destroyed]]</p><p>&amp;Reference[blinded apply=false]</p><p>&amp;Reference[blindsight]</p><p>&amp;Reference[truesight]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "VUqQIaiZoIzxUdf1": {
+          "name": "［仮］Duplicado A",
+          "description": ""
+        },
+        "XcTQl9DhT9lC3bxI": {
+          "name": "［仮］Duplicado B",
+          "description": ""
+        },
+        "uMsGEsbEZ2hckOKW": {
+          "name": "［仮］Duplicado C",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMislead000": {
+      "name": "［仮］Engañar",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Invisible apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {
+        "3mTWrCYjgS8jIDRU": {
+          "name": "［仮］Invisible",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMistyStep0": {
+      "name": "［仮］Paso brumoso",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplModifyMemo": {
+      "name": "［仮］Alterar los recuerdos",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Incapacitated apply=false]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplRemoveCurs]{Levantar maldición}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Restablecimiento mayor}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "ayfixWGhTtaIUusk": {
+          "name": "［仮］Modificación de Memoria",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Incapacitated apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplMoonbeam00": {
+      "name": "［仮］Rayo de luna",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplMoveEarth0": {
+      "name": "［仮］Mover la tierra",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "bWrPos5rvoqFZZTx": {
+          "name": "［仮］Lanzamiento Inicial"
+        },
+        "YTVF3OSu0S9sYkQb": {
+          "name": "［仮］Afectar Nueva Área"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplNondetecti": {
+      "name": "［仮］Indetectable",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "usz9yzOPHV4Nb93D": {
+          "name": "［仮］Oculto A la Adivinación",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplNystulsMag": {
+      "name": "［仮］Aura mágica de arcanista",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "8MLxwX6ZeAIdhDj9": {
+          "name": "［仮］Enmascarado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplOtilukesFr": {
+      "name": "［仮］Esfera congelante",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p><p>[[/check ability=str skill=ath dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "adCBWrctRmLQmb8M": {
+          "name": "［仮］Lanzar y Disparar"
+        },
+        "v9chdKbduV5WVr97": {
+          "name": "［仮］Lanzar y Mantener"
+        },
+        "NKBsnjBBIgsaOPaY": {
+          "name": "［仮］Lanzar Globo Retenido"
+        },
+        "PtdkXoDjkJMXpJ93": {
+          "name": "［仮］Congelar Agua"
+        }
+      },
+      "effects": {
+        "JC3QmmHnM4YKj9ek": {
+          "name": "［仮］Atrapado en el Hielo",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p><p>[[/check ability=str skill=ath]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplOtilukesRe": {
+      "name": "［仮］Esfera elástica",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDisintegra]{Desintegrar}</p>",
+      "activities": {
+        "t8inBXcX3WVtXJzC": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "U5UciD171a5jcc7s": {
+          "name": "［仮］Encerrado en la Esfera",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplOttosIrres": {
+      "name": "［仮］Baile irresistible",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "DonYhtwZ56TnAk3B": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "MpToumiJ2o3S16K7": {
+          "name": "［仮］Baile Irresistible",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>[[/save ability=wis]]</p>"
+        },
+        "UhFtBDEZEDpVgz9G": {
+          "name": "［仮］Baile Breve",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplPasswall00": {
+      "name": "［仮］Pasamuros",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplPasswithou": {
+      "name": "［仮］Pasar sin rastro",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=dex skill=ste]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "MDdoug4Lfu8klZRO": {
+          "name": "［仮］Oculto",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=dex skill=ste]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplPhantasmal": {
+      "name": "［仮］Asesino fantasmal",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=wis dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "4k92Sjfpcm5bnguO": {
+          "name": "［仮］Miedos Manifestados",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=wis]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplPhantomSte": {
+      "name": "［仮］Corcel fantasma",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbsumPhantomSte]{caballo}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmRidingHorse000]{Caballo de monta}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplPlanarAlly": {
+      "name": "［仮］Aliado planar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "6BgQcbDQhAsFfwQ5": {
+          "name": "［仮］Suplicar Entidad"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplPlanarBind": {
+      "name": "［仮］Atadura planar",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicCircl]{Mano de mago}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "L72Zv8oIomBPthq7": {
+          "name": "［仮］Ligado Al Servicio",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplPlaneShift": {
+      "name": "［仮］Desplazamiento entre planos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "xE0rm4EPLcH17Ypa": {
+          "name": "［仮］Transportar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplPlantGrowt": {
+      "name": "［仮］Crecimiento vegetal",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Sobrecrecimiento"
+        },
+        "IrJvud8Qz62PeeIQ": {
+          "name": "［仮］Enriquecimiento"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplPoisonSpra": {
+      "name": "［仮］Rociada venenosa",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "UbLJ36AaSvIMQ2dy": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplPolymorph0": {
+      "name": "［仮］Polimorfar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplPowerWordH": {
+      "name": "［仮］Palabra de poder: sanar",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed]</p><p>&amp;Reference[Frightened]</p><p>&amp;Reference[Paralyzed]</p><p>&amp;Reference[Poisoned]</p><p>&amp;Reference[Stunned]</p><p>&amp;Reference[Prone]</p>",
+      "activities": {
+        "hgPz3Fyf88JPxDwp": {
+          "name": "［仮］Sanar por Completo"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplPowerWordK": {
+      "name": "［仮］Palabra de poder: matar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "rf6TC1mN2miOf1Pc": {
+          "name": "［仮］Obligar A Morir"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplPowerWordS": {
+      "name": "［仮］Palabra de poder: aturdir",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Stunned apply=false]</p><p>[[/save ability=con dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "Sy5x2VhhG7mcnPvF": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "o7XJceFSBTiIIPFo": {
+          "name": "［仮］Aturdido",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Stunned apply=false]</p><p>[[/save ability=con]]</p>"
+        },
+        "B5dLPDfw1fDtfRW1": {
+          "name": "［仮］Sin Movimiento",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplPrayerofHe": {
+      "name": "［仮］Plegaria de curación",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[shortrest]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Curar"
+        }
+      },
+      "effects": {
+        "BrBVse9ezicC6IVW": {
+          "name": "［仮］Curado por Plegaria",
+          "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPrayerofHe]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplPrestidigi": {
+      "name": "［仮］Prestidigitación",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "gbdxQQmWwEAL1zpH": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplPrismaticS": {
+      "name": "［仮］Rociada prismática",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.phbPrismaticRays rollable=true caption=false]{Rayos prismáticos}</p>",
+      "activities": {
+        "jsiTqb3Jhwz0bIDS": {
+          "name": "［仮］Lanzar"
+        },
+        "hEE5tqet1GwtXI0h": {
+          "name": "［仮］Salvación Índigo (con)"
+        },
+        "aVMkONwxZ9IGOjZs": {
+          "name": "［仮］Salvación Violeta (Sab)"
+        }
+      },
+      "effects": {
+        "cCQh7iXKnT8PKmc1": {
+          "name": "［仮］Petrificante (Índigo)",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p><p>[[/save ability=con format=long]]</p><p>&amp;Reference[Petrified]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Restablecimiento mayor}</p>"
+        },
+        "jFAGct9YCYvLJodW": {
+          "name": "［仮］Teletransportación (Violeta)",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded apply=false]</p><p>[[/save ability=wis format=long]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplPrismaticW": {
+      "name": "［仮］Muro prismático",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[BrightLight]</p><p>&amp;Reference[DimLight]</p><p>&amp;Reference[Blinded apply=false]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAntimagicF]{Campo antimagia}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Disipar magia}</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.phbPrismaticLaye rangeLabel=\"Order\"]</p>",
+      "activities": {
+        "5f0JerdDSOQQXiTe": {
+          "name": "［仮］Crear Muro"
+        },
+        "fOYr1bgsB1VXROcm": {
+          "name": "［仮］Crear Globo"
+        },
+        "Pm0Re9Gt8pJNaF1C": {
+          "name": "［仮］Salvación de Ceguera"
+        },
+        "fxEIn0sNwZReZJhV": {
+          "name": "［仮］Salvación Al Atravesar"
+        }
+      },
+      "effects": {
+        "iuIlP2Br3aHDUjai": {
+          "name": "［仮］Ceguera Prismática",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded apply=false]</p>"
+        },
+        "CbAuJQPoOViKebWs": {
+          "name": "［仮］Restringido (Índigo)",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p><p>[[/save ability=con dc=@attributes.spell.dc]]</p><p>&amp;Reference[Petrified]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Restablecimiento mayor}</p>"
+        },
+        "EIaFpuWAfQKSkFyp": {
+          "name": "［仮］Cegado (Violeta)",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded apply=false]</p><p>[[/save ability=wis dc=@attributes.spell.dc format=long]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplProduceFla": {
+      "name": "［仮］Crear llama",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[BrightLight]</p><p>&amp;Reference[DimLight]</p>",
+      "activities": {
+        "MModRd17Oi6hhztj": {
+          "name": "［仮］Lanzar"
+        },
+        "tqKlIEdglRYdqHrp": {
+          "name": "［仮］Arrojar Fuego"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplProgrammed": {
+      "name": "［仮］Ilusión programada",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=inv dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "Euy6LiVRjD0ky2Lz": {
+          "name": "［仮］Crear Ilusión"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplProjectIma": {
+      "name": "［仮］Proyectar imagen",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=inv dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "KCmy0ulLA1RPR3eF": {
+          "name": "［仮］Crear Ilusión"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplProtection": {
+      "name": "［仮］Protección contra veneno",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[poisoned]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "zTci2V6Iij0r0IIg": {
+          "name": "［仮］Protección Contra Veneno",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplPurifyFood": {
+      "name": "［仮］Purificar comida y bebida",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplRaiseDead0": {
+      "name": "［仮］Alzar a los muertos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "uWlCOEUlvMdeWVvb": {
+          "name": "［仮］Revivir"
+        }
+      },
+      "effects": {
+        "etY0sDrXe6DcFEzc": {
+          "name": "［仮］Mareo de Resurrección (Día 1)",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "QUWVMgg2HidYsUxy": {
+          "name": "［仮］Mareo de Resurrección (Día 2)",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "vyf4vVVoGkZPyAqa": {
+          "name": "［仮］Mareo de Resurrección (Día 4)",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "0EAyGy8YaKbvgvkm": {
+          "name": "［仮］Mareo de Resurrección (Día 3)",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplRarysTelep": {
+      "name": "［仮］Enlace telepático",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "6dIvsmkPQ0vMSjRK": {
+          "name": "［仮］Forjar Enlace Telepático"
+        }
+      },
+      "effects": {
+        "6DciPRMecBWvJCZq": {
+          "name": "［仮］Telepatía Vinculada",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplRayofEnfee": {
+      "name": "［仮］Rayo debilitador",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "yril8uhQgO1dR507": {
+          "name": "［仮］Debilitamiento Breve",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "uaHZaHEalgWa6eoC": {
+          "name": "［仮］Enervado",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/save ability=con]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplRayofFrost": {
+      "name": "［仮］Rayo de escarcha",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "VQQgdw0BEVD6wapC": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {
+        "7dnnwBMWLykrVJub": {
+          "name": "［仮］Movimiento Reducido",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplRayofSickn": {
+      "name": "［仮］Rayo nauseabundo",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[poisoned]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplRegenerate": {
+      "name": "［仮］Regenerar",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/healing 1 type=healing]]</p>",
+      "activities": {
+        "RqNTdCQHfXDYaG41": {
+          "name": "［仮］Curar"
+        }
+      },
+      "effects": {
+        "O73gdwM6cCbr9LXn": {
+          "name": "［仮］Regenerándose",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/healing 1 type=healing]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplReincarnat": {
+      "name": "［仮］Reencarnar",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.phbsplReincarnat rollable classes=\"caption-top\"]</p>",
+      "activities": {
+        "bSqu9vf9hRI4v7VX": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplRemoveCurs": {
+      "name": "［仮］Levantar maldición",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplResistance": {
+      "name": "［仮］Resistencia",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "MYf3X2bK9YdEJPBA": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "u2mf5JowVgwqCARq": {
+          "name": "［仮］Protección Contra Ácido",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>"
+        },
+        "XYOXUUgKLjXXGt9W": {
+          "name": "［仮］Protección Contra Contundente",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>"
+        },
+        "Wpc5zvXyw2FSCJSD": {
+          "name": "［仮］Protección Contra Frío",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>"
+        },
+        "S7XVvtgRT8uEP1iw": {
+          "name": "［仮］Protección Contra Fuego",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>"
+        },
+        "E8jlVJoTlfjKcz1r": {
+          "name": "［仮］Protección Contra Relámpago",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>"
+        },
+        "2TZhhhCDUC2pqqNg": {
+          "name": "［仮］Protección Contra Necrótico",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>"
+        },
+        "iR95ZjBkbXXD3Ena": {
+          "name": "［仮］Protección Contra Perforante",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>"
+        },
+        "KZdzty5DTXdpGukZ": {
+          "name": "［仮］Protección Contra Veneno",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>"
+        },
+        "9EhogBhAM9yIoREK": {
+          "name": "［仮］Protección Contra Radiante",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>"
+        },
+        "sBrdZmXfn33LhYwh": {
+          "name": "［仮］Protección Contra Cortante",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>"
+        },
+        "jP1TZyrEYtskdWXf": {
+          "name": "［仮］Protección Contra Trueno",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplResurrecti": {
+      "name": "［仮］Resurrección",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "IEI29s99C2llhqEo": {
+          "name": "［仮］Lanzar"
+        },
+        "EMbtn8GwrximmlvQ": {
+          "name": "［仮］Lanzamiento Agotador"
+        }
+      },
+      "effects": {
+        "yC37XvN0jzIDyHTr": {
+          "name": "［仮］Mareo de Resurrección (Día 1)",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "NvAysJa5PCR83GRb": {
+          "name": "［仮］Mareo de Resurrección (Día 2)",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "PO5KOrBEorm2xGGz": {
+          "name": "［仮］Mareo de Resurrección (Día 3)",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "xHPAupRPOI8N2VkA": {
+          "name": "［仮］Mareo de Resurrección (Día 4)",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "gkSKFjp3O7UrdJ2i": {
+          "name": "［仮］Agotado por el Conjuro",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplReverseGra": {
+      "name": "［仮］Invertir la gravedad",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "2he175P3mz8KeBYo": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplRevivify00": {
+      "name": "［仮］Revivir",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Daño"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplRopeTrick0": {
+      "name": "［仮］Truco de la cuerda",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplSacredFlam": {
+      "name": "［仮］Llama sagrada",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dTJW1b6fCd5TyMEa": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplScorchingR": {
+      "name": "［仮］Rayo abrasador",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[@item.level + 1]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplScrying000": {
+      "name": "［仮］Escudriñar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "NeUDDgmX3BdnFGH4": {
+          "name": "［仮］Indirecto y Retrato"
+        },
+        "2CjCuSPwb4erFwZC": {
+          "name": "［仮］Indirecto y Prenda"
+        },
+        "AwH5PhQZyU2ryO7X": {
+          "name": "［仮］Indirecto y Parte del Cuerpo"
+        },
+        "L9ejQXxfSH0qg8bB": {
+          "name": "［仮］Directo y Retrato"
+        },
+        "QUv35ZZBe3gVvEzK": {
+          "name": "［仮］Directo y Prenda"
+        },
+        "xhhjJb25roNtpn8g": {
+          "name": "［仮］Directo y Parte del Cuerpo"
+        },
+        "7wBprDveLHpbu6Z0": {
+          "name": "［仮］Extenso y Retrato"
+        },
+        "QUhtomQ1kgxShABi": {
+          "name": "［仮］Extenso y Prenda"
+        },
+        "LwyHxV46sddf89rc": {
+          "name": "［仮］Extenso y Parte del Cuerpo"
+        },
+        "aeMjBXbdsC7SxTTv": {
+          "name": "［仮］Crear Sensor"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplSearingSmi": {
+      "name": "［仮］Castigo abrasador",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación Al Inicio del Turno"
+        },
+        "M4KS57lcf4K6fUMU": {
+          "name": "［仮］Daño"
+        }
+      },
+      "effects": {
+        "A0tTvLeRetrC708K": {
+          "name": "［仮］Abrasado",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 1d6 type=fire]]</p><p>[[/save ability=con]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSeeInvisib": {
+      "name": "［仮］Ver invisibilidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[invisible apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "BRwB0T8buWhJAuDx": {
+          "name": "［仮］Ver Invisibilidad",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSeeming000": {
+      "name": "［仮］Apariencia",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=inv dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "1efMIDdQ8pGH6Es8": {
+          "name": "［仮］Salvación (No Voluntario)"
+        },
+        "Kj4uSe5OC1nTcoyZ": {
+          "name": "［仮］Cambiar Apariencia"
+        }
+      },
+      "effects": {
+        "WY574kvdnuPlNGfU": {
+          "name": "［仮］Apariencia Cambiada",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=inv]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSending000": {
+      "name": "［仮］Recado",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplSequester0": {
+      "name": "［仮］Recluirdo",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Invisible]</p><p>&amp;Reference[Unconscious apply=false]</p>",
+      "activities": {
+        "mDRkoRyY7Fj5Wwvu": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "DWu3UoqOICFFQA1W": {
+          "name": "［仮］Secuestrado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Unconscious apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplShapechang": {
+      "name": "［仮］Cambiar de forma",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "xLGk73cwKfSx5rhK": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplShatter000": {
+      "name": "［仮］Hacer añicos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplShield0000": {
+      "name": "［仮］Escudo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi]{Proyectil mágico}</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "Bv3EoHGfYCprLdG1": {
+          "name": "［仮］Barrera Imperceptible",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplShieldofFa": {
+      "name": "［仮］Escudo de fe",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "LObm7lj1VH4fF1Al": {
+          "name": "［仮］Campo Centelleante",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplShillelagh": {
+      "name": "［仮］Shillelagh",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "B4nxtIzrCEGEzq1T": {
+          "name": "［仮］Imbuir Arma"
+        },
+        "ONVab5lmTqJwwMBC": {
+          "name": "［仮］Ataque con Característica de Conjuro"
+        }
+      },
+      "effects": {
+        "QPsqj6jfS0iXSrTs": {
+          "name": "［仮］Shillelagh (1d8)",
+          "description": ""
+        },
+        "Oy8fnNNzPmehxXio": {
+          "name": "［仮］Shillelagh (1d10)",
+          "description": ""
+        },
+        "advnpQaBnsbuv02y": {
+          "name": "［仮］Shillelagh (1d12)",
+          "description": ""
+        },
+        "X9xoN8qHUiCc4SZR": {
+          "name": "［仮］Shillelagh (2d6)",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplShiningSmi": {
+      "name": "［仮］Castigo brillante",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[BrightLight]</p><p>&amp;Reference[Invisible]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Daño"
+        }
+      },
+      "effects": {
+        "pBjrcT286iCAQrjm": {
+          "name": "［仮］Brillante",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[BrightLight]</p><p>&amp;Reference[Invisible]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplShockingGr": {
+      "name": "［仮］Agarre electrizante",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "x1A2tC9t6R5uxBG0": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {
+        "DQCAm67ck1GEKHtE": {
+          "name": "［仮］Electrizado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSilence000": {
+      "name": "［仮］Silencio",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[deafened apply=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "kjbKMAk1y5VUyEoT": {
+          "name": "［仮］Silenciado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSilentImag": {
+      "name": "［仮］Imagen silenciosa",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=inv dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplSimulacrum": {
+      "name": "［仮］Simulacro",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "59uVyosvu2TW6e3D": {
+          "name": "［仮］Crear Simulacro"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplSleep00000": {
+      "name": "［仮］Dormir",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[incapacitated apply=false]</p><p>&amp;Reference[unconscious]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "04Wa4xUzjA31kPno": {
+          "name": "［仮］Durmiendo",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[incapacitated apply=false]</p><p>&amp;Reference[unconscious]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSleetStorm": {
+      "name": "［仮］Tormenta de aguanieve",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[heavilyobscured]</p><p>&amp;Reference[difficultterrain]</p><p>&amp;Reference[prone]</p><p>&amp;Reference[concentration]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplSlow000000": {
+      "name": "［仮］Ralentizar",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d100cs&gt;25#Spell cast successfully on 1]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "z1lkguBohjqXRSHm": {
+          "name": "［仮］Afectado por Ralentizar",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d100cs&gt;25#Spell cast successfully on 1]]</p><p>[[/save ability=wis]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSorcerousB": {
+      "name": "［仮］Estallido mágico",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "X7SNcRLlaMQA1Dzg": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplSparetheDy": {
+      "name": "［仮］Piedad con los moribundos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "8i1RYhFvUQJXnnNj": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "4werkFeLTqFwHRIa": {
+          "name": "［仮］Estabilizado",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSpeakwithA": {
+      "name": "［仮］Hablar con los animales",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "lHx55SIuimKR3ALR": {
+          "name": "［仮］Comunicación Bestial",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSpeakwithD": {
+      "name": "［仮］Hablar con los muertos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplSpeakwithP": {
+      "name": "［仮］Hablar con las plantas",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[difficultterrain]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "cByepuCx1dcWTEa7": {
+          "name": "［仮］Hablando con las Plantas",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSpiderClim": {
+      "name": "［仮］Trepar cual arácnido",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "q2ug9SpVRCGuudoG": {
+          "name": "［仮］Trepar Cual Arácnido",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSpikeGrowt": {
+      "name": "［仮］Crecimiento espinoso",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[difficultterrain]</p><p>[[/damage 2d4 type=piercing]]</p><p>[[/check ability=wis skill=prc dc=@attributes.spell.dc]]</p><p>[[/check ability=wis skill=sur dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Daño"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplSpiritGuar": {
+      "name": "［仮］Espíritus guardianes",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "Rw9xP3RWH9K4eDya": {
+          "name": "［仮］Lanzar"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación de Emanación"
+        }
+      },
+      "effects": {
+        "Q3CLqX7crfusAxkj": {
+          "name": "［仮］Velocidad A la Mitad",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSpiritualW": {
+      "name": "［仮］Arma espiritual",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplStarryWisp": {
+      "name": "［仮］Voluta estelar",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[DimLight]</p><p>&amp;Reference[Invisible]</p>",
+      "activities": {
+        "iuVRPWuNTiTm0fkj": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {
+        "T9kBIL7LS3j0Upwz": {
+          "name": "［仮］Iluminado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[DimLight]</p><p>&amp;Reference[Invisible]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplStinkingCl": {
+      "name": "［仮］Nube apestosa",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[heavilyobscured]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Ráfaga de viento}</p><p>&amp;Reference[poisoned apply=false]</p>",
+      "activities": {
+        "b4WUwQ8fDL83FwYC": {
+          "name": "［仮］Crear Nube"
+        },
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación Al Inicio del Turno"
+        }
+      },
+      "effects": {
+        "gFid0DG5HydORpr3": {
+          "name": "［仮］Veneno Nauseabundo",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[poisoned apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplStoneShape": {
+      "name": "［仮］Moldear la piedra",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplStoneskin0": {
+      "name": "［仮］Piel pétrea",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[damageresistance]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "DbTCk1h0u86Etlpr": {
+          "name": "［仮］Piel Pétrea",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplStormofVen": {
+      "name": "［仮］Tormenta de la venganza",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Deafened apply=false]</p><p>&amp;Reference[DifficultTerrain]</p><p>&amp;Reference[HeavilyObscured]</p>",
+      "activities": {
+        "8QALATRgSsmWWxCl": {
+          "name": "［仮］Crear Tormenta"
+        },
+        "WOo8u0FLAzNMpMJN": {
+          "name": "［仮］Turno 2: Lluvia Ácida"
+        },
+        "Fd8ZGgmDyNmJJuj3": {
+          "name": "［仮］Turno 3: Relámpagos"
+        },
+        "H4uCtCkANBkttnov": {
+          "name": "［仮］Turno 4: Granizos"
+        },
+        "yt2oWWelZl1zV4CB": {
+          "name": "［仮］Turno 5+: Ráfagas y Lluvia"
+        }
+      },
+      "effects": {
+        "ujpteFz6imf8RZsj": {
+          "name": "［仮］Ensordecido",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSuggestion": {
+      "name": "［仮］Sugestión",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "aXT1HK2a1XbyabMK": {
+          "name": "［仮］Siguiendo la Sugestión",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSummonDrag": {
+      "name": "［仮］Invocar dragón",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbmobDraconicSp]{Draconic Spirit}</p><p>@Embed[Compendium.dnd5e.actors24.Actor.phbmobDraconicSp caption=false statblock]</p>",
+      "activities": {
+        "gOf4QDymYpUVAvTk": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplSunbeam000": {
+      "name": "［仮］Rayo solar",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[BrightLight]</p><p>&amp;Reference[DimLight]</p>",
+      "activities": {
+        "o3kffaumfNGjVvg9": {
+          "name": "［仮］Lanzamiento Inicial"
+        },
+        "Y0cJvZuD7EfwGqkf": {
+          "name": "［仮］Crear Nuevo Rayo Solar"
+        }
+      },
+      "effects": {
+        "RZmnRyi6pyjIRN1i": {
+          "name": "［仮］Cegado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSunburst00": {
+      "name": "［仮］Explosión solar",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded apply=false]</p><p>[[/save ability=con dc=@attributes.spell.dc format=long]]</p><p>&amp;Reference[Darkness]</p>",
+      "activities": {
+        "GunsbnehgeyBUMUX": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "G813GhbtXMeZfUHe": {
+          "name": "［仮］Cegado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded apply=false]</p><p>[[/save ability=con format=long]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplSymbol0000": {
+      "name": "［仮］Símbolo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "lKMEFyE8pOME8eWD": {
+          "name": "［仮］Inscribir Glifo"
+        },
+        "oCs1sUAtUAQJwxPU": {
+          "name": "［仮］Muerte"
+        },
+        "DHsotF5GdSA4Nrpz": {
+          "name": "［仮］Discordia"
+        },
+        "7mW8h9xFzr7NNsrr": {
+          "name": "［仮］Miedo"
+        },
+        "doNUpTnMIKmfuCIa": {
+          "name": "［仮］Dolor"
+        },
+        "a2n9gGZMabXdO8Sp": {
+          "name": "［仮］Sueño"
+        },
+        "4TPw3B0RROokuGNg": {
+          "name": "［仮］Aturdimiento"
+        }
+      },
+      "effects": {
+        "YAwLt85sPQpUCIBI": {
+          "name": "［仮］Discutiendo",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "C5k5nGmPclTf9tZn": {
+          "name": "［仮］Asustado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "D8tOj85XIpMRp3Yl": {
+          "name": "［仮］Incapacitado",
+          "description": ""
+        },
+        "A1VA7t5gB7ODNsr6": {
+          "name": "［仮］Durmiendo",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "zZerWADc4a5rGJ9r": {
+          "name": "［仮］Aturdido",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplTashasHide": {
+      "name": "［仮］Risa horrible",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[prone apply=false]</p><p>&amp;Reference[incapacitated apply=false]</p><p>[[/save ability=wis dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "5nrcjxzmy3FCLCkV": {
+          "name": "［仮］Risa Incontrolable",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[prone apply=false]</p><p>&amp;Reference[incapacitated apply=false]</p><p>[[/save ability=wis dc=@attributes.spell.dc]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplTelekinesi": {
+      "name": "［仮］Telequinesis",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained]</p>",
+      "activities": {
+        "ntGShpXYlBqLMZmK": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplTeleport00": {
+      "name": "［仮］Teletransporte",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/gmr 1d100]]</p><p>@UUID[Compendium.dnd5e.tables24.RollTable.phbsplTeleportMi]{Resultado de teletransporte}</p><p>[[/damage 3d10 type=force]]</p><p>[[/r 2d12]]</p><p>[[/r 1d8]]</p>",
+      "activities": {
+        "CBfszVA8MvW52CdU": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplTeleportat": {
+      "name": "［仮］Círculo de teletransportación",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "naWXNn0rMcVvKOi2": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplTensersFlo": {
+      "name": "［仮］Disco flotante",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplThaumaturg": {
+      "name": "［仮］Taumaturgia",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=cha skill=itm]]</p>",
+      "activities": {
+        "q83milmNAKF9cymI": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "WUkq6HS8v9DK6fQz": {
+          "name": "［仮］Voz Atronadora",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=cha skill=itm]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplThunderwav": {
+      "name": "［仮］Ola atronadora",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplTimeStop00": {
+      "name": "［仮］Parar el tiempo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "BaGWtc5WIsLgDasY": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplTongues000": {
+      "name": "［仮］Don de lenguas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "bmESvtHHL0Su7gn4": {
+          "name": "［仮］Comunicación Universal",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplTransportv": {
+      "name": "［仮］Viajar mediante plantas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "HgtppydN1kkpdVyw": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplTreeStride": {
+      "name": "［仮］Paso arbóreo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "vcosPna67heYEKpl": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplTruePolymo": {
+      "name": "［仮］Polimorfar verdadero",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "SYK6P8qPM8WsZN7U": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplTrueResurr": {
+      "name": "［仮］Resurrección verdadera",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "Y511fgJNIyHXQPOK": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplTrueSeeing": {
+      "name": "［仮］Visión veraz",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "qY4ZK8MVwX9xLnV9": {
+          "name": "［仮］Conceder Vista Verdadera"
+        }
+      },
+      "effects": {
+        "nW7Dh0S9wT7QHWCj": {
+          "name": "［仮］Vista Verdadera",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplTrueStrike": {
+      "name": "［仮］Impacto certero",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "4TlVwMTDg8tqME2z": {
+          "name": "［仮］Encantar Arma"
+        },
+        "CiLsaHBi9F6eIXUS": {
+          "name": "［仮］Ataque con Característica de Lanzamiento"
+        },
+        "cGNXKjpoRima6wjQ": {
+          "name": "［仮］Ataque con Característica de Lanzamiento"
+        }
+      },
+      "effects": {
+        "SouQfUgwb9LlUraq": {
+          "name": "［仮］Impacto Certero",
+          "description": ""
+        },
+        "Zsx8UvC9DmdrA1E1": {
+          "name": "［仮］Arma A Distancia",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplTsunami000": {
+      "name": "［仮］Tsunami",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=str skill=ath dc=@attributes.spell.dc]]</p>",
+      "activities": {
+        "XrJhKOVyHfLOkJ8b": {
+          "name": "［仮］Crear Tsunami"
+        },
+        "o7MOuS6uL1ZV3dhe": {
+          "name": "［仮］Efectos Al Inicio del Turno"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplUnseenServ": {
+      "name": "［仮］Sirviente invisible",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Invocar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplVampiricTo": {
+      "name": "［仮］Toque vampírico",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Ataque"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplViciousMoc": {
+      "name": "［仮］Burla dañina",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "DwMhkWD6NEwUa1L3": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "suEeAQQXl0X2JqzF": {
+          "name": "［仮］Burlado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplVitriolicS": {
+      "name": "［仮］Esfera vitriólica",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 5d4 type=acid]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        },
+        "dnd5eactivity200": {
+          "name": "［仮］Daño Al Final del Turno"
+        }
+      },
+      "effects": {
+        "WHhf4PFHQBDkCAyb": {
+          "name": "［仮］Ácido Persistente",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/damage <span style=\"font-family:Signika, sans-serif\">5d4 type=acid]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplWallofFire": {
+      "name": "［仮］Muro de fuego",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Crear Muro"
+        },
+        "aLgpPe1PPRQ0zIrL": {
+          "name": "［仮］Crear Anillo"
+        },
+        "xHKGvC597exYwpc5": {
+          "name": "［仮］Daño"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplWallofForc": {
+      "name": "［仮］Muro de fuerza",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Disipar magia}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDisintegra]{Desintegrar}</p>",
+      "activities": {
+        "obcyQX0IlwinXINV": {
+          "name": "［仮］Esfera o Globo"
+        },
+        "O3uhE0OLzsAhHoAg": {
+          "name": "［仮］Paneles"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplWallofIce0": {
+      "name": "［仮］Muro de hielo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "c4ttlpiIpyf3dFdf": {
+          "name": "［仮］Crear Globo"
+        },
+        "zjpb29Tww0iuv1P3": {
+          "name": "［仮］Crear Paneles"
+        },
+        "D8Q85bjeZgiFky5j": {
+          "name": "［仮］Aire Gélido"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplWallofSton": {
+      "name": "［仮］Muro de piedra",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "8GZK7DivdBjael8n": {
+          "name": "［仮］Paneles Cuadrados"
+        },
+        "44JI57djAchqMJrU": {
+          "name": "［仮］Paneles Largos"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplWallofThor": {
+      "name": "［仮］Muro de espinas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "Az2cq7SukeQquptz": {
+          "name": "［仮］Crear Muro"
+        },
+        "cgge2ISpX3u70Dof": {
+          "name": "［仮］Crear Círculo"
+        },
+        "dMiM7Qec4keU3w7B": {
+          "name": "［仮］Salvación de Atravesar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplWardingBon": {
+      "name": "［仮］Vínculo protector",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[damageresistance]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "HRfwqQtKmhNzaGX8": {
+          "name": "［仮］Vinculados",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplWaterBreat": {
+      "name": "［仮］Respirar bajo el agua",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "hyFupFam9XIbim0U": {
+          "name": "［仮］Respirar Bajo el Agua",
+          "description": ""
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplWaterWalk0": {
+      "name": "［仮］Caminar sobre las aguas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "WAJx0fqTCcBPRDUJ": {
+          "name": "［仮］Caminando Sobre Líquidos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplWeb0000000": {
+      "name": "［仮］Telaraña",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[difficultterrain]</p><p>&amp;Reference[lightlyobscured]</p><p>&amp;Reference[restrained]</p><p>[[/check ability=str skill=ath dc=@attributes.spell.dc]]</p><p>[[/damage 2d4 type=fire]]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplWeird00000": {
+      "name": "［仮］Terror abyecto",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Frightened apply=false]</p><p>[[/damage 5d10 type=psychic]]</p>",
+      "activities": {
+        "jkeV3qQGtdK21eBm": {
+          "name": "［仮］Salvación"
+        },
+        "nuStSySOEkwOUnXf": {
+          "name": "［仮］Salvación Al Final del Turno"
+        }
+      },
+      "effects": {
+        "6bCIQhmzYmSR5Ck1": {
+          "name": "［仮］Terroríficas Visiones",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Frightened apply=false]</p><p>[[/save ability=wis format=long]]</p><p>[[/damage 5d10 type=psychic]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplWindWalk00": {
+      "name": "［仮］Viajar con el viento",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Dash]</p><p>&amp;Reference[Stunned apply=false]</p>",
+      "activities": {
+        "V8nQQ2Hc6WMnd62Q": {
+          "name": "［仮］Transformarse en Nube"
+        }
+      },
+      "effects": {
+        "yuAiVeSve8sEy6JQ": {
+          "name": "［仮］Forma de Nube",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Dash]</p><p>&amp;Reference[Stunned apply=false]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplWindWall00": {
+      "name": "［仮］Muro de viento",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Crear Un Único Muro"
+        },
+        "H2KvnEEAgoE3YeK5": {
+          "name": "［仮］Crear Muro Segmentado"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplWish000000": {
+      "name": "［仮］Deseo",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d3cs1]]</p>",
+      "activities": {
+        "PXe5g4mjmAj7X4E7": {
+          "name": "［仮］Usar"
+        }
+      },
+      "effects": {
+        "f16Ek2U8XKeGL7vB": {
+          "name": "［仮］Estrés de Deseo",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 1d10 type=necrotic]]</p><p>[[/r 2d4]]</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbsplWordofReca": {
+      "name": "［仮］Palabra de regreso",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "fErYiqUpSCDHfV61": {
+          "name": "［仮］Teletransportarse Al Santuario"
+        },
+        "CJ6NOsqtoO3HCGjQ": {
+          "name": "［仮］Designar Santuario"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbsplZoneofTrut": {
+      "name": "［仮］Zona de la verdad",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Salvación"
+        }
+      },
+      "effects": {
+        "BgkyT4A5qyArRveO": {
+          "name": "［仮］No Puede Mentir",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      },
+      "advancement": {}
+    },
+    "phbswdMordenkain": {
+      "name": "［仮］Espada de Mordenkainen",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "WkeioBGpPAaUZ66H": {
+          "name": "［仮］Crear Espada Espectral"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    },
+    "phbutlMagicalBer": {
+      "name": "［仮］Buenas bayas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.spells24.Item.phbsplGoodberry0 caption=false]</p>",
+      "activities": {
+        "dnd5eactivity000": {
+          "name": "［仮］Curar"
+        }
+      },
+      "effects": {},
+      "advancement": {}
+    }
+  }
+}

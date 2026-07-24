@@ -1,0 +1,983 @@
+{
+  "label": "表",
+  "folders": {
+    "Bag of Tricks": "［仮］Bag of Tricks",
+    "Creating a Character": "［仮］Creating a Character",
+    "Item-Specific Tables": "［仮］Item-Specific Tables",
+    "Magic Items": "［仮］Magic Items",
+    "Monster Details": "［仮］Monster Details",
+    "Mysterious Deck": "［仮］Mysterious Deck",
+    "Random Magic Item Rarity by Level": "［仮］Random Magic Item Rarity by Level",
+    "Reincarnated Lineages": "［仮］Reincarnated Lineages",
+    "Sentient Item Attributes": "［仮］Sentient Item Attributes",
+    "Spells": "［仮］Spells"
+  },
+  "entries": {
+    "dmg1116RandomMag": {
+      "name": "［仮］Nivel 11-16",
+      "results": {
+        "1-11": "［仮］Común",
+        "12-34": "［仮］Poco común",
+        "35-70": "［仮］Raro",
+        "71-93": "［仮］Muy raro",
+        "94-100": "［仮］Legendario"
+      }
+    },
+    "dmg13CardDeckOfM": {
+      "name": "［仮］Baraja misteriosa: 13 cartas",
+      "results": {
+        "1-8": "［仮］Euríale",
+        "9-16": "［仮］Llamas",
+        "17-24": "［仮］Bufón",
+        "25-32": "［仮］Llave",
+        "33-40": "［仮］Caballero",
+        "41-48": "［仮］Luna",
+        "49-56": "［仮］Pícaro",
+        "57-64": "［仮］Ruina",
+        "65-72": "［仮］Calavera",
+        "73-80": "［仮］Estrella",
+        "81-88": "［仮］Sol",
+        "89-96": "［仮］Trono",
+        "97-100": "［仮］Vacío"
+      }
+    },
+    "dmg14RandomMagic": {
+      "name": "［仮］Nivel 1-4",
+      "results": {
+        "1-54": "［仮］Común",
+        "55-91": "［仮］Poco común",
+        "92-100": "［仮］Raro"
+      }
+    },
+    "dmg1720RandomMag": {
+      "name": "［仮］Nivel 17-20",
+      "results": {
+        "1-20": "［仮］Raro",
+        "21-64": "［仮］Muy raro",
+        "65-100": "［仮］Legendario"
+      }
+    },
+    "dmg22CardDeckOfM": {
+      "name": "［仮］Baraja misteriosa: 22 cartas",
+      "results": {
+        "1-5": "［仮］Equilibrio",
+        "6-10": "［仮］Cometa",
+        "11-14": "［仮］Mazmorra",
+        "15-18": "［仮］Euríale",
+        "19-23": "［仮］Destino",
+        "24-27": "［仮］Llamas",
+        "28-31": "［仮］Loco",
+        "32-36": "［仮］Gema",
+        "37-41": "［仮］Bufón",
+        "42-46": "［仮］Llave",
+        "47-51": "［仮］Caballero",
+        "52-56": "［仮］Luna",
+        "57-60": "［仮］Enigma",
+        "61-64": "［仮］Pícaro",
+        "65-68": "［仮］Ruina",
+        "69-73": "［仮］Sabio",
+        "74-77": "［仮］Calavera",
+        "78-82": "［仮］Estrella",
+        "83-87": "［仮］Sol",
+        "88-91": "［仮］Garras",
+        "92-96": "［仮］Trono",
+        "97-100": "［仮］Vacío"
+      }
+    },
+    "dmg510RandomMagi": {
+      "name": "［仮］Nivel 5-10",
+      "results": {
+        "1-30": "［仮］Común",
+        "31-81": "［仮］Poco común",
+        "82-98": "［仮］Raro",
+        "99-100": "［仮］Muy raro"
+      }
+    },
+    "dmgAmuletOfThePl": {
+      "name": "［仮］Amuleto de los Planos: Destino",
+      "results": {
+        "1-60": "［仮］Ubicación aleatoria en el plano que hayas nombrado",
+        "61-70": "［仮］Ubicación aleatoria en un Plano Interior determinada tirando [[/r 1d6]]: con ...",
+        "71-80": "［仮］Ubicación aleatoria en un Plano Exterior determinada tirando [[/r 1d8]]: con ...",
+        "81-90": "［仮］Ubicación aleatoria en un Plano Exterior determinada tirando [[/r 1d8]]: con ...",
+        "91-100": "［仮］Ubicación aleatoria en el Plano Astral"
+      }
+    },
+    "dmgArmorOfResist": {
+      "name": "［仮］Armadura de resistencia: Tipo",
+      "results": {
+        "1-1": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgArmorOfResist.ActiveEffect.YreDFSu...",
+        "2-2": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgArmorOfResist.ActiveEffect.LTByr2r...",
+        "3-3": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgArmorOfResist.ActiveEffect.MqubvD3...",
+        "4-4": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgArmorOfResist.ActiveEffect.lsPKUk2...",
+        "5-5": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgArmorOfResist.ActiveEffect.18IZ8X8...",
+        "6-6": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgArmorOfResist.ActiveEffect.CfxFdUS...",
+        "7-7": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgArmorOfResist.ActiveEffect.VST1qNR...",
+        "8-8": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgArmorOfResist.ActiveEffect.mmp5O2p...",
+        "9-9": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgArmorOfResist.ActiveEffect.jyWNVNH...",
+        "10-10": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgArmorOfResist.ActiveEffect.cbsuJ2t..."
+      }
+    },
+    "dmgBagOfBeansEff": {
+      "name": "［仮］Bolsa de judías: Efecto",
+      "results": {
+        "1-1": "［仮］[[/r 5d4#Setas]] setas brotan. Si una criatura come una seta, tira [[/r 1d2#E...",
+        "2-10": "［仮］Un géiser entra en erupción y expulsa agua, cerveza, mayonesa, té, vinagre, v...",
+        "11-20": "［仮］Brote un @UUID[Compendium.dnd5e.actors24.Actor.mmTreant00000000]{Treant}. Tir...",
+        "21-30": "［仮］Se alza una estatua de piedra animada pero inmóvil con tu apariencia, que pro...",
+        "31-40": "［仮］Aparece una hoguera de llamas verdes que arde durante 24 horas o hasta que se...",
+        "41-50": "［仮］Brotan tres @UUID[Compendium.dnd5e.actors24.Actor.mmShriekerFungus]{Shrieker ...",
+        "51-60": "［仮］[[/r 1d4 + 4#Sapos rosa brillante]] sapos rosa brillante @UUID[Compendium.dnd...",
+        "61-70": "［仮］Un hambriento @UUID[Compendium.dnd5e.actors24.Actor.mmBulette0000000]{Bulette...",
+        "71-80": "［仮］Crece un árbol frutal. Tiene [[/r 1d10 + 20#Piezas de fruta]] frutos, [[/gmr ...",
+        "81-90": "［仮］Aparece un nido con [[/r 1d4 + 3#Huevos multicolores]] huevos multicolores. T...",
+        "91-95": "［仮］Una pirámide con base cuadrada de 60 pies irrumpe hacia arriba. En su interio...",
+        "96-100": "［仮］Brota una gigantesca planta trepadora que crece hasta la altura que determine..."
+      }
+    },
+    "dmgCandleOfInvoc": {
+      "name": "［仮］Vela de invocación: Destino en Plano Exterior",
+      "results": {
+        "1-5": "［仮］Abismo",
+        "6-10": "［仮］Aqueronte",
+        "11-17": "［仮］Arbórea",
+        "18-25": "［仮］Arcadia",
+        "26-33": "［仮］Tierras de las Bestias",
+        "34-41": "［仮］Bitopía",
+        "42-46": "［仮］Carceri",
+        "47-54": "［仮］Elíseo",
+        "55-59": "［仮］Gehenna",
+        "60-64": "［仮］Hades",
+        "65-69": "［仮］Limbo",
+        "70-77": "［仮］Mechanus",
+        "78-85": "［仮］Monte Celestia",
+        "86-90": "［仮］Nueve Infiernos",
+        "91-95": "［仮］Pandemonium",
+        "96-100": "［仮］Ysgard"
+      }
+    },
+    "dmgCarpetOfFlyin": {
+      "name": "［仮］Alfombra voladora: Tamaño, capacidad y velocidad",
+      "results": {
+        "1-20": "［仮］3 × 5 pies | Capacidad 200 lb. | Velocidad de vuelo 80 pies",
+        "21-55": "［仮］4 × 6 pies | Capacidad 400 lb. | Velocidad de vuelo 60 pies",
+        "56-80": "［仮］5 × 7 pies | Capacidad 600 lb. | Velocidad de vuelo 40 pies",
+        "81-100": "［仮］6 × 9 pies | Capacidad 800 lb. | Velocidad de vuelo 30 pies"
+      }
+    },
+    "dmgEfreetiBottle": {
+      "name": "［仮］Botella de efreeti",
+      "results": {
+        "1-1": "［仮］El efreeti te ataca. Tras luchar durante 5 asaltos, desaparece y la botella p...",
+        "2-9": "［仮］El efreeti entiende tus idiomas y obedece tus órdenes durante 1 hora, tras lo...",
+        "10-10": "［仮］El efreeti entiende tus idiomas y puede lanzar <em>@UUID[Compendium.dnd5e.spe..."
+      }
+    },
+    "dmgGrayBagOfTric": {
+      "name": "［仮］Bolsa gris de trucos",
+      "results": {
+        "1-1": "［仮］Comadreja",
+        "2-2": "［仮］Rata gigante",
+        "3-3": "［仮］Tejón",
+        "4-4": "［仮］Jabalí",
+        "5-5": "［仮］Pantera",
+        "6-6": "［仮］Tejón gigante",
+        "7-7": "［仮］Lobo terrible",
+        "8-8": "［仮］Alce gigante"
+      }
+    },
+    "dmgHatOfManySpel": {
+      "name": "［仮］Sombrero de muchos conjuros",
+      "results": {
+        "1-50": "［仮］Lanzas un conjuro aleatorio determinado tirando [[/r 1d10]]: con 1, @UUID[Com...",
+        "51-55": "［仮］Tienes la condición &amp;Reference[Stunned] hasta el final de tu siguiente tu...",
+        "56-60": "［仮］Un enjambre inofensivo de mariposas llena un Cubo de 10 pies a 30 pies o meno...",
+        "61-65": "［仮］Sacas un objeto no mágico del sombrero. Tira [[/r 1d4]] para determinar el ob...",
+        "66-70": "［仮］Sufres un ataque de “mareo mágico” y tienes la condición &amp;Reference[Poiso...",
+        "71-75": "［仮］Tienes la condición &amp;Reference[Petrified] hasta el final de tu siguiente ...",
+        "76-80": "［仮］Sacas un objeto no mágico del sombrero. Tira [[/r 1d4]] para determinar el ob...",
+        "81-85": "［仮］Una criatura aparece en un espacio desocupado lo más cerca posible de ti. La ...",
+        "86-90": "［仮］Un Hostil @UUID[Compendium.dnd5e.actors24.Actor.mmSwarmOfBats000]{Swarm of Ba...",
+        "91-95": "［仮］Se abre en un espacio desocupado a 30 pies o menos de ti un portal vertical, ...",
+        "96-100": "［仮］Sacas un objeto mágico del sombrero. Tira [[/r 1d6]] para determinar su rarez..."
+      }
+    },
+    "dmgDeckOfIllusio": {
+      "name": "［仮］Baraja de ilusiones",
+      "results": {
+        "1-3": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmAdultRedDragon]{Adult Red Dragon}",
+        "4-6": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmArchmage000000]{Archmage}",
+        "7-9": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmAssassin000000]{Assassin}",
+        "10-12": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmBanditCaptain0]{Bandit Captain}",
+        "13-15": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmBasilisk000000]{Basilisk}",
+        "16-18": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmBerserker00000]{Berserker}",
+        "19-21": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmBugbearWarrior]{Bugbear Warrior}",
+        "22-24": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmCloudGiant0000]{Cloud Giant}",
+        "25-27": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmDruid000000000]{Druid}",
+        "28-30": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmErinyes0000000]{Erinyes}",
+        "31-33": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmEttin000000000]{Ettin}",
+        "34-36": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmFireGiant00000]{Fire Giant}",
+        "37-39": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmFrostGiant0000]{Frost Giant}",
+        "40-42": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmGnollWarrior00]{Gnoll Warrior}",
+        "43-45": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmGoblinWarrior0]{Goblin Warrior}",
+        "46-48": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmGuardianNaga00]{Guardian Naga}",
+        "49-51": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmHillGiant00000]{Hill Giant}",
+        "52-54": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmHobgoblinWarri]{Hobgoblin Warrior}",
+        "55-57": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]{Incubus}",
+        "58-60": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmIronGolem00000]{Iron Golem}",
+        "61-63": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmKnight00000000]{Knight}",
+        "64-66": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmKoboldWarrior0]{Kobold Warrior}",
+        "67-69": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmLich0000000000]{Lich}",
+        "70-72": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmMedusa00000000]{Medusa}",
+        "73-75": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmNightHag000000]{Night Hag}",
+        "76-78": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmOgre0000000000]{Ogre}",
+        "79-81": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmOni00000000000]{Oni}",
+        "82-84": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmPriest00000000]{Priest}",
+        "85-87": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]{Succubus}",
+        "88-90": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmTroll000000000]{Troll}",
+        "91-93": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmWarriorVeteran]{Veteran Warrior}",
+        "94-96": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmWyvern00000000]{Wyvern}",
+        "97-100": "［仮］Quien roba la carta"
+      }
+    },
+    "dmgHornOfValhall": {
+      "name": "［仮］Cuerno de Valhalla: Tipo y requisito",
+      "results": {
+        "1-40": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSilverHornOfV]{Cuerno de Valhalla ...",
+        "41-75": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgBrassHornOfVa]{Cuerno de Valhalla ...",
+        "76-90": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgBronzeHornOfV]{Cuerno de Valhalla ...",
+        "91-100": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgIronHornOfVal]{Cuerno de Valhalla ..."
+      }
+    },
+    "dmgIronFlaskCont": {
+      "name": "［仮］Contenido del frasco de hierro",
+      "results": {
+        "1-50": "［仮］Ninguna criatura",
+        "51-51": "［仮］Arcanaloth",
+        "52-54": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmBoneDevil00000]{Diablo óseo}",
+        "55-56": "［仮］Cambión",
+        "57-58": "［仮］Dao",
+        "59-59": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmDeva0000000000]{Deva}",
+        "60-61": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmDjinni00000000]{Djinn}",
+        "62-63": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmEfreeti0000000]{Ifrit}",
+        "64-65": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmErinyes0000000]{Erinia}",
+        "66-67": "［仮］Fomoriano",
+        "68-68": "［仮］Caballero githyanki",
+        "69-69": "［仮］Zerth githzerai",
+        "70-71": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmGlabrezu000000]{Glabrezu}",
+        "72-74": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmHezrou00000000]{Hezrou}",
+        "75-75": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]{Íncubo}",
+        "76-77": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmInvisibleStalk]{Acechador invisible}",
+        "78-79": "［仮］Marid",
+        "80-80": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmMarilith000000]{Marilith}",
+        "81-82": "［仮］Mezzoloth",
+        "83-84": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmNalfeshnee0000]{Nalfeshnee}",
+        "85-86": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmNightHag000000]{Saga nocturna}",
+        "87-88": "［仮］Nycaloth",
+        "89-89": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmPlanetar000000]{Planetar}",
+        "90-91": "［仮］Slaad rojo",
+        "92-93": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmSalamander0000]{Salamandra}",
+        "94-94": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmSolar000000000]{Solar}",
+        "95-95": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]{Súcubo}",
+        "96-96": "［仮］Ultroloth",
+        "97-99": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmVrock000000000]{Vrock}",
+        "100-100": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmXorn0000000000]{Xorn}"
+      }
+    },
+    "dmgManualOfGolem": {
+      "name": "［仮］Manual de gólems: tipo, tiempo y coste",
+      "results": {
+        "1-5": "［仮］<strong>Gólem:</strong> Gólem de arcilla<br /><strong>Tiempo:</strong> 30 día...",
+        "6-17": "［仮］<strong>Gólem:</strong> Gólem de carne<br /><strong>Tiempo:</strong> 60 días<...",
+        "18-18": "［仮］<strong>Gólem:</strong> Gólem de hierro<br /><strong>Tiempo:</strong> 120 día...",
+        "19-20": "［仮］<strong>Gólem:</strong> Gólem de piedra<br /><strong>Tiempo:</strong> 90 días..."
+      }
+    },
+    "dmgNecklaceOfPra": {
+      "name": "［仮］Collar de plegarias: tipo de cuenta",
+      "results": {
+        "1-6": "［仮］Cuenta de bendición: @UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{B...",
+        "7-12": "［仮］Cuenta de curación: @UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Cu...",
+        "13-16": "［仮］Cuenta de favor: @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Resta...",
+        "17-18": "［仮］Cuenta de castigo: @UUID[Compendium.dnd5e.spells24.Item.phbsplShiningSmi]{Cas...",
+        "19-19": "［仮］Cuenta de invocación: @UUID[Compendium.dnd5e.spells24.Item.phbsplGuardianof]{...",
+        "20-20": "［仮］Cuenta de viajar con el viento: @UUID[Compendium.dnd5e.spells24.Item.phbsplWi..."
+      }
+    },
+    "dmgPotionMiscibi": {
+      "name": "［仮］Miscibilidad de pociones",
+      "results": {
+        "1-1": "［仮］Ambas pociones pierden sus efectos y la mezcla crea una explosión mágica en u...",
+        "2-8": "［仮］Ambas pociones pierden sus efectos y la mezcla se convierte en un veneno inge...",
+        "9-15": "［仮］Ambas pociones pierden sus efectos.",
+        "16-25": "［仮］Una poción pierde su efecto.",
+        "26-35": "［仮］Ambas pociones funcionan, pero sus efectos numéricos y duraciones se reducen ...",
+        "36-90": "［仮］Ambas pociones funcionan con normalidad.",
+        "91-99": "［仮］Ambas pociones funcionan, pero los efectos numéricos y la duración de una de ...",
+        "100-100": "［仮］Solo funciona una poción, pero sus efectos son permanentes. Elige el efecto m..."
+      }
+    },
+    "dmgPotionOfResis": {
+      "name": "［仮］Poción de resistencia: tipo",
+      "results": {
+        "1-1": "［仮］Ácido",
+        "2-2": "［仮］Frío",
+        "3-3": "［仮］Fuego",
+        "4-4": "［仮］Fuerza",
+        "5-5": "［仮］Relámpago",
+        "6-6": "［仮］Necrótico",
+        "7-7": "［仮］Veneno",
+        "8-8": "［仮］Psíquico",
+        "9-9": "［仮］Radiante",
+        "10-10": "［仮］Trueno"
+      }
+    },
+    "dmgQuaalsFeather": {
+      "name": "［仮］Fichas de pluma",
+      "results": {
+        "1-20": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgAnchorQuaalsF]{Pluma mágica (ancla)}",
+        "21-35": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgBirdQuaalsFea]{Pluma mágica (pájaro)}",
+        "36-50": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgFanQuaalsFeat]{Pluma mágica (abani...",
+        "51-65": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSwanBoatQuaal]{Ficha de pluma (bar...",
+        "66-90": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgTreeQuaalsFea]{Ficha de pluma (árb...",
+        "91-100": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgWhipQuaalsFea]{Ficha de pluma (lát..."
+      }
+    },
+    "dmgRingOfResista": {
+      "name": "［仮］Anillo de resistencia: tipo de daño y gema",
+      "results": {
+        "1-1": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.dBl3gfY...",
+        "2-2": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.P5fYc9O...",
+        "3-3": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.8IIAYzI...",
+        "4-4": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.ivnRnsl...",
+        "5-5": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.96wcenm...",
+        "6-6": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.9r8SX6Q...",
+        "7-7": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.9r8SX6Q...",
+        "8-8": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.ls5Hwdy...",
+        "9-9": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.zgCVJEc...",
+        "10-10": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.JA9aLSX..."
+      }
+    },
+    "dmgRobeOfUsefulI": {
+      "name": "［仮］Túnica de objetos útiles",
+      "results": {
+        "1-8": "［仮］Bolsa de [[/award 100GP]]",
+        "9-15": "［仮］Cofre de plata (1 pie de largo, 6 pulgadas de ancho y de fondo) por valor de ...",
+        "16-22": "［仮］Puerta de hierro (de hasta 10 pies de ancho y 10 pies de alto, atrancada por ...",
+        "23-30": "［仮］10 gemas por valor de 100 GP cada una",
+        "31-44": "［仮］Escalera de madera (24 pies de largo)",
+        "45-51": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.mmRidingHorse000]{Caballo de montar} co...",
+        "52-59": "［仮］Foso abierto (un Cubo de 10 pies), que puedes colocar en el suelo a 10 pies o...",
+        "60-68": "［仮］4 @UUID[Compendium.dnd5e.equipment24.Item.phbagPotionofHea]{Poción de curación}",
+        "69-75": "［仮］@UUID[Compendium.dnd5e.actors24.Actor.phbmobRowboat000]{Bote de remos} (12 pi...",
+        "76-83": "［仮］Pergamino de conjuro que contiene un conjuro de nivel 1, 2 o 3 (a tu elección)",
+        "84-90": "［仮］2 @UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]{Mastines}",
+        "91-96": "［仮］Ventana (2 pies por 4 pies, hasta 2 pies de fondo), que puedes colocar sobre ...",
+        "97-100": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.phbagRamPortable]"
+      }
+    },
+    "dmgRustBagOfTric": {
+      "name": "［仮］Bolsa de trucos rojiza",
+      "results": {
+        "1-1": "［仮］Rata",
+        "2-2": "［仮］Búho",
+        "3-3": "［仮］Mastín",
+        "4-4": "［仮］Cabra",
+        "5-5": "［仮］Cabra gigante",
+        "6-6": "［仮］Jabalí gigante",
+        "7-7": "［仮］León",
+        "8-8": "［仮］Oso pardo"
+      }
+    },
+    "dmgSenAlignment0": {
+      "name": "［仮］Alineamiento",
+      "results": {
+        "1-15": "［仮］Legal bueno",
+        "16-35": "［仮］Neutral bueno",
+        "36-50": "［仮］Caótico bueno",
+        "51-63": "［仮］Legal neutral",
+        "64-73": "［仮］Neutral",
+        "74-85": "［仮］Caótico neutral",
+        "86-89": "［仮］Legal malvado",
+        "90-96": "［仮］Neutral malvado",
+        "97-100": "［仮］Caótico malvado"
+      }
+    },
+    "dmgSenCommunicat": {
+      "name": "［仮］Comunicación",
+      "results": {
+        "1-6": "［仮］El objeto se comunica transmitiendo emociones a la criatura que lo porta o lo...",
+        "7-9": "［仮］El objeto habla uno o más idiomas.",
+        "10-10": "［仮］El objeto habla uno o más idiomas. Además, puede comunicarse telepáticamente ..."
+      }
+    },
+    "dmgSenSenses0000": {
+      "name": "［仮］Sentidos",
+      "results": {
+        "1-1": "［仮］Oído y visión normal hasta 30 pies",
+        "2-2": "［仮］Oído y visión normal hasta 60 pies",
+        "3-3": "［仮］Oído y visión normal hasta 120 pies",
+        "4-4": "［仮］Oído y Visión en la oscuridad hasta 120 pies"
+      }
+    },
+    "dmgSenSpecialPur": {
+      "name": "［仮］Propósito especial",
+      "results": {
+        "1-1": "［仮］<strong>Alineado.</strong> El objeto busca derrotar o destruir a quienes teng...",
+        "2-2": "［仮］<strong>Azote.</strong> El objeto busca frustrar o destruir a criaturas de un...",
+        "3-3": "［仮］<strong>Buscador de su creador.</strong> El objeto busca a su creador y quier...",
+        "4-4": "［仮］<strong>Buscador del destino.</strong> El objeto cree que él y su portador ti...",
+        "5-5": "［仮］<strong>Destructor.</strong> El objeto ansía la destrucción e incita a su usu...",
+        "6-6": "［仮］<strong>Buscador de gloria.</strong> El objeto busca renombre como el mayor o...",
+        "7-7": "［仮］<strong>Buscador de conocimiento.</strong> El objeto ansía saber o está decid...",
+        "8-8": "［仮］<strong>Protector.</strong> El objeto busca defender a un tipo concreto de cr...",
+        "9-9": "［仮］<strong>Buscador de alma gemela.</strong> El objeto busca otro objeto mágico ...",
+        "10-10": "［仮］<strong>Templario.</strong> El objeto busca defender a los sirvientes e inter..."
+      }
+    },
+    "dmgSlayingAmmuni": {
+      "name": "［仮］Munición de matanza: Tipo de criatura",
+      "results": {
+        "1-10": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.4GIkMFe...",
+        "11-15": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.70bFeuT...",
+        "16-20": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.o4aDyFC...",
+        "21-25": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.AvExH8P...",
+        "26-35": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.VRMET3X...",
+        "36-45": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.ku2JX8r...",
+        "46-50": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.ZssaQ07...",
+        "51-60": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.3JnW3nS...",
+        "61-70": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.ulADMO3...",
+        "71-75": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.MKSR9zE...",
+        "76-80": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.cFNisqo...",
+        "81-85": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.3mSYXVx...",
+        "86-90": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.BsXM9mD...",
+        "91-100": "［仮］@UUID[Compendium.dnd5e.equipment24.Item.dmgSlayingAmmuni.ActiveEffect.4NXhqKr..."
+      }
+    },
+    "dmgSphereOfAnnih": {
+      "name": "［仮］Resultados de interacción con la esfera de aniquilación",
+      "results": {
+        "1-50": "［仮］La esfera se destruye.",
+        "51-85": "［仮］La esfera atraviesa el portal o entra en el espacio extradimensional.",
+        "86-100": "［仮］Una grieta espacial envía la esfera, y a todas las criaturas y objetos a 180 ..."
+      }
+    },
+    "dmgTanBagOfTrick": {
+      "name": "［仮］Bolsa canela de trucos",
+      "results": {
+        "1-1": "［仮］Chacal",
+        "2-2": "［仮］Simio",
+        "3-3": "［仮］Babuino",
+        "4-4": "［仮］Pico de hacha",
+        "5-5": "［仮］Oso negro",
+        "6-6": "［仮］Comadreja gigante",
+        "7-7": "［仮］Hiena gigante",
+        "8-8": "［仮］Tigre"
+      }
+    },
+    "dmgWandOfWonderE": {
+      "name": "［仮］Efectos de la vara de maravillas",
+      "results": {
+        "1-20": "［仮］Lanzas un conjuro cuyo origen es el punto elegido. Tira 1d10 para determinar ...",
+        "21-25": "［仮］No ocurre nada en el punto de origen elegido. En su lugar, tienes la condició...",
+        "26-30": "［仮］Lanzas @UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Ráfaga de vient...",
+        "31-35": "［仮］No ocurre nada en el punto de origen elegido. En su lugar, sufres [[/damage 1...",
+        "36-40": "［仮］Cae una lluvia intensa durante 1 minuto en un Cilindro de 120 pies de alto y ...",
+        "41-45": "［仮］Una nube de 600 mariposas gigantes llena un Cilindro de 60 pies de alto y 30 ...",
+        "46-50": "［仮］Lanzas @UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{Relámpago}. La ...",
+        "51-55": "［仮］La criatura más cercana al punto de origen elegido aumenta de tamaño como si ...",
+        "56-60": "［仮］Aparece una criatura formada mágicamente en un espacio desocupado lo más cerc...",
+        "61-64": "［仮］La hierba cubre un círculo de terreno de 60 pies de radio, con el centro de e...",
+        "65-68": "［仮］Un objeto a elección del DM desaparece hacia el Plano Etéreo. El objeto no pu...",
+        "69-72": "［仮］No ocurre nada en el punto de origen elegido. En su lugar, encoges como si te...",
+        "73-77": "［仮］Le brotan hojas a la criatura más cercana al punto de origen elegido. Salvo q...",
+        "78-82": "［仮］No ocurre nada en el punto de origen elegido. En su lugar, un estallido de lu...",
+        "83-87": "［仮］No ocurre nada en el punto de origen elegido. En su lugar, te lanzas @UUID[Co...",
+        "88-92": "［仮］No ocurre nada en el punto de origen elegido. En su lugar, una corriente de [...",
+        "93-97": "［仮］Lanzas @UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Polimorfar}, te...",
+        "98-100": "［仮］La criatura más cercana al punto de origen elegido realiza una tirada de salv..."
+      }
+    },
+    "mmAnimatedObject": {
+      "name": "［仮］Catalizadores de objeto animado",
+      "results": {
+        "1-1": "［仮］Un Celestial o Infernal usa el objeto para proteger o atormentar a un mortal.",
+        "2-2": "［仮］Una combinación de magia y tecnología, como alquimia o ciencia alienígena.",
+        "3-3": "［仮］La esencia de alguien transformado por un embaucador sobrenatural.",
+        "4-4": "［仮］Feéricos como parte de sus juegos o artimañas.",
+        "5-5": "［仮］Un usuario de magia que necesita un guardián o sirviente.",
+        "6-6": "［仮］Casualidad: el objeto adquiere una apariencia de vida tras cien años de uso.",
+        "7-7": "［仮］La canción de un instrumento mágico.",
+        "8-8": "［仮］Un espíritu que posee el objeto.",
+        "9-9": "［仮］Magia salvaje, un conjuro que salió mal o un Artefacto caótico.",
+        "10-10": "［仮］La voluntad de un poderoso ser psíquico."
+      }
+    },
+    "mmBanditMotivati": {
+      "name": "［仮］Motivaciones de bandido",
+      "results": {
+        "1-1": "［仮］Solo lucha contra opresores.",
+        "2-2": "［仮］Es un exsoldado al que su nación descartó y ahora toma lo que le prometieron.",
+        "3-3": "［仮］Forma parte de una banda que considera enemigos a quienes no pertenecen a ella.",
+        "4-4": "［仮］Sirve con vacilación a un líder villanesco.",
+        "5-5": "［仮］Trabaja en secreto para un gobierno o un gobernante regional para sembrar el ...",
+        "6-6": "［仮］Toma lo que necesita para sobrevivir."
+      }
+    },
+    "mmCultistAgendas": {
+      "name": "［仮］Agendas de cultista",
+      "results": {
+        "1-1": "［仮］Provocar el fin de un orden dominante, de una era o del mundo.",
+        "2-2": "［仮］Expandir su fe mediante control mental o coacción sobrenatural.",
+        "3-3": "［仮］Quemar las cómodas mentiras de la realidad, revelando verdades olvidadas o te...",
+        "4-4": "［仮］Provocar cambios globales, como hundir la tierra o despertar volcanes.",
+        "5-5": "［仮］Rehacer la vida a gran escala, alterando los cuerpos de otras criaturas o de ...",
+        "6-6": "［仮］Invocar a su deidad o a su heraldo, arma o reino en su mundo."
+      }
+    },
+    "mmCultSymbols000": {
+      "name": "［仮］Símbolos de culto",
+      "results": {
+        "1-1": "［仮］<strong>El símbolo es</strong> un signo alquímico",
+        "2-2": "［仮］<strong>El símbolo es</strong> un animal",
+        "3-3": "［仮］<strong>El símbolo es</strong> un cuerpo celeste",
+        "4-4": "［仮］<strong>El símbolo es</strong> el icono de una deidad",
+        "5-5": "［仮］<strong>El símbolo es</strong> un elemento",
+        "6-6": "［仮］<strong>El símbolo es</strong> un ojo",
+        "7-7": "［仮］<strong>El símbolo es</strong> una forma geométrica",
+        "8-8": "［仮］<strong>El símbolo es</strong> una letra o un número",
+        "9-9": "［仮］<strong>El símbolo es</strong> parte de un monstruo",
+        "10-10": "［仮］<strong>El símbolo es</strong> una calavera"
+      }
+    },
+    "mmCultSymbolsDep": {
+      "name": "［仮］Símbolos de culto - Representaciones",
+      "results": {
+        "1-1": "［仮］<strong>Representado como</strong> Un calendario o un mapa",
+        "2-2": "［仮］<strong>Representado como</strong> Un blasón o heráldica",
+        "3-3": "［仮］<strong>Representado como</strong> Un diagrama elaborado",
+        "4-4": "［仮］<strong>Representado como</strong> Una imagen metafórica",
+        "5-5": "［仮］<strong>Representado como</strong> Un ser místico",
+        "6-6": "［仮］<strong>Representado como</strong> Parte de una ecuación",
+        "7-7": "［仮］<strong>Representado como</strong> Un patrón repetitivo",
+        "8-8": "［仮］<strong>Representado como</strong> Una serie de arañazos",
+        "9-9": "［仮］<strong>Representado como</strong> Un pictograma sencillo",
+        "10-10": "［仮］<strong>Representado como</strong> Un arma o una herramienta"
+      }
+    },
+    "mmDoppelgangerDe": {
+      "name": "［仮］Engaños de doppelganger",
+      "results": {
+        "1-1": "［仮］Sembrar el caos en el templo de una deidad que lo maldijo a vivir sin una for...",
+        "2-2": "［仮］Ocultar pruebas de una vasta conspiración.",
+        "3-3": "［仮］Controlar una comunidad mediante el miedo haciéndose pasar por una figura leg...",
+        "4-4": "［仮］Suplantar a un noble para disfrutar de un estilo de vida decadente.",
+        "5-5": "［仮］Espiar a magos para aprender cómo completar su propia creación mágica fallida.",
+        "6-6": "［仮］Ocupar una posición influyente, actuando como agente durmiente para una invas..."
+      }
+    },
+    "mmFireElementalC": {
+      "name": "［仮］Composición de elemental de fuego",
+      "results": {
+        "1-1": "［仮］Gases supercalentados y coloridos.",
+        "2-2": "［仮］Una columna de llamas diabólicas o divinas.",
+        "3-3": "［仮］Formas crepitantes que parecen animales, infernales, esqueletos, duendecillos...",
+        "4-4": "［仮］Llamas predominantemente blancas, azules o de un color más inusual.",
+        "5-5": "［仮］La forma de un humanoide sereno o atormentado.",
+        "6-6": "［仮］Humo que forma figuras o símbolos inquietantes.",
+        "7-7": "［仮］Hollín que huele a cedro, clavo, incienso o carne quemada.",
+        "8-8": "［仮］Remolinos de brasas y escombros ardientes."
+      }
+    },
+    "mmGelatinousCube": {
+      "name": "［仮］Restos en el cubo gelatinoso",
+      "results": {
+        "1-1": "［仮］Un cofre o un mímico recientemente atrapado.",
+        "2-2": "［仮］Una colección de burbujas o piedras que parecen ojos.",
+        "3-3": "［仮］La llave de una puerta o cofre cercano.",
+        "4-4": "［仮］Un arma notable que necesita reparación.",
+        "5-5": "［仮］El esqueleto de un aventurero famoso.",
+        "6-6": "［仮］Una tablilla con un mensaje misterioso."
+      }
+    },
+    "mmIncubusNightma": {
+      "name": "［仮］Pesadillas de íncubo",
+      "results": {
+        "1-1": "［仮］Un familiar o figura de autoridad enfadada.",
+        "2-2": "［仮］Ser perseguido a través de la naturaleza salvaje.",
+        "3-3": "［仮］Ser devorado por animales o monstruos.",
+        "4-4": "［仮］Caer, ahogarse o asfixiarse.",
+        "5-5": "［仮］Una humillación pública devastadora.",
+        "6-6": "［仮］Un intruso sombrío o una silueta monstruosa.",
+        "7-7": "［仮］Un acontecimiento traumático del pasado.",
+        "8-8": "［仮］Un visitante con un mensaje inquietante o enigmático."
+      }
+    },
+    "mmMageRoles00000": {
+      "name": "［仮］Roles de mago",
+      "results": {
+        "1-1": "［仮］Un astrónomo que extrae magia de las estrellas.",
+        "2-2": "［仮］Un autor que escribe sobre lo oculto.",
+        "3-3": "［仮］Un ingeniero arcano que crea maravillas.",
+        "4-4": "［仮］Un oráculo que interpreta presagios.",
+        "5-5": "［仮］Un prodigio con una notable herencia mágica.",
+        "6-6": "［仮］Un psiónico cuyos poderes se manifiestan como conjuros.",
+        "7-7": "［仮］Un erudito que investiga saberes antiguos.",
+        "8-8": "［仮］Un adivino que asesora a gobernantes.",
+        "9-9": "［仮］Un mago de guerra que ayuda a los soldados en batalla.",
+        "10-10": "［仮］Una bruja que comparte sabiduría secreta."
+      }
+    },
+    "mmMinotaurMazes0": {
+      "name": "［仮］Laberintos de minotauro",
+      "results": {
+        "1-1": "［仮］Una mina o alcantarilla de varios niveles.",
+        "2-2": "［仮］Múltiples laberintos conectados por portales mágicos.",
+        "3-3": "［仮］Un pantano venenoso con senderos laberínticos.",
+        "4-4": "［仮］Las ruinas de un palacio o templo enterrado."
+      }
+    },
+    "mmOwlbearDenFeat": {
+      "name": "［仮］Características de guarida de oso lechuza",
+      "results": {
+        "1-1": "［仮］Pruebas de ocupantes anteriores, como bandidos, lobos o dragones.",
+        "2-2": "［仮］Montones de egagrópilas regurgitadas con monedas u otros tesoros incrustados.",
+        "3-3": "［仮］Un nido con 1d6 huevos de oso lechuza.",
+        "4-4": "［仮］Pasadizos bajo tierra o a través de árboles huecos."
+      }
+    },
+    "mmPseudodragonTr": {
+      "name": "［仮］Caprichos de pseudodragón",
+      "results": {
+        "1-1": "［仮］Accesorios llamativos que pueda llevar puestos.",
+        "2-2": "［仮］Recuerdos de un amigo o amo perdido.",
+        "3-3": "［仮］Delicatessen extravagantes, como tortillas de huevo de pico de hacha o queso ...",
+        "4-4": "［仮］Las posesiones de un hermano, rival o amo.",
+        "5-5": "［仮］Regalos brillantes, desde gemas hasta conchas de abulón.",
+        "6-6": "［仮］Ropa de cama suave y muñecos de peluche.",
+        "7-7": "［仮］El postre característico de un cocinero concreto.",
+        "8-8": "［仮］Tratamientos de belleza que consumen mucho tiempo.",
+        "9-9": "［仮］Escuchar un cuento antes de dormir o su canción favorita.",
+        "10-10": "［仮］Trofeos y títulos rimbombantes."
+      }
+    },
+    "mmShadowShapes00": {
+      "name": "［仮］Formas sombrías",
+      "results": {
+        "1-1": "［仮］Un acechador distorsionado que merodea por el bosque.",
+        "2-2": "［仮］Un infernal que habita cerca de un lugar de ritual maligno.",
+        "3-3": "［仮］Manos que se aferran y que atormentan la casa de un avaro.",
+        "4-4": "［仮］Un siniestro personaje de cuento que sigue a quienes pronuncian su nombre.",
+        "5-5": "［仮］Su objetivo, actuando en una inquietante pantomima.",
+        "6-6": "［仮］Un sacerdote ominoso que merodea en un lugar profanado."
+      }
+    },
+    "mmSkeletonPantom": {
+      "name": "［仮］Pantomimas de esqueleto",
+      "results": {
+        "1-1": "［仮］Lleva bandejas de comida o correspondencia antiquísima a la cripta de su difu...",
+        "2-2": "［仮］Entrena eternamente en combate con otros esqueletos, aunque quede reducido a ...",
+        "3-3": "［仮］Imita las formas en que se entretenía en vida, como actuar, bailar o leer.",
+        "4-4": "［仮］Realiza una tarea habitual, como limpiar, cocinar, minar o rezar.",
+        "5-5": "［仮］Repite sus últimos momentos de vida.",
+        "6-6": "［仮］Hace guardia en el puesto que protegía en vida."
+      }
+    },
+    "mmStirgeRoosts00": {
+      "name": "［仮］Dormideros de stirge",
+      "results": {
+        "1-1": "［仮］El ático o el mobiliario de un edificio en ruinas.",
+        "2-2": "［仮］Una cueva o una grieta estrecha.",
+        "3-3": "［仮］Un árbol hueco o una espesura.",
+        "4-4": "［仮］Los restos de una criatura gigantesca muerta."
+      }
+    },
+    "mmStoneGolemOrde": {
+      "name": "［仮］Órdenes de gólem de piedra",
+      "results": {
+        "1-1": "［仮］Permitir el paso solo a quienes vistan atuendo ritual.",
+        "2-2": "［仮］Lanzar Lentitud y ayudar a detener a cualquiera que toque una reliquia precia...",
+        "3-3": "［仮］Destruir una presa o un puente por orden de quien porte el medallón de autori...",
+        "4-4": "［仮］Obedecer a quien coloque un blasón faltante en su pecho y luego desactivarse ...",
+        "5-5": "［仮］Revelar un pasadizo oculto a quienes reciten las últimas palabras de un líder.",
+        "6-6": "［仮］Vigilar y combatir al tipo de monstruo que mató al héroe al que se asemeja."
+      }
+    },
+    "mmSuccubusTempta": {
+      "name": "［仮］Tentaciones de súcubo",
+      "results": {
+        "1-1": "［仮］Adoptar la forma de un ser querido perdido.",
+        "2-2": "［仮］Hechizar a alguien cercano a su objetivo.",
+        "3-3": "［仮］Aislarlo de sus seres queridos.",
+        "4-4": "［仮］Manipular los acontecimientos para provocar una fortuna inesperada.",
+        "5-5": "［仮］Hacerse pasar por un subordinado adulador.",
+        "6-6": "［仮］Adoptar la forma de alguien que necesita protección."
+      }
+    },
+    "mmVampireResting": {
+      "name": "［仮］Lugares de descanso de vampiro",
+      "results": {
+        "1-1": "［仮］Entre las raíces de un árbol muerto.",
+        "2-2": "［仮］En el fondo de una poza estancada.",
+        "3-3": "［仮］Un ataúd lleno de tierra de tumba.",
+        "4-4": "［仮］Una gran vasija llena de sangre o vinagre.",
+        "5-5": "［仮］Un espacio accesible solo mediante cambio de forma.",
+        "6-6": "［仮］Dentro de una estatua o armadura."
+      }
+    },
+    "mmWarriorRoles00": {
+      "name": "［仮］Roles de guerrero",
+      "results": {
+        "1-1": "［仮］Un guardaespaldas que protege a un noble.",
+        "2-2": "［仮］Un oficial de caballería con una montura inusual.",
+        "3-3": "［仮］Un cruzado que lucha por una causa divina.",
+        "4-4": "［仮］Un duelista que afirma ser invencible.",
+        "5-5": "［仮］Un guardián de puerta que hace preguntas sin sentido.",
+        "6-6": "［仮］Un veterano curtido que entrena a nuevos reclutas.",
+        "7-7": "［仮］Un cazador experto en dar caza a tipos concretos de monstruos.",
+        "8-8": "［仮］Un general retirado cansado de la guerra.",
+        "9-9": "［仮］Un voluntario con un arma improvisada.",
+        "10-10": "［仮］Un joven mercenario que intenta demostrar su habilidad."
+      }
+    },
+    "mmWraithManifest": {
+      "name": "［仮］Manifestaciones de espectro",
+      "results": {
+        "1-1": "［仮］La magia blasfema de un lugar maldito.",
+        "2-2": "［仮］El mal exorcizado de un villano redimido.",
+        "3-3": "［仮］Un villano legendario que regresa una vez por siglo.",
+        "4-4": "［仮］El miedo de los lugareños ante una superstición o leyenda.",
+        "5-5": "［仮］El recuerdo de una tragedia.",
+        "6-6": "［仮］Una idea profana o un saber vil.",
+        "7-7": "［仮］El tormento de una o más almas sufrientes.",
+        "8-8": "［仮］La ferocidad de un Artefacto profano.",
+        "9-9": "［仮］Los sueños viles de un dios dormido.",
+        "10-10": "［仮］La voracidad de un reino hambriento de vida, como el Shadowfell o el Plano Ne..."
+      }
+    },
+    "phbElvenLineage0": {
+      "name": "［仮］Linaje élfico",
+      "results": {
+        "1-1": "［仮］Elfo, Drow",
+        "2-2": "［仮］Elfo, Alto",
+        "3-3": "［仮］Elfo, de los bosques"
+      }
+    },
+    "phbFiendishLegac": {
+      "name": "［仮］Legado infernal",
+      "results": {
+        "1-1": "［仮］Tiefling, Abisal",
+        "2-2": "［仮］Tiefling, Ctónico",
+        "3-3": "［仮］Tiflin, Infernal"
+      }
+    },
+    "phbgenCardinalDi": {
+      "name": "［仮］Puntos cardinales",
+      "results": {
+        "1-1": "［仮］Norte",
+        "2-2": "［仮］Este",
+        "3-3": "［仮］Sur",
+        "4-4": "［仮］Oeste"
+      }
+    },
+    "phbGnomishLineag": {
+      "name": "［仮］Linaje gnómico",
+      "results": {
+        "1-1": "［仮］Gnomo, del bosque",
+        "2-2": "［仮］Gnomo, de las rocas"
+      }
+    },
+    "phbPrismaticLaye": {
+      "name": "［仮］Capas prismáticas",
+      "results": {
+        "1-1": "［仮］<p><em>Salvación fallida:</em> [[/damage 12d6 fire]] de daño de fuego.</p><p>...",
+        "2-2": "［仮］<p><em>Salvación fallida:</em> [[/damage 12d6 acid]] de daño de ácido.</p><p>...",
+        "3-3": "［仮］<p><em>Salvación fallida:</em> [[/damage 12d6 lightning]] de daño de relámpag...",
+        "4-4": "［仮］<p><em>Salvación fallida:</em> [[/damage 12d6 poison]] de daño de veneno.</p>...",
+        "5-5": "［仮］<p><em>Salvación fallida:</em> [[/damage 12d6 cold]] de daño de frío.</p><p><...",
+        "6-6": "［仮］<p><em>Salvación fallida:</em> El objetivo tiene la condición &amp;Reference[...",
+        "7-7": "［仮］<p><em>Salvación fallida:</em> El objetivo tiene la condición &amp;Reference[..."
+      }
+    },
+    "phbPrismaticRays": {
+      "name": "［仮］Rayos prismáticos",
+      "results": {
+        "1-1": "［仮］<p><em>Salvación fallida:</em> [[/damage 12d6 fire]] de daño de fuego.</p><p>...",
+        "2-2": "［仮］<p><em>Salvación fallida:</em> [[/damage 12d6]] de daño de ácido.</p><p><em>S...",
+        "3-3": "［仮］<p><em>Salvación fallida:</em> [[/damage 12d6 lightning]] de daño de relámpag...",
+        "4-4": "［仮］<p><em>Salvación fallida:</em> [[/damage 12d6 poison]] de daño de veneno.</p>...",
+        "5-5": "［仮］<p><em>Salvación fallida:</em> [[/damage 12d6 cold]] de daño de frío.</p><p><...",
+        "6-6": "［仮］<p><em>Salvación fallida:</em> El objetivo tiene la condición &amp;Reference[...",
+        "7-7": "［仮］<p><em>Salvación fallida:</em> El objetivo tiene la condición &amp;Reference[...",
+        "8-8": "［仮］<p>El objetivo es alcanzado por dos rayos. Tira dos veces, repitiendo cualqui..."
+      }
+    },
+    "phbsplConfusionB": {
+      "name": "［仮］Comportamiento de Confusión",
+      "results": {
+        "1-1": "［仮］Puntos cardinales",
+        "2-6": "［仮］El objetivo no se mueve ni realiza acciones.",
+        "7-8": "［仮］El objetivo no se mueve y realiza la acción de Ataque para hacer un ataque cu...",
+        "9-10": "［仮］El objetivo elige su comportamiento."
+      }
+    },
+    "phbsplReincarnat": {
+      "name": "［仮］Especie reencarnada",
+      "results": {
+        "1-1": "［仮］Aasimar",
+        "2-2": "［仮］Dracónido",
+        "3-3": "［仮］Enano",
+        "4-4": "［仮］Linaje élfico",
+        "5-5": "［仮］Linaje gnómico",
+        "6-6": "［仮］Goliat",
+        "7-7": "［仮］Mediano",
+        "8-8": "［仮］Humano",
+        "9-9": "［仮］Orco",
+        "10-10": "［仮］Legado infernal"
+      }
+    },
+    "phbsplTeleportMi": {
+      "name": "［仮］Pifia de Teletransporte",
+      "results": {
+        "1-100": "［仮］<strong>Objeto vinculado:</strong> En el objetivo",
+        "1-5": "［仮］<strong>Muy familiar:</strong> Pifia",
+        "6-13": "［仮］<strong>Muy familiar:</strong> Área similar",
+        "14-24": "［仮］<strong>Muy familiar:</strong> Fuera del objetivo",
+        "25-100": "［仮］<strong>Muy familiar:</strong> En el objetivo",
+        "1-33": "［仮］<strong>Visto de pasada:</strong> Pifia",
+        "34-43": "［仮］<strong>Visto de pasada:</strong> Área similar",
+        "44-53": "［仮］<strong>Visto o descrito:</strong> Área similar",
+        "54-73": "［仮］<strong>Visto o descrito:</strong> Fuera del objetivo",
+        "1-43": "［仮］<strong>Visto o descrito:</strong> Pifia",
+        "74-100": "［仮］<strong>Visto o descrito:</strong> En el objetivo",
+        "1-50": "［仮］<strong>Destino falso:</strong> Pifia",
+        "51-100": "［仮］<strong>Destino falso:</strong> Área similar"
+      }
+    },
+    "phbStandardLangu": {
+      "name": "［仮］Idiomas estándar",
+      "results": {
+        "1-1": "［仮］Tabla de subidiomas"
+      }
+    },
+    "phbStartingTrink": {
+      "name": "［仮］Baratijas",
+      "results": {
+        "1-1": "［仮］Una mano momificada de goblin",
+        "2-2": "［仮］Un cristal que brilla tenuemente a la luz de la luna",
+        "3-3": "［仮］Una moneda de oro acuñada en una tierra desconocida",
+        "4-4": "［仮］Un diario escrito en un idioma que no conoces",
+        "5-5": "［仮］Un anillo de latón que nunca se empaña",
+        "6-6": "［仮］Una vieja pieza de ajedrez hecha de vidrio",
+        "7-7": "［仮］Un par de dados de tabas, cada uno con un símbolo de calavera en la cara dond...",
+        "8-8": "［仮］Un pequeño ídolo que representa a una criatura de pesadilla y que te provoca ...",
+        "9-9": "［仮］Un mechón de cabello de alguien",
+        "10-10": "［仮］La escritura de propiedad de una parcela de tierra en un reino desconocido pa...",
+        "11-11": "［仮］Un bloque de 1 onza hecho de un material desconocido",
+        "12-12": "［仮］Una pequeña muñeca de tela atravesada por agujas",
+        "13-13": "［仮］Un diente de una bestia desconocida",
+        "14-14": "［仮］Una enorme escama, quizá de dragón",
+        "15-15": "［仮］Una pluma verde brillante",
+        "16-16": "［仮］Una antigua carta de adivinación con tu retrato",
+        "17-17": "［仮］Una esfera de vidrio llena de humo en movimiento",
+        "18-18": "［仮］Un huevo de 1 libra con una cáscara de color rojo brillante",
+        "19-19": "［仮］Una pipa que sopla burbujas",
+        "20-20": "［仮］Un frasco de vidrio que contiene un trozo de carne flotando en líquido de con...",
+        "21-21": "［仮］Una caja de música creada por gnomos que reproduce una canción que recuerdas ...",
+        "22-22": "［仮］Una estatuilla de madera de un mediano con aire autosatisfecho",
+        "23-23": "［仮］Una esfera de latón grabada con extrañas runas",
+        "24-24": "［仮］Un disco de piedra multicolor",
+        "25-25": "［仮］Un icono de plata con forma de cuervo",
+        "26-26": "［仮］Una bolsa que contiene cuarenta y siete dientes, uno de ellos podrido",
+        "27-27": "［仮］Un fragmento de obsidiana que siempre se siente cálido al tacto",
+        "28-28": "［仮］Una garra de dragón colgada de un collar de cuero",
+        "29-29": "［仮］Un par de calcetines viejos",
+        "30-30": "［仮］Un libro en blanco cuyas páginas se niegan a retener tinta, tiza, grafito o c...",
+        "31-31": "［仮］Una insignia de plata con forma de estrella de cinco puntas",
+        "32-32": "［仮］Un cuchillo que perteneció a un pariente",
+        "33-33": "［仮］Un vial de vidrio lleno de recortes de uñas",
+        "34-34": "［仮］Un dispositivo metálico rectangular con dos pequeñas copas metálicas en un ex...",
+        "35-35": "［仮］Un guante blanco con lentejuelas del tamaño adecuado para un humano",
+        "36-36": "［仮］Un chaleco con cien diminutos bolsillos",
+        "37-37": "［仮］Una piedra sin peso",
+        "38-38": "［仮］Un dibujo de un goblin",
+        "39-39": "［仮］Un vial de vidrio vacío que huele a perfume",
+        "40-40": "［仮］Una gema que parece un trozo de carbón cuando la examina cualquiera que no se...",
+        "41-41": "［仮］Un trozo de tela de un viejo estandarte",
+        "42-42": "［仮］Una insignia de rango de un legionario de una legión perdida",
+        "43-43": "［仮］Una campanilla de plata sin badajo",
+        "44-44": "［仮］Un canario mecánico dentro de una lámpara",
+        "45-45": "［仮］Un cofre en miniatura tallado para que parezca tener numerosas patas en la base",
+        "46-46": "［仮］Un duendecillo muerto dentro de una botella de vidrio transparente",
+        "47-47": "［仮］Una lata metálica sin abertura que suena como si estuviera llena de líquido, ...",
+        "48-48": "［仮］Una esfera de vidrio llena de agua en la que nada un pez dorado mecánico",
+        "49-49": "［仮］Una cuchara de plata con una M grabada en el mango",
+        "50-50": "［仮］Un silbato hecho de madera de color dorado",
+        "51-51": "［仮］Un escarabajo muerto del tamaño de tu mano",
+        "52-52": "［仮］Dos soldados de juguete, uno de ellos sin cabeza",
+        "53-53": "［仮］Una pequeña caja llena de botones de distintos tamaños",
+        "54-54": "［仮］Una vela que no puede encenderse",
+        "55-55": "［仮］Una jaula en miniatura sin puerta",
+        "56-56": "［仮］Una llave antigua",
+        "57-57": "［仮］Un mapa del tesoro indescifrable",
+        "58-58": "［仮］La empuñadura de una espada rota",
+        "59-59": "［仮］Una pata de conejo",
+        "60-60": "［仮］Un ojo de vidrio",
+        "61-61": "［仮］Un camafeo que representa a una persona de aspecto horrible",
+        "62-62": "［仮］Una calavera de plata del tamaño de una moneda",
+        "63-63": "［仮］Una máscara de alabastro",
+        "64-64": "［仮］Un cono de incienso negro pegajoso que huele mal",
+        "65-65": "［仮］Un gorro de dormir que te concede sueños agradables cuando lo llevas puesto",
+        "66-66": "［仮］Un único abrojo hecho de hueso",
+        "67-67": "［仮］La montura de un monóculo de oro sin lente",
+        "68-68": "［仮］Un cubo de 1 pulgada, cada cara de un color diferente",
+        "69-69": "［仮］Un pomo de puerta de cristal",
+        "70-70": "［仮］Un paquete lleno de polvo rosa",
+        "71-71": "［仮］Un fragmento de una hermosa canción, escrito como notas musicales en dos troz...",
+        "72-72": "［仮］Un pendiente de plata con forma de lágrima que contiene una lágrima real",
+        "73-73": "［仮］Una cáscara de huevo pintada con escenas de miseria con inquietante detalle",
+        "74-74": "［仮］Un abanico que, al desplegarse, muestra un gato adormilado",
+        "75-75": "［仮］Un conjunto de flautas de hueso",
+        "76-76": "［仮］Un trébol de cuatro hojas prensado dentro de un libro sobre modales y etiqueta",
+        "77-77": "［仮］Una hoja de pergamino en la que está dibujado un artilugio mecánico",
+        "78-78": "［仮］Una vaina ornamentada que no encaja con ninguna hoja que hayas encontrado",
+        "79-79": "［仮］Una invitación a una fiesta donde ocurrió un asesinato",
+        "80-80": "［仮］Un pentáculo de bronce con un grabado de la cabeza de una rata en el centro",
+        "81-81": "［仮］Un pañuelo púrpura bordado con el nombre de un archimago",
+        "82-82": "［仮］La mitad de un plano de planta de un templo, un castillo u otra estructura",
+        "83-83": "［仮］Un trozo de tela doblado que, al desplegarse, se convierte en una elegante gorra",
+        "84-84": "［仮］Un recibo de depósito en un banco de una ciudad lejana",
+        "85-85": "［仮］Un diario al que le faltan siete páginas",
+        "86-86": "［仮］Una tabaquera de plata vacía con la inscripción «sueños» en la tapa",
+        "87-87": "［仮］Un símbolo sagrado de hierro dedicado a un dios desconocido",
+        "88-88": "［仮］Un libro sobre el ascenso y caída de un héroe legendario, con el último capít...",
+        "89-89": "［仮］Un vial de sangre de dragón",
+        "90-90": "［仮］Una flecha antigua de diseño élfico",
+        "91-91": "［仮］Una aguja que nunca se dobla",
+        "92-92": "［仮］Un broche ornamentado de diseño enano",
+        "93-93": "［仮］Una botella de vino vacía con una hermosa etiqueta que dice: «The Wizard of W...",
+        "94-94": "［仮］Una tesela de mosaico con una superficie vidriada multicolor",
+        "95-95": "［仮］Un ratón petrificado",
+        "96-96": "［仮］Una bandera pirata negra adornada con una calavera de dragón y tibias cruzadas",
+        "97-97": "［仮］Un diminuto cangrejo o araña mecánica que se mueve cuando no está siendo obse...",
+        "98-98": "［仮］Un tarro de vidrio que contiene manteca con una etiqueta que dice: «Grasa de ...",
+        "99-99": "［仮］Una caja de madera con base de cerámica que contiene un gusano vivo con una c...",
+        "100-100": "［仮］Una urna de metal que contiene las cenizas de un héroe"
+      }
+    },
+    "phbSublanguageTa": {
+      "name": "［仮］Tabla de subidiomas",
+      "results": {
+        "1-1": "［仮］<strong>Idioma:</strong> Lengua de signos común. <strong>Origen:</strong> Sigil.",
+        "2-2": "［仮］<strong>Idioma:</strong> Dracónico. <strong>Origen:</strong> Dragones.",
+        "3-4": "［仮］<strong>Idioma:</strong> Enano. <strong>Origen:</strong> Enanos.",
+        "5-6": "［仮］<strong>Idioma:</strong> Élfico. <strong>Origen:</strong> Elfos.",
+        "7-7": "［仮］<strong>Idioma:</strong> Gigante. <strong>Origen:</strong> Gigantes.",
+        "8-8": "［仮］<strong>Idioma:</strong> Gnómico. <strong>Origen:</strong> Gnomos.",
+        "9-9": "［仮］<strong>Idioma:</strong> Goblin. <strong>Origen:</strong> Goblinoides.",
+        "10-11": "［仮］<strong>Idioma:</strong> Mediano. <strong>Origen:</strong> Medianos.",
+        "12-12": "［仮］<strong>Idioma:</strong> Orco. <strong>Origen:</strong> Orcos."
+      }
+    }
+  }
+}

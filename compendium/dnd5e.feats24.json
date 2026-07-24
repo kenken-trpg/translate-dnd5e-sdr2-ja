@@ -1,0 +1,229 @@
+{
+  "label": "特技",
+  "mapping": {},
+  "folders": {
+    "Epic Boon Feats": "［仮］Epic Boon Feats",
+    "Fighting Style Feats": "［仮］Fighting Style Feats",
+    "General Feats": "［仮］General Feats",
+    "Origin Feats": "［仮］Origin Feats"
+  },
+  "entries": {
+    "phbBoonofCombatP": {
+      "name": "［仮］Don de destreza en combate",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {},
+      "effects": {},
+      "advancement": {
+        "zNqJRAI2ON8SRu40": {
+          "title": "［日本語プレースホルダー］",
+          "hint": ""
+        }
+      }
+    },
+    "phbBoonofDimensi": {
+      "name": "［仮］Don de viaje dimensional",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "2nds7MCSvJOeZ3Ar": {
+          "name": "［仮］Teletransporte"
+        }
+      },
+      "effects": {},
+      "advancement": {
+        "zNqJRAI2ON8SRu40": {
+          "title": "［日本語プレースホルダー］",
+          "hint": ""
+        }
+      }
+    },
+    "phbBoonofFate000": {
+      "name": "［仮］Don del destino",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {
+        "BSFYZ98EvNknWsaE": {
+          "name": "［仮］Mejorar el Destino"
+        }
+      },
+      "effects": {},
+      "advancement": {
+        "zNqJRAI2ON8SRu40": {
+          "title": "［日本語プレースホルダー］",
+          "hint": ""
+        }
+      }
+    },
+    "phbBoonofIrresis": {
+      "name": "［仮］Don de ofensiva irresistible",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {},
+      "effects": {},
+      "advancement": {
+        "zNqJRAI2ON8SRu40": {
+          "title": "［日本語プレースホルダー］",
+          "hint": ""
+        }
+      }
+    },
+    "phbBoonofSpellRe": {
+      "name": "［仮］Don de recuerdo de conjuros",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4]]</p>",
+      "activities": {
+        "mN72GMXgdNXQJhJN": {
+          "name": "［仮］Tirada de Lanzamiento Gratuito"
+        }
+      },
+      "effects": {},
+      "advancement": {
+        "zNqJRAI2ON8SRu40": {
+          "title": "［日本語プレースホルダー］",
+          "hint": ""
+        }
+      }
+    },
+    "phbBoonofTruesig": {
+      "name": "［仮］Don de visión veraz",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {},
+      "effects": {
+        "IY36CpEENqnz03c5": {
+          "name": "［仮］Don de Visión Veraz"
+        }
+      },
+      "advancement": {
+        "zNqJRAI2ON8SRu40": {
+          "title": "［日本語プレースホルダー］",
+          "hint": ""
+        }
+      }
+    },
+    "phbBoonoftheNigh": {
+      "name": "［仮］Don del espíritu nocturno",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Invisible]</p>",
+      "activities": {
+        "z2BNb47xtdCmqViA": {
+          "name": "［仮］Fundirse con las Sombras"
+        }
+      },
+      "effects": {
+        "f6JofmGpxquX9bqb": {
+          "name": "［仮］Don del Espíritu Nocturno"
+        },
+        "Zusz9sywPycPxb1N": {
+          "name": "［仮］Fundido con las Sombras"
+        }
+      },
+      "advancement": {
+        "zNqJRAI2ON8SRu40": {
+          "title": "［日本語プレースホルダー］",
+          "hint": ""
+        }
+      }
+    },
+    "phbfstArchery000": {
+      "name": "［仮］Tiro con arco",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {},
+      "effects": {
+        "kigkIjyf2OGWqdVU": {
+          "name": "［仮］Estilo: Tiro con Arco"
+        }
+      },
+      "advancement": {}
+    },
+    "phbfstDefense000": {
+      "name": "［仮］Defensa",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {},
+      "effects": {
+        "W0ObItz7sS8ZJ09Y": {
+          "name": "［仮］Defensa"
+        }
+      },
+      "advancement": {}
+    },
+    "phbfstGreatWeapo": {
+      "name": "［仮］Combate con arma a dos manos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {},
+      "effects": {},
+      "advancement": {}
+    },
+    "phbfstTwoWeaponF": {
+      "name": "［仮］Combate con dos armas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {},
+      "effects": {},
+      "advancement": {}
+    },
+    "phbftAbilityScor": {
+      "name": "［仮］Mejora de puntuación de característica",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {},
+      "effects": {},
+      "advancement": {
+        "cDQbaWgvyIw3Q6Ew": {
+          "title": "［日本語プレースホルダー］",
+          "hint": ""
+        }
+      }
+    },
+    "phbftAlert000000": {
+      "name": "［仮］Alerta",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated]</p>",
+      "activities": {},
+      "effects": {
+        "uvZy4Zzi0oPd54qs": {
+          "name": "［仮］Alerta"
+        }
+      },
+      "advancement": {}
+    },
+    "phbftGrappler000": {
+      "name": "［仮］Luchador",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Grappled]</p>",
+      "activities": {},
+      "effects": {},
+      "advancement": {
+        "LrAuj0THVHMjO158": {
+          "title": "［日本語プレースホルダー］",
+          "hint": ""
+        }
+      }
+    },
+    "phbftMagicInitia": {
+      "name": "［仮］Iniciado en la magia",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj]{Lista de conjuros de clérigo}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.LhvuDQEyrCdg5EfU]{Lista de conjuros de druida}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz]{Lista de conjuros de mago}</p>",
+      "activities": {},
+      "effects": {},
+      "advancement": {
+        "ElkyDafWSUXOkPdJ": {
+          "title": "［日本語プレースホルダー］",
+          "hint": ""
+        },
+        "ZbKHs2FVCkJVNW8p": {
+          "title": "［日本語プレースホルダー］",
+          "hint": ""
+        }
+      }
+    },
+    "phbftSavageAttac": {
+      "name": "［仮］Atacante salvaje",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {},
+      "effects": {},
+      "advancement": {}
+    },
+    "phbftSkilled0000": {
+      "name": "［仮］Hábil",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "activities": {},
+      "effects": {},
+      "advancement": {
+        "Mm4MAeZK89zGqmyH": {
+          "title": "Rasgos",
+          "hint": ""
+        }
+      }
+    }
+  }
+}

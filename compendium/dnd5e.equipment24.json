@@ -1,0 +1,3982 @@
+{
+  "label": "装備",
+  "mapping": {
+    "name": "name",
+    "description": "system.description.value",
+    "activities": {
+      "path": "system.activities",
+      "converter": "activities"
+    },
+    "effects": {
+      "path": "effects",
+      "converter": "mergeEffects"
+    }
+  },
+  "folders": {
+    "Adventuring Gear": "［仮］Adventuring Gear",
+    "Ammunition": "［仮］Ammunition",
+    "Arcane Focus": "［仮］Arcane Focus",
+    "Armor": "［仮］Armor",
+    "Artisan": "［仮］Artisan",
+    "Bags of Tricks": "［仮］Bags of Tricks",
+    "Belts of Giant Strength": "［仮］Belts of Giant Strength",
+    "Consumables": "［仮］Consumables",
+    "Containers": "［仮］Containers",
+    "Druidic Focus": "［仮］Druidic Focus",
+    "Elemental Gems": "［仮］Elemental Gems",
+    "Equipment": "［仮］Equipment",
+    "Feather Tokens": "［仮］Feather Tokens",
+    "Figurines": "［仮］Figurines",
+    "Gaming Set": "［仮］Gaming Set",
+    "Healing": "［仮］Healing",
+    "Heavy": "［仮］Heavy",
+    "Holy Symbol": "［仮］Holy Symbol",
+    "Horns of Valhalla": "［仮］Horns of Valhalla",
+    "Ioun Stones": "［仮］Ioun Stones",
+    "Light": "［仮］Light",
+    "Magical": "［仮］Magical",
+    "Martial Melee": "［仮］Martial Melee",
+    "Martial Ranged": "［仮］Martial Ranged",
+    "Medium": "［仮］Medium",
+    "Musical Instrument": "［仮］Musical Instrument",
+    "Mysterious Deck Cards": "［仮］Mysterious Deck Cards",
+    "Other": "［仮］Other",
+    "Poisons": "［仮］Poisons",
+    "Potions": "［仮］Potions",
+    "Potions of Giant Strength": "［仮］Potions of Giant Strength",
+    "Rings": "［仮］Rings",
+    "Rods": "［仮］Rods",
+    "Scrolls": "［仮］Scrolls",
+    "Simple Melee": "［仮］Simple Melee",
+    "Simple Ranged": "［仮］Simple Ranged",
+    "Spell Scrolls": "［仮］Spell Scrolls",
+    "Spellcasting Focuses": "［仮］Spellcasting Focuses",
+    "Staff": "［仮］Staff",
+    "Supplemental": "［仮］Supplemental",
+    "Tools": "［仮］Tools",
+    "Traps": "［仮］Traps",
+    "Wands": "［仮］Wands",
+    "Weapons": "［仮］Weapons"
+  },
+  "entries": {
+    "1NwTdI5LHEH5WThq": {
+      "name": "［仮］Manta",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.xgLA30rErlkjIPAK]{Efectos ambientales}</p>"
+    },
+    "2nlARB78sJo8Z2W6": {
+      "name": "［仮］Agua (pinta)",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "367bsHMaHI1II4k9": {
+      "name": "［仮］Caja de yesca",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "5KMKEV07I25SVth0": {
+      "name": "［仮］Cuerda",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Grappled]</p><p>&amp;Reference[Incapacitated]</p><p>&amp;Reference[Restrained]</p>"
+    },
+    "5tEPJK0TLcjPvPNF": {
+      "name": "［仮］Odre",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "67ScUFYRuMU0J2Wt": {
+      "name": "［仮］Agua (pinta)",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "6SKwUOHlYMst7M2z": {
+      "name": "［仮］Raciones",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Malnutrition]</p>"
+    },
+    "8dJcpxveaFEzjK5C": {
+      "name": "［仮］Aceite",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 5 type=fire]]</p>"
+    },
+    "ABjsMdpDnWlkjbMq": {
+      "name": "［仮］Saco de dormir",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.xgLA30rErlkjIPAK]{Efectos ambientales}</p>"
+    },
+    "D0567EygDF0Akvux": {
+      "name": "［仮］Pergamino",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "DKYzehYrMUKiFDxt": {
+      "name": "［仮］Linterna con capucha",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "EGuDt2xpscYtalmV": {
+      "name": "［仮］Caja de yesca",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "Ekz3r0UKJ261oBJj": {
+      "name": "［仮］Lámpara",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{Aceite}</p>"
+    },
+    "GDF2kmAUO8B5UEEJ": {
+      "name": "［仮］Campana",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "I6wPnS0Z1qcpXjdL": {
+      "name": "［仮］Pergamino",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "It6m0vGGZwCf9E7r": {
+      "name": "［仮］Agua (pinta)",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "JpE7eqjwXw95Sai5": {
+      "name": "［仮］Aceite",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 5 type=fire]]</p>"
+    },
+    "KH8g5hD7Q6ZX1YqV": {
+      "name": "［仮］Saco de dormir",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.xgLA30rErlkjIPAK]{Efectos ambientales}</p>"
+    },
+    "KUlBAAjJ9KmOCSsC": {
+      "name": "［仮］Lámpara",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{Aceite}</p>"
+    },
+    "KZUoiZrigDbovEu7": {
+      "name": "［仮］Linterna de ojo de buey",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "KbVt56CK4ud3FUk3": {
+      "name": "［仮］Bolas de rodamiento",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Prone]</p>",
+      "effects": {
+        "zW4roNKVL8HcoNwV": {
+          "name": "［仮］Derribado"
+        }
+      }
+    },
+    "LfDewuKszszreg6i": {
+      "name": "［仮］Cuerda",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Grappled]</p><p>&amp;Reference[Incapacitated]</p><p>&amp;Reference[Restrained]</p>"
+    },
+    "LuLBFWwxjbNKU9FF": {
+      "name": "［仮］Odre",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "NmDigoAOjCENDrea": {
+      "name": "［仮］Campana",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "PKHfz87DirOHUBHn": {
+      "name": "［仮］Antorcha",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "Qgekp4euuB5S9tpe": {
+      "name": "［仮］Agua (pinta)",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "QjcMSfmrMwjPoWKn": {
+      "name": "［仮］Palanca",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "RqrWyXa9XkriaxTP": {
+      "name": "［仮］Caja de yesca",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "SKDkrz7KSUIfOnHE": {
+      "name": "［仮］Tubo para mapas o pergaminos",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "SMj5QHHkDCdvkx35": {
+      "name": "［仮］Lámpara",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{Aceite}</p>"
+    },
+    "SoNpADeVEx2DDZgB": {
+      "name": "［仮］Espejo",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "UEH4xJlj50S9ztbH": {
+      "name": "［仮］Tinta",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "UOiM3icOTVhR3llN": {
+      "name": "［仮］Odre",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "UPfmTzNgqi9QblZR": {
+      "name": "［仮］Raciones",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Malnutrition]</p>"
+    },
+    "Ur2LYFqSdOgeWWF0": {
+      "name": "［仮］Aceite",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 5 type=fire]]</p>"
+    },
+    "VczW1tStT5y7No3b": {
+      "name": "［仮］Aceite",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 5 type=fire]]</p>"
+    },
+    "X5XgogJLLydoKdrJ": {
+      "name": "［仮］Odre",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "YAXBQxHMEtJx6OuQ": {
+      "name": "［仮］Caja de yesca",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "aWEY8Xh0wfn69Q1w": {
+      "name": "［仮］Agua (pinta)",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "dmg1WandOfTheWar": {
+      "name": "［仮］Varita del mago de guerra, +1, +2 o +3",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcWand000000]{Varita}</p><p>&amp;Reference[HalfCover]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "7Pcy0FgaAr30JUBV": {
+          "name": "［仮］Mago de Guerra +1"
+        },
+        "MFwYWOar805EHkdX": {
+          "name": "［仮］Mago de Guerra +2"
+        },
+        "5Z35lVoEDct7Ivx2": {
+          "name": "［仮］Mago de Guerra +3"
+        },
+        "UaQkN55ZMKSt9LGT": {
+          "name": "［仮］Varita del Mago de Guerra, +1"
+        },
+        "jqNFw2MJ4B1HG257": {
+          "name": "［仮］Varita del Mago de Guerra, +2"
+        },
+        "kejXxpJFzlSWcpm1": {
+          "name": "［仮］Varita del Mago de Guerra, +3"
+        }
+      }
+    },
+    "dmgAbsorptionIou": {
+      "name": "［仮］Piedra ioun de absorción",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>"
+    },
+    "dmgAdamantineArm": {
+      "name": "［仮］Armadura de adamantina",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[CriticalHits]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "nqdPjlPUrizNLhug": {
+          "name": "［仮］Armadura de Adamantina"
+        }
+      }
+    },
+    "dmgAgilityIounSt": {
+      "name": "［仮］Piedra ioun de agilidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>",
+      "effects": {
+        "89e4TT2q0PLRozOi": {
+          "name": "［仮］Agilidad Mejorada: Bonificador de Destreza",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgAirRingOfElem": {
+      "name": "［仮］Anillo de control de los elementales (aire)",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplChainLight]{Relampago en cadena}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFeatherFal]{Caída de pluma}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Ráfaga de viento}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWindWall00]{Muro de viento}</p>",
+      "effects": {
+        "cN85nWiTzfGzWR7D": {
+          "name": "［仮］Hechizado"
+        },
+        "d5aFCMPqEUaUQ37L": {
+          "name": "［仮］Enfoque de Aire"
+        }
+      }
+    },
+    "dmgAmmunition12o": {
+      "name": "［仮］Munición, +1, +2 o +3",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "08fHYdssxOSTW2nC": {
+          "name": "［仮］Munición +1"
+        },
+        "Ck4FgoSL8VjpYhCx": {
+          "name": "［仮］Munición +2"
+        },
+        "cAXvvSaUg544GENu": {
+          "name": "［仮］Munición +3"
+        }
+      }
+    },
+    "dmgAmuletOfHealt": {
+      "name": "［仮］Amuleto de salud",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "ObtXWapsou2jYoip": {
+          "name": "［仮］Constitución Mejorada"
+        }
+      }
+    },
+    "dmgAmuletOfProof": {
+      "name": "［仮］Amuleto de protección contra detección y localización",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[schoolsofmagic]</p>"
+    },
+    "dmgAmuletOfThePl": {
+      "name": "［仮］Amuleto de los Planos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPlaneShift]{Desplazamiento entre planos}</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgAmuletOfThePl rollable caption=false]</p>"
+    },
+    "dmgAnchorQuaalsF": {
+      "name": "［仮］Pluma mágica (ancla)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgQuaalsFeather]{Ficha de pluma}</p>",
+      "effects": {
+        "Fvj9Ua7rVEqdfPz5": {
+          "name": "［仮］Ancla",
+          "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.equipment24.Item.dmgAnchorQuaalsF caption=false]</p>"
+        }
+      }
+    },
+    "dmgAnimatedShiel": {
+      "name": "［仮］Escudo animado",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated apply=false]</p>",
+      "effects": {
+        "EyOtzMokDEOeHxkn": {
+          "name": "［仮］Escudo Animado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgApparatusOfKw": {
+      "name": "［仮］Aparato del cangrejo",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=int skill=inv dc=20]]</p><p>@UUID[Compendium.dnd5e.actors24.Actor.dmgApparatusofKw]{Aparato del cangrejo}</p><p>@Embed[Compendium.dnd5e.actors24.Actor.dmgApparatusofKw caption=false]</p>"
+    },
+    "dmgArmor12or3000": {
+      "name": "［仮］Armadura, +1, +2 o +3",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "6JbAzK6YBkyx73iy": {
+          "name": "［仮］Armadura +1"
+        },
+        "s6yzQ9QFFOgfttAH": {
+          "name": "［仮］Armadura +2"
+        },
+        "eyS8vFIbKlo0Sbci": {
+          "name": "［仮］Armadura +3"
+        }
+      }
+    },
+    "dmgArmorOfInvuln": {
+      "name": "［仮］Armadura de invulnerabilidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmPlateArmor]{Armadura de placas}</p>",
+      "effects": {
+        "KBV1qsbrrkwmyLY4": {
+          "name": "［仮］Resistencia A Contundente, Perforante y Cortante"
+        },
+        "IugCA3azOFLTaSSz": {
+          "name": "［仮］Coraza Metálica",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgArmorOfResist": {
+      "name": "［仮］Armadura de resistencia",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgArmorOfResist rollable caption=false]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "YreDFSu9z9mGCWt1": {
+          "name": "［仮］Armadura de Resistencia Al Ácido"
+        },
+        "LTByr2rsRPBLLOA0": {
+          "name": "［仮］Armadura de Resistencia Al Frío"
+        },
+        "MqubvD3XEwB7DRST": {
+          "name": "［仮］Armadura de Resistencia Al Fuego"
+        },
+        "lsPKUk288Jkvahsp": {
+          "name": "［仮］Armadura de Resistencia A la Fuerza"
+        },
+        "18IZ8X8zpDXyN33T": {
+          "name": "［仮］Armadura de Resistencia Al Relámpago"
+        },
+        "CfxFdUSiXkOUXym6": {
+          "name": "［仮］Armadura de Resistencia Al Necrótico"
+        },
+        "VST1qNRu1dHDzkD2": {
+          "name": "［仮］Armadura de Resistencia Al Veneno"
+        },
+        "mmp5O2pZOxJUc2vq": {
+          "name": "［仮］Armadura de Resistencia Al Psíquico"
+        },
+        "jyWNVNHLYdxvCOQz": {
+          "name": "［仮］Armadura de Resistencia Al Radiante"
+        },
+        "cbsuJ2tdbBuT5e8U": {
+          "name": "［仮］Armadura de Resistencia Al Trueno"
+        },
+        "YP420EGhAHmNVa8w": {
+          "name": "［仮］Resistencia Al Ácido"
+        },
+        "ACmdUQgMzhh6BiJs": {
+          "name": "［仮］Resistencia Al Frío"
+        },
+        "Lakck2k6LIxzlncZ": {
+          "name": "［仮］Resistencia Al Fuego"
+        },
+        "nP2MPjGkjwc2qoa7": {
+          "name": "［仮］Resistencia A la Fuerza"
+        },
+        "MHtyWzlMMBeUoFnz": {
+          "name": "［仮］Resistencia Al Relámpago"
+        },
+        "OVh17qutRZ4vceWw": {
+          "name": "［仮］Resistencia Al Necrótico"
+        },
+        "R2WuyXjV8Z8E0wKu": {
+          "name": "［仮］Resistencia Al Veneno"
+        },
+        "MOoO1WhULDcQtooN": {
+          "name": "［仮］Resistencia Al Radiante"
+        },
+        "meu3jAB2SZjKZrUC": {
+          "name": "［仮］Resistencia Al Psíquico"
+        },
+        "FtKhRdQT4zB1DG4f": {
+          "name": "［仮］Resistencia Al Trueno"
+        }
+      }
+    },
+    "dmgArmorOfVulner": {
+      "name": "［仮］Armadura de vulnerabilidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "4JvSdW6SAx9uNYFH": {
+          "name": "［仮］Armadura: Resistencia A Contundente"
+        },
+        "DiTXdHv9zE9HriKI": {
+          "name": "［仮］Armadura: Resistencia A Perforante"
+        },
+        "4htDgvx8qAmPJhBP": {
+          "name": "［仮］Armadura: Resistencia A Cortante"
+        },
+        "QVheA9fgaTW5uRtU": {
+          "name": "［仮］Resistencia A Contundente"
+        },
+        "4KXFIUxwNwLeiv3C": {
+          "name": "［仮］Resistencia A Perforante"
+        },
+        "UYTGevaFyP6CwE4W": {
+          "name": "［仮］Resistencia A Cortante"
+        }
+      }
+    },
+    "dmgArrowcatching": {
+      "name": "［仮］Escudo atrapa-flechas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "nds83KSHN6L236jW": {
+          "name": "［仮］Bonificador de CA Contra Ataques A Distancia",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgAssassinsBloo": {
+      "name": "［仮］Sangre de asesino",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p>",
+      "effects": {
+        "zpDCMRInMzrnRAAd": {
+          "name": "［仮］Envenenado"
+        }
+      }
+    },
+    "dmgAwarenessIoun": {
+      "name": "［仮］Piedra ioun de percepción",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>",
+      "effects": {
+        "P2rx8Fq56YpwQfSm": {
+          "name": "［仮］Percepción Mejorada: Iniciativa y Percepción",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgBagOfBeans000": {
+      "name": "［仮］Bolsa de judías",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Faltriquera}</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgBagOfBeansEff rollable caption=false]</p>"
+    },
+    "dmgBagOfDevourin": {
+      "name": "［仮］Bolsa devoradora",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgBagOfHolding0]{Bolsa de contención}</p><p>[[/r 1dc#Creature pulled in on a 1, or \"Heads\"]]</p><p>[[/check ability=str skill=ath dc=15 format=long]]</p><p>[[/check ability=str skill=ath dc=20 format=long]]</p>"
+    },
+    "dmgBagOfHolding0": {
+      "name": "［仮］Bolsa de contención",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgHewardsHandyH]{Mochila de Heward}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgPortableHole0]{Agujero portátil}</p>"
+    },
+    "dmgBagOfTricks00": {
+      "name": "［仮］Bolsa de trucos gris",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.mmMonstersAtoZ00]{Monstruos}</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgGrayBagOfTric rollable]</p>"
+    },
+    "dmgBeadOfForce00": {
+      "name": "［仮］Cuenta de fuerza",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4 + 4#Beads of Force]]</p>"
+    },
+    "dmgBeadOfNourish": {
+      "name": "［仮］Cuenta de nutrición",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{Raciones}</p>"
+    },
+    "dmgBeltOfDwarven": {
+      "name": "［仮］Cinturón de enanidad",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "HNruvcSEl25DRvjj": {
+          "name": "［仮］Beneficios de Enanidad",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgBeltOfGiantSt": {
+      "name": "［仮］Cinturón de fuerza de gigante",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmghilBeltofGian]{Cinturón de fuerza de gigante (colina)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgfroBeltofGian]{Cinturón de fuerza de gigante (escarcha)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgstoBeltofGian]{Cinturón de fuerza de gigante (piedra)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgfirBeltofGian]{Cinturón de fuerza de gigante (fuego)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgcloBeltofGian]{Cinturón de fuerza de gigante (nube)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgstmBeltofGian]{Cinturón de fuerza de gigante (tormenta)}</p>"
+    },
+    "dmgBerserkerAxe0": {
+      "name": "［仮］Hacha del bersérker",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepBattleaxe0]{Hacha de batalla}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreataxe00]{Hacha a dos manos}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepHalberd000]{Alabarda}</p><p>[[/save ability=wis dc=15 format=long]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "7W0LDyDY0mcAVS1J": {
+          "name": "［仮］Aumento de PG del Bersérker",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "J4bEaPvFwAGKSrPm": {
+          "name": "［仮］Hacha del Bersérker"
+        }
+      }
+    },
+    "dmgBirdQuaalsFea": {
+      "name": "［仮］Pluma mágica (pájaro)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgQuaalsFeather]{Ficha de pluma}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmRoc00000000000]{Roc}</p>"
+    },
+    "dmgBlueElemental": {
+      "name": "［仮］Gema elemental (zafiro azul)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgElementalGem0]</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmAirElemental00]{Elemental de aire}</p>"
+    },
+    "dmgBoatUtility00": {
+      "name": "［仮］Activar bote plegable",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbmobRowboat000]{Bote de remos}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.phbmobKeelboat00]{Embarcación de quilla}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbEquipment0000]{Equipo}</p>"
+    },
+    "dmgBootsOfElvenk": {
+      "name": "［仮］Botas de los elfos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "gHyJQGFKkZJ2rbUe": {
+          "name": "［仮］Botas de los Elfos"
+        }
+      }
+    },
+    "dmgBootsOfLevita": {
+      "name": "［仮］Botas de levitación",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLevitate00]{Levitar}</p>"
+    },
+    "dmgBootsOfSpeed0": {
+      "name": "［仮］Botas de velocidad",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "XP45fDHAojcVjDc0": {
+          "name": "［仮］Botas de Velocidad Activas",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgBootsOfStridi": {
+      "name": "［仮］Botas de zancada y salto",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "XQcjU7ekeFYPMM2R": {
+          "name": "［仮］Movimiento Sin Carga",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgBootsOfTheWin": {
+      "name": "［仮］Botas de las Tierras Invernales",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "QMx1VWIiJ0XZHepP": {
+          "name": "［仮］Resistencia Al Frío",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "jm5ygTiAc2Vn7LNY": {
+          "name": "［仮］Zancada Invernal",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgBowlOfCommand": {
+      "name": "［仮］Cuenco de control de elementales de agua",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmWaterElemental]{Elemental de agua}</p>"
+    },
+    "dmgBracersOfArch": {
+      "name": "［仮］Brazales de arquería",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "qoOJIw0gTdN8DBKB": {
+          "name": "［仮］Competencias: Arcos"
+        },
+        "PSGGfFEy4CjBVzyX": {
+          "name": "［仮］Daño Adicional: Arcos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgBracersOfDefe": {
+      "name": "［仮］Brazales de defensa",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "ycuTEJoi9a8BO6xg": {
+          "name": "［仮］Bonificador de CA (Sin Armadura)"
+        }
+      }
+    },
+    "dmgBrassHornOfVa": {
+      "name": "［仮］Cuerno de Valhalla de bronce amarillo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgHornofValhall]{Cuerno de Valhalla}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmBerserker00000]{Bersérker}</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>",
+      "effects": {
+        "ZiKBbktr6MQ4J3Qr": {
+          "name": "［仮］Cuerno de Valhalla: Inmunidad A Condiciones",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>"
+        }
+      }
+    },
+    "dmgBrazierOfComm": {
+      "name": "［仮］Brazero de control de elementales de fuego",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmFireElemental0]{Elemental de fuego}</p>"
+    },
+    "dmgBronzeHornOfV": {
+      "name": "［仮］Cuerno de Valhalla de bronce",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgHornofValhall]{Cuerno de Valhalla}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmBerserker00000]{Bersérker}</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>",
+      "effects": {
+        "L0OzTUZwZz9nzNwe": {
+          "name": "［仮］Cuerno de Valhalla: Inmunidad A Condiciones",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>"
+        }
+      }
+    },
+    "dmgBroochOfShiel": {
+      "name": "［仮］Broche de protección",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi]{Proyectil mágico}</p>",
+      "effects": {
+        "rTeT5OPP4biUfHyX": {
+          "name": "［仮］Resistencia: Fuerza",
+          "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi]{Proyectil mágico}</p>"
+        }
+      }
+    },
+    "dmgBroomOfFlying": {
+      "name": "［仮］Escoba voladora",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "HT7JLnMCpfGKFxI2": {
+          "name": "［仮］Montar Escoba (Poco Peso)",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "UzcvESI8ovNwhIPz": {
+          "name": "［仮］Montar Escoba (Mucho Peso)",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgBurntOthurFum": {
+      "name": "［仮］Humos de Othur quemados",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgCandleOfInvoc": {
+      "name": "［仮］Vela de invocación",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGate000000]{Portal}</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgCandleOfInvoc rollable]</p>",
+      "effects": {
+        "gN0PgSLPlbsD8T2g": {
+          "name": "［仮］Vela de Invocación Encendida",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgCapeOfTheMoun": {
+      "name": "［仮］Capa del charlatán",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDimensionD]{Puerta dimensional}</p><p>&amp;Reference[LightlyObscured]</p>"
+    },
+    "dmgCarpetOfFlyin": {
+      "name": "［仮］Alfombra voladora",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgCarpetOfFlyin rollable]</p>"
+    },
+    "dmgCarrionCrawle": {
+      "name": "［仮］Mucosidad de reptador carroñero",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>&amp;Reference[Paralyzed apply=false]</p>",
+      "activities": {
+        "StL0A8FviYKfGlQ8": {
+          "name": "［仮］Usar veneno"
+        }
+      },
+      "effects": {
+        "Poisoned and Paralyzed": {
+          "name": "［仮］Envenenado y Paralizado"
+        },
+        "a9KfUV3KbbB5wrFY": {
+          "name": "［仮］Poisoned and Paralyzed"
+        }
+      }
+    },
+    "dmgCenserOfContr": {
+      "name": "［仮］Incensario de control de elementales de aire",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmAirElemental00]{Elemental de aire}</p>"
+    },
+    "dmgCentralPouch0": {
+      "name": "［仮］Bolsa central"
+    },
+    "dmgChimeOfOpenin": {
+      "name": "［仮］Campanilla de apertura",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplKnock00000]{Abrir}</p>"
+    },
+    "dmgCircletOfBlas": {
+      "name": "［仮］Diadema de ráfagas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplScorchingR]{Rayo abrasador}</p>"
+    },
+    "dmgClawedGauntle": {
+      "name": "［仮］Guantelete con garras",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgDemonArmor000]</p>"
+    },
+    "dmgCloakOfArachn": {
+      "name": "［仮］Capa de arácnido",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWeb0000000]{Telaraña}</p>",
+      "effects": {
+        "6ZKscgdcc55OsAuN": {
+          "name": "［仮］Movimiento de Araña y Resistencia",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgCloakOfDispla": {
+      "name": "［仮］Capa de desplazamiento",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "LeHRRFBeh8gH0Us8": {
+          "name": "［仮］Desplazamiento Suprimido",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgCloakOfElvenk": {
+      "name": "［仮］Capa de los elfos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "hyU6mHq6YNhLZlTY": {
+          "name": "［仮］Capa de los Elfos"
+        }
+      }
+    },
+    "dmgCloakOfInvisi": {
+      "name": "［仮］Capa de invisibilidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Invisible apply=false]</p>",
+      "effects": {
+        "sSsgrnNQCK4vurTm": {
+          "name": "［仮］Capucha Puesta: Invisible",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgCloakOfProtec": {
+      "name": "［仮］Capa de protección",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "LsvHisOX7EGZ8oQg": {
+          "name": "［仮］Bonificador CA/TS: +1"
+        }
+      }
+    },
+    "dmgCloakOfTheBat": {
+      "name": "［仮］Capa del murciélago",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[DimLight]</p><p>&amp;Reference[Darkness]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Polimorfar}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmBat00000000000]{Murciélago}</p>",
+      "effects": {
+        "LOByj7F1KjZdSUMi": {
+          "name": "［仮］Velocidad de Vuelo"
+        }
+      }
+    },
+    "dmgCloakOfTheMan": {
+      "name": "［仮］Capa de la mantarraya",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "OXkwPsxYwsIddeXY": {
+          "name": "［仮］Bonificaciones Acuáticas: Nado y Respiración",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgCloudPotionOf": {
+      "name": "［仮］Poción de fuerza de gigante (nube)",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "1dBN1NUlcymoWlxz": {
+          "name": "［仮］Fuerza de las Nubes"
+        }
+      }
+    },
+    "dmgCollapsingRoo": {
+      "name": "［仮］Techo derrumbándose",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Difficult Terrain]</p><p>[[/check prc 11]]</p>"
+    },
+    "dmgCrystalBall00": {
+      "name": "［仮］Bola de cristal",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplScrying000]{Escudriñar}</p>"
+    },
+    "dmgCubeOfForce00": {
+      "name": "［仮］Cubo de fuerza",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMageArmor0]{Armadura de mago}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplShield0000]{Escudo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLeomundsTi]{Pequeña choza}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbPrivateSanctu]{Sanctasanctórum privado de Mordenkainen}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplOtilukesRe]{Esfera elástica}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofForc]{Muro de fuerza}</p>"
+    },
+    "dmgCubicGate0000": {
+      "name": "［仮］Portal cúbico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGate000000]{Portal}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPlaneShift]{Desplazamiento entre planos}</p>"
+    },
+    "dmgDaernsInstant": {
+      "name": "［仮］Fortaleza instantánea",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>"
+    },
+    "dmgDaggerOfVenom": {
+      "name": "［仮］Daga de veneno",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p>",
+      "effects": {
+        "zM8Qfv5u9OCNUrhE": {
+          "name": "［仮］Envenenado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p>"
+        },
+        "f0WvHHwmTfdkF3OP": {
+          "name": "［仮］Recubrimiento Venenoso"
+        }
+      }
+    },
+    "dmgDancingSword0": {
+      "name": "［仮］Espada danzante",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatsword]{Espadón}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongsword0]{Espada larga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepRapier0000]{Estoque}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Espada corta}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "WJSS4dAA3wvYZpRx": {
+          "name": "［仮］Espada Danzante"
+        }
+      }
+    },
+    "dmgDecanterOfEnd": {
+      "name": "［仮］Decantador de agua inagotable",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgspWaterfresh0]{Agua, dulce (pinta)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgspWatersalt00]{Agua, salada (pinta)}</p><p>&amp;Reference[Prone]</p>"
+    },
+    "dmgDeckOfIllusio": {
+      "name": "［仮］Baraja de ilusiones",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d20 − 1#Missing cards]]</p><p>[[/check ability=int skill=inv dc=15 format=long]]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Disipar magia}</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgDeckOfIllusio rollable]</p><p>@UUID[Compendium.dnd5e.tables24.RollTable.dmgDeckOfIllusio]{tabla}</p>"
+    },
+    "dmgDeckOfManyThi": {
+      "name": "［仮］Baraja misteriosa",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmg13CardDeckOfM rollable]</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmg22CardDeckOfM rollable]</p>"
+    },
+    "dmgDefender00000": {
+      "name": "［仮］Defensora",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "4l1ngEyNnOxpfTGs": {
+          "name": "［仮］Bonificador de CA Transferido: 1",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "yBwZfNAoRtuUk5mz": {
+          "name": "［仮］Defensora"
+        },
+        "jiyXZKFtvIRlZfh2": {
+          "name": "［仮］Bonificador de CA Transferido: 2",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "v3JBpJJorZfV3fXj": {
+          "name": "［仮］Bonificador de CA Transferido: 3",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgDemonArmor000": {
+      "name": "［仮］Armadura demoníaca",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "rkijTbDVcBViZ8hs": {
+          "name": "［仮］Armadura Demoníaca"
+        },
+        "pcxBoqMaubd365yy": {
+          "name": "［仮］Idioma Abisal"
+        }
+      }
+    },
+    "dmgDimensionalSh": {
+      "name": "［仮］Grilletes dimensionales",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Incapacitated apply=false]</p><p>[[/check ability=str skill=ath dc=30 format=long]]</p>",
+      "effects": {
+        "JYlrfQOPp5jRIFK2": {
+          "name": "［仮］Atado Dimensionalmente",
+          "description": "<p>［日本語プレースホルダー］</p><p>[[/check ability=str skill=ath dc=30 format=long]]</p>"
+        }
+      }
+    },
+    "dmgDmtBalance000": {
+      "name": "［仮］Equilibrio",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgDmtComet00000": {
+      "name": "［仮］Cometa",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "3M7d2VBW3htCp7Aj": {
+          "name": "［仮］Carta Cometa: Enemigo Marcado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "asqZlVwoKSS1ckCU": {
+          "name": "［仮］Carta Cometa: Ventaja en TS de Muerte",
+          "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtComet00000]{Cometa}</p>"
+        }
+      }
+    },
+    "dmgDmtDonjon0000": {
+      "name": "［仮］Mazmorra",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>",
+      "effects": {
+        "dJN7ArhjS5DHmArT": {
+          "name": "［仮］Carta Mazmorra: Animación Suspendida",
+          "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtDonjon0000]{Mazmorra}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>"
+        }
+      }
+    },
+    "dmgDmtEuryale000": {
+      "name": "［仮］Euryale",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "TdKyE2tB9wNdh86t": {
+          "name": "［仮］Carta Euryale: Salvaciones Malditas",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgDmtFates00000": {
+      "name": "［仮］Hados",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgDmtFlames0000": {
+      "name": "［仮］Llamas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "UpR6gfUl5Qqjddq1": {
+          "name": "［仮］Carta Llamas: Enemistad Diabólica",
+          "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtFlames0000]{Llamas}</p>"
+        }
+      }
+    },
+    "dmgDmtFool000000": {
+      "name": "［仮］Loco",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "BkChhqAw5emn7aQp": {
+          "name": "［仮］Carta Loco: Desventaja",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgDmtGem0000000": {
+      "name": "［仮］Gema",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgDmtJester0000": {
+      "name": "［仮］Bufón",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgDmtKey0000000": {
+      "name": "［仮］Llave",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgDmtKnight0000": {
+      "name": "［仮］Caballero",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmKnight00000000]{Caballero}</p>"
+    },
+    "dmgDmtMoon000000": {
+      "name": "［仮］Luna",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>"
+    },
+    "dmgDmtPuzzle0000": {
+      "name": "［仮］Enigma",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgDmtRogue00000": {
+      "name": "［仮］Pícaro",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "qwsSkmGQOC4YLbCy": {
+          "name": "［仮］Carta Pícaro: Hostilidad",
+          "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtRogue00000]{Pícaro}</p>"
+        }
+      }
+    },
+    "dmgDmtRuin000000": {
+      "name": "［仮］Ruina",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgDmtSage000000": {
+      "name": "［仮］Sabio",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgDmtSkull00000": {
+      "name": "［仮］Calavera",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.dmgAvatarofDeath]{Avatar de la Muerte}</p>"
+    },
+    "dmgDmtStar000000": {
+      "name": "［仮］Estrella",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgDmtSun0000000": {
+      "name": "［仮］Sol",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "enZ79fOzsta0vlqK": {
+          "name": "［仮］Carta Sol: PG Temporales Diarios",
+          "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtSun0000000]{Sol}</p><p>[[/healing 10 type=temphp]]</p>"
+        }
+      }
+    },
+    "dmgDmtTalons0000": {
+      "name": "［仮］Garras",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgDmtThrone0000": {
+      "name": "［仮］Trono",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Expertise]</p>"
+    },
+    "dmgDmtVoid000000": {
+      "name": "［仮］Vacío",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>",
+      "effects": {
+        "ZCkhbQFg4H5ePlNm": {
+          "name": "［仮］Carta Vacío: Alma Contenida",
+          "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgDmtVoid000000]{Vacío}</p>"
+        }
+      }
+    },
+    "dmgDragonScaleMa": {
+      "name": "［仮］Cota de escamas de dragón",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "GTBlnwp18lMmlhNY": {
+          "name": "［仮］Escama Negra"
+        },
+        "cPxO25ckNFWtuPOT": {
+          "name": "［仮］Escama Negra"
+        },
+        "oAMZPSz9ScJ9kzJS": {
+          "name": "［仮］Escama Dorada"
+        },
+        "7pZPJW8286U9Tg7k": {
+          "name": "［仮］Escama Dorada"
+        },
+        "QZXLvBG314EsIM0W": {
+          "name": "［仮］Escama Azul"
+        },
+        "Dp2k2G8cSCRIb3bp": {
+          "name": "［仮］Escama Verde"
+        },
+        "jn9U4aMx0EjCXD2Y": {
+          "name": "［仮］Escama de Latón"
+        },
+        "nPEOMehkECBedpCX": {
+          "name": "［仮］Escama Roja"
+        },
+        "GDfu0ASHkIc3ZYpz": {
+          "name": "［仮］Escama de Bronce"
+        },
+        "wodSF9vN42I3xmPq": {
+          "name": "［仮］Escama Plateada"
+        },
+        "YCUy12OF1A6oWyEt": {
+          "name": "［仮］Escama Cobriza"
+        },
+        "8Y80BGFPEux1Ifdz": {
+          "name": "［仮］Escama Blanca"
+        },
+        "YnovzwTfQAEO8okl": {
+          "name": "［仮］Escama Azul"
+        },
+        "SXYzllaQnbyxFGJu": {
+          "name": "［仮］Escama Verde"
+        },
+        "7R5dtsUNiWZhXhS3": {
+          "name": "［仮］Escama de Latón"
+        },
+        "kwIXULk6aDknIZnv": {
+          "name": "［仮］Escama Roja"
+        },
+        "4MsmIVyXTFt4AKuD": {
+          "name": "［仮］Escama de Bronce"
+        },
+        "WnwsmlBDChjhXgAj": {
+          "name": "［仮］Escama Plateada"
+        },
+        "wVh8ceMKvVud2qyr": {
+          "name": "［仮］Escama Cobriza"
+        },
+        "QzV7iJWMlEePDrjN": {
+          "name": "［仮］Escama Blanca"
+        }
+      }
+    },
+    "dmgDragonSlayer0": {
+      "name": "［仮］Matadragones",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "ZveR6kPKafjcwQdY": {
+          "name": "［仮］Matadragones"
+        }
+      }
+    },
+    "dmgDustOfDisappe": {
+      "name": "［仮］Polvo de desaparición",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "MC5GAZMrAc4wSvAS": {
+          "name": "［仮］Invisible",
+          "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgDustOfDisappe]{Polvo de desaparición}</p><p>&amp;Reference[Invisible]</p>"
+        }
+      }
+    },
+    "dmgDustOfDryness": {
+      "name": "［仮］Polvo de sequedad",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgDustOfSneezin": {
+      "name": "［仮］Polvo de estornudar y ahogar",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgDustOfDisappe]{Polvo de desaparición}</p><p>[[/save ability=con dc=15]]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLesserRest]{Restablecimiento menor}</p>",
+      "effects": {
+        "AZcO17cLsTHbb0P9": {
+          "name": "［仮］Incapacitado y Asfixiándose (Estornudos)",
+          "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgDustOfSneezin]</p><p>[[/save ability=con dc=15]]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLesserRest]{Restablecimiento menor}</p>"
+        }
+      }
+    },
+    "dmgDwarvenPlate0": {
+      "name": "［仮］Placas enanas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmHalfPlateA]{Armadura media}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmPlateArmor]{Armadura de placas}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "8E4SvTACyo0LzFBk": {
+          "name": "［仮］Placas Enanas"
+        }
+      }
+    },
+    "dmgDwarvenThrowe": {
+      "name": "［仮］Lanzador enano",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepWarhammer0]{Martillo de guerra}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfDwarven]{Cinturón de enanidad}</p><p>[[/damage 1d8 type=force]]</p><p>[[/damage 2d8 type=force]]</p>"
+    },
+    "dmgEarthRingOfEl": {
+      "name": "［仮］Anillo de control elemental (tierra)",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplEarthquake]{Terremoto}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplStoneShape]{Moldear la piedra}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplStoneskin0]{Piel pétrea}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofSton]{Muro de piedra}</p>",
+      "effects": {
+        "cN85nWiTzfGzWR7D": {
+          "name": "［仮］Hechizado"
+        },
+        "cXb7lTtpbcsz0BJn": {
+          "name": "［仮］Enfoque de Tierra"
+        }
+      }
+    },
+    "dmgEfreetiBottle": {
+      "name": "［仮］Botella de efriti",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmEfreeti0000000]{Efriti}</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgEfreetiBottle rollable classes=\"caption-top\"]</p>"
+    },
+    "dmgEfreetiChain0": {
+      "name": "［仮］Cota de efriti",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmChainMail0]{Cota de malla}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmChainShirt]{Camisote de malla}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "iayKhkCEqIpiRViL": {
+          "name": "［仮］Ventajas de Efriti: Resistencia, Primordial, Movimiento",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "CHgtsntaR52IskHP": {
+          "name": "［仮］Cota de Efriti"
+        }
+      }
+    },
+    "dmgElementalGem0": {
+      "name": "［仮］Gema elemental",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgBlueElemental]{Gema elemental (zafiro azul)}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmAirElemental00]{Elemental de aire}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgEmeraldElemen]{Gema elemental (esmeralda)}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmWaterElemental]{Elemental de agua}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgRedElementalG]{Gema elemental (corindón rojo)}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmFireElemental0]{Elemental de fuego}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgYellowElement]{Gema elemental (diamante amarillo)}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmEarthElemental]{Elemental de tierra}</p>"
+    },
+    "dmgElixirOfHealt": {
+      "name": "［仮］Elixir de salud",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded apply=false]</p><p>&amp;Reference[Deafened apply=false]</p><p>&amp;Reference[Paralyzed apply=false]</p><p>&amp;Reference[Poisoned apply=false]</p>"
+    },
+    "dmgElvenChain000": {
+      "name": "［仮］Cota élfica",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmChainMail0]{Cota de malla}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmChainShirt]{Camisote de malla}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "nrk34InFS4POIYtq": {
+          "name": "［仮］Cota Élfica"
+        }
+      }
+    },
+    "dmgEmeraldElemen": {
+      "name": "［仮］Gema elemental (esmeralda)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgElementalGem0]</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmWaterElemental]{Elemental de agua}</p>"
+    },
+    "dmgEnergyBow0000": {
+      "name": "［仮］Arco de energía",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongbow000]{Arco largo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepShortbow00]{Arco corto}</p><p>[[/save ability=str dc=15 format=long]]</p><p>&amp;Reference[Restrained apply=false]</p><p>[[/check ability=str skill=ath dc=20 format=long]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "jQnQ2ghbt7j3nWke": {
+          "name": "［仮］Arco de Energía"
+        },
+        "Yw1oocFffwM4cePn": {
+          "name": "［仮］Restringido (Flecha de Inmovilización)",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p><p>[[/check ability=str skill=ath dc=20 format=long]]</p>"
+        }
+      }
+    },
+    "dmgEssenceOfEthe": {
+      "name": "［仮］Esencia de éter",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>&amp;Reference[Unconscious apply=false]</p>",
+      "effects": {
+        "izr2j393TujCLu53": {
+          "name": "［仮］Envenenado E Inconsciente"
+        }
+      }
+    },
+    "dmgEversmokingBo": {
+      "name": "［仮］Botella de humo eterno",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[HeavilyObscured]</p>"
+    },
+    "dmgEyesOfCharmin": {
+      "name": "［仮］Ojos del encanto",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCharmPerso]{Hechizar persona}</p>"
+    },
+    "dmgEyesOfMinuteS": {
+      "name": "［仮］Ojos de visión minuciosa",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgEyesOfTheEagl": {
+      "name": "［仮］Ojos del águila",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgFallingNet000": {
+      "name": "［仮］Red que cae",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained]</p><p>[[/check prc 11]]</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagNet00000000]{Red}</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.phbEquipment0000.JournalEntryPage.xIDcbjgXOndS8zRl]{Lista de equipo de aventurero}</p>",
+      "effects": {
+        "bXEGPRY5cCI6s34S": {
+          "name": "［仮］Capturado"
+        }
+      }
+    },
+    "dmgFanQuaalsFeat": {
+      "name": "［仮］Pluma mágica (abanico)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgQuaalsFeather]{Ficha de pluma}</p>",
+      "effects": {
+        "xCyHeKeepXMk3KXZ": {
+          "name": "［仮］Pluma Mágica: Abanico",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgFigurineOfWon": {
+      "name": "［仮］Figurilla de poder maravilloso",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFwpBronzeGrif]{Grifo de bronce}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFwpEbonyFlyRa]{Mosca de ébano}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFwpGoldenLion]{Leones de oro}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFwpIvoryGoats]{Cabras de marfil}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFwpMarbleElep]{Elefante de mármol}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFwpObsidianSt]{Corcel de obsidiana}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFwpOnyxDogRar]{Perro de ónice}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFwpSerpentine]{Búho serpentino}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFwpSilverRave]{Cuervo de plata}</p>"
+    },
+    "dmgFirePotionOfG": {
+      "name": "［仮］Poción de fuerza de gigante (fuego)",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "Men77BWldNXaCmrA": {
+          "name": "［仮］Fuerza del Fuego"
+        }
+      }
+    },
+    "dmgFireRingOfEle": {
+      "name": "［仮］Anillo de control elemental (fuego)",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplBurningHan]{Manos ardientes}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireStorm0]{Tormenta de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofFire]{Muro de fuego}</p>",
+      "effects": {
+        "cN85nWiTzfGzWR7D": {
+          "name": "［仮］Hechizado"
+        },
+        "RoINTVV5dmSu3Ebo": {
+          "name": "［仮］Enfoque de Fuego"
+        }
+      }
+    },
+    "dmgFirecastingSt": {
+      "name": "［仮］Estatua lanzallamas",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check DC prc 10]]</p><p>[[/check arc 15]]</p><p>[[/check prc 15]]</p>"
+    },
+    "dmgFlameTongue00": {
+      "name": "［仮］Lengua de fuego",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "VtBOwsAVipxkP2f5": {
+          "name": "［仮］Lengua de Fuego"
+        },
+        "MHnAqxEXBhUbnjPq": {
+          "name": "［仮］En Llamas"
+        }
+      }
+    },
+    "dmgFoldingBoat00": {
+      "name": "［仮］Bote plegable",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.equipment24.Item.dmgBoatUtility00 caption=false]</p>"
+    },
+    "dmgFortitudeIoun": {
+      "name": "［仮］Piedra ioun de fortaleza",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>",
+      "effects": {
+        "hOigjfupZtZR2cy9": {
+          "name": "［仮］Aumentar Fortaleza: Bonificador A Constitución",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgFrostBrand000": {
+      "name": "［仮］Marca de escarcha",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGlaive0000]{Guja}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatsword]{Espadón}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongsword0]{Espada larga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepRapier0000]{Estoque}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Espada corta}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "KDZFGFsxEOF5WvbJ": {
+          "name": "［仮］Marca de Escarcha"
+        },
+        "6iBMqwU8is1D54T3": {
+          "name": "［仮］Resistencia Al Fuego"
+        }
+      }
+    },
+    "dmgFrostPotionOf": {
+      "name": "［仮］Poción de fuerza de gigante (escarcha)",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "LDgXdJ95q8cgmNXK": {
+          "name": "［仮］Fuerza de la Escarcha"
+        }
+      }
+    },
+    "dmgFwpBronzeGrif": {
+      "name": "［仮］Grifo de bronce",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurilla de poder maravilloso}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmGriffon0000000]{Grifo}</p>"
+    },
+    "dmgFwpEbonyFlyRa": {
+      "name": "［仮］Mosca de ébano",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurilla de poder maravilloso}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.dmgGiantFly00000]{Mosca gigante}</p>"
+    },
+    "dmgFwpGoldenLion": {
+      "name": "［仮］Leones de oro",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurilla de poder maravilloso}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmLion0000000000]{León}</p>"
+    },
+    "dmgFwpIvoryGoats": {
+      "name": "［仮］Cabras de marfil",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurilla de poder maravilloso}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmGiantGoat00000]{Cabra gigante}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmRidingHorse000]{Caballo de montar}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmGiantGoat00000]{Cabra gigante}</p>"
+    },
+    "dmgFwpMarbleElep": {
+      "name": "［仮］Elefante de mármol",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurilla de poder maravilloso}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmElephant000000]{Elefante}</p>"
+    },
+    "dmgFwpObsidianSt": {
+      "name": "［仮］Corcel de obsidiana",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurilla de poder maravilloso}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmNightmare00000]{Pesadilla}</p><p>[[/r 1d10cs1]]</p>"
+    },
+    "dmgFwpOnyxDogRar": {
+      "name": "［仮］Perro de ónice",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurilla de poder maravilloso}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]{Mastín}</p><p>&amp;Reference[Blindsight]</p>",
+      "effects": {
+        "fMC3o8l8D2GamPbU": {
+          "name": "［仮］Figurilla de Mastín",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blindsight]</p>"
+        }
+      }
+    },
+    "dmgFwpSerpentine": {
+      "name": "［仮］Búho serpentino",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurilla de poder maravilloso}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmGiantOwl000000]{Búho gigante}</p>"
+    },
+    "dmgFwpSilverRave": {
+      "name": "［仮］Cuervo de plata",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFigurineOfWon]{Figurilla de poder maravilloso}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmRaven000000000]{Cuervo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAnimalMess]{Mensajero animal}</p>"
+    },
+    "dmgGauntletsOfOg": {
+      "name": "［仮］Guanteletes de poder de ogro",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "8vCrPyrvsQ5MIxTJ": {
+          "name": "［仮］Fuerza de Ogro"
+        }
+      }
+    },
+    "dmgGemOfBrightne": {
+      "name": "［仮］Gema de luminosidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Blinded apply=false]</p>",
+      "effects": {
+        "05Lok63szRXdAafx": {
+          "name": "［仮］Cegado por Brillantez"
+        }
+      }
+    },
+    "dmgGemOfSeeing00": {
+      "name": "［仮］Gema de ver",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Truesight]</p>",
+      "effects": {
+        "z8fm5PbP5qz4iJuP": {
+          "name": "［仮］Ver"
+        }
+      }
+    },
+    "dmgGiantSlayer00": {
+      "name": "［仮］Matagigantes",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "ZwpawARncDIheC65": {
+          "name": "［仮］Matagigantes"
+        }
+      }
+    },
+    "dmgGlamouredStud": {
+      "name": "［仮］Cuero tachonado glamuroso",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgGlovesOfMissi": {
+      "name": "［仮］Guantes de atrapar proyectiles",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgGlovesOfSwimm": {
+      "name": "［仮］Guantes de natación y escalada",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "Nh870Ujh6Eqy0RFi": {
+          "name": "［仮］Guantes Puestos",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgGlovesOfThiev": {
+      "name": "［仮］Guantes de robo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "6f8ARzOvPmhNZ0NV": {
+          "name": "［仮］Guantes Puestos"
+        }
+      }
+    },
+    "dmgGogglesOfNigh": {
+      "name": "［仮］Gafas de visión nocturna",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "KB0ZoPGBRIrkXbHW": {
+          "name": "［仮］Gafas Puestas"
+        }
+      }
+    },
+    "dmgGreaterAbsorp": {
+      "name": "［仮］Piedra ioun de absorción superior",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>"
+    },
+    "dmgGreaterPotion": {
+      "name": "［仮］Poción de curación (mayor)",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgHammerOfThund": {
+      "name": "［仮］Martillo de los truenos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepMaul000000]{Gran maza}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepWarhammer0]{Martillo de guerra}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "RSpASIW4HbToM7yC": {
+          "name": "［仮］Martillo de los Truenos"
+        },
+        "4awBYMh85YMXFJDS": {
+          "name": "［仮］Aturdido",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Stunned apply=false]</p>"
+        },
+        "NpHh40FxvJqKojsI": {
+          "name": "［仮］Azote de Gigantes: Bonificaciones por Vinculación Emparejada",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        },
+        "dC3xorzL0AAgy7y1": {
+          "name": "［仮］Vigor de Gigantes",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgHatOfDisguise": {
+      "name": "［仮］Sombrero de disfraz",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDisguiseSe]{Disfrazarse}</p>"
+    },
+    "dmgHatOfManySpel": {
+      "name": "［仮］Sombrero de muchos conjuros",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgHatOfManySpel caption=false rollable]</p>"
+    },
+    "dmgHeadbandOfInt": {
+      "name": "［仮］Cinta de intelecto",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "qxfUe2eJtY0VBF7x": {
+          "name": "［仮］Inteligente"
+        }
+      }
+    },
+    "dmgHelmOfBrillia": {
+      "name": "［仮］Yelmo de brillantez",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d10 # Diamantes]]</p><p>[[/r 2d10 # Rubíes]]</p><p>[[/r 3d10 # Ópalos de fuego]]</p><p>[[/r 4d10 # Ópalos]]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDaylight00]{Luz del día}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPrismaticS]{Rociada prismática}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofFire]{Muro de fuego}</p><p>[[/r 1d20]]</p>",
+      "effects": {
+        "oZBFpi117yOXca3k": {
+          "name": "［仮］Estallar en Llamas"
+        },
+        "MxOB3as0nJAw2AVI": {
+          "name": "［仮］Resistencia de Rubí"
+        }
+      }
+    },
+    "dmgHelmOfCompreh": {
+      "name": "［仮］Yelmo de comprensión de idiomas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplComprehend]{Entender idiomas}</p>"
+    },
+    "dmgHelmOfTelepat": {
+      "name": "［仮］Yelmo de telepatía",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectThou]{Detectar pensamientos}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSuggestion]{Sugestión}</p>",
+      "effects": {
+        "hFWmlSeGZKjnB2ZE": {
+          "name": "［仮］Telepatía"
+        }
+      }
+    },
+    "dmgHelmOfTelepor": {
+      "name": "［仮］Yelmo de teletransportación",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplTeleport00]{Teletransporte}</p>"
+    },
+    "dmgHewardsHandyH": {
+      "name": "［仮］Mochila de Heward",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgBagOfHolding0]{Bolsa de contención}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgPortableHole0]{Agujero portátil}</p>"
+    },
+    "dmgHiddenPit0000": {
+      "name": "［仮］Foso oculto",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check inv 15]]</p>"
+    },
+    "dmgHillPotionOfG": {
+      "name": "［仮］Poción de fuerza de gigante (colina)",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "0U3yYdjVjfOWkFTs": {
+          "name": "［仮］Fuerza de Colinas"
+        }
+      }
+    },
+    "dmgHolyAvenger00": {
+      "name": "［仮］Vengadora sagrada",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[10 + floor(@classes.paladin.levels / 17) * 20]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "I7Iwl7awPq2wftoF": {
+          "name": "［仮］Vengadora Sagrada"
+        }
+      }
+    },
+    "dmgHornOfBlastin": {
+      "name": "［仮］Cuerno explosivo",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Deafened apply=false]</p>",
+      "effects": {
+        "HREyjqFevgTvN4uC": {
+          "name": "［仮］Sordo"
+        }
+      }
+    },
+    "dmgHornofValhall": {
+      "name": "［仮］Cuerno de Valhalla",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgHornOfValhall rollable]</p>",
+      "effects": {
+        "7da5gsAdyzIIfWBL": {
+          "name": "［仮］Cuerno de Valhalla: Inmunidad A Condiciones",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>"
+        }
+      }
+    },
+    "dmgHorseshoesOfA": {
+      "name": "［仮］Herraduras de céfiro",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Difficult Terrain]</p><p>&amp;Reference[Exhaustion]</p>",
+      "effects": {
+        "AYtAkgcEHRws0Qeo": {
+          "name": "［仮］Ignorar Terreno Difícil"
+        }
+      }
+    },
+    "dmgHorseshoesOfS": {
+      "name": "［仮］Herraduras de velocidad",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "9lS2LxCve4hPYGMn": {
+          "name": "［仮］Más Rápido"
+        }
+      }
+    },
+    "dmgImmovableRod0": {
+      "name": "［仮］Vara inmóvil",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgInsightIounSt": {
+      "name": "［仮］Piedra ioun de perspicacia",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>",
+      "effects": {
+        "47SuTikkluIDzGhZ": {
+          "name": "［仮］Perspicacia Mejorada: Bonificador de Sabiduría",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgIntellectIoun": {
+      "name": "［仮］Piedra ioun de intelecto",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>",
+      "effects": {
+        "wPZxFH2R0HxRees5": {
+          "name": "［仮］Intelecto Mejorado: Bonificador de Inteligencia",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgIounStone0000": {
+      "name": "［仮］Piedra ioun",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgAbsorptionIou]{Piedra ioun de absorción}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgAgilityIounSt]{Piedra ioun de agilidad}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgAwarenessIoun]{Piedra ioun de percepción}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFortitudeIoun]{Piedra ioun de fortaleza}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgGreaterAbsorp]{Piedra ioun de absorción superior}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgInsightIounSt]{Piedra ioun de perspicacia}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIntellectIoun]{Piedra ioun de intelecto}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgLeadershipIou]{Piedra ioun de liderazgo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgMasteryIounSt]{Piedra ioun de maestría}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgProtectionIou]{Piedra ioun de protección}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgRegnerationIo]{Piedra ioun de regeneración}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgReserveIounSt]{Piedra ioun de reserva}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgStrengthIounS]{Piedra ioun de fuerza}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgSustenanceIou]{Piedra ioun de sustento}</p>"
+    },
+    "dmgIronBandsOfBi": {
+      "name": "［仮］Bandas de hierro",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p>",
+      "effects": {
+        "IgRS1gR2uBlWZnIK": {
+          "name": "［仮］Restringido por Hierro"
+        }
+      }
+    },
+    "dmgIronFlask0000": {
+      "name": "［仮］Frasco de hierro",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplIdentify00]{Identificar}</p>"
+    },
+    "dmgIronHornOfVal": {
+      "name": "［仮］Cuerno de Valhalla de hierro",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgHornofValhall]{Cuerno de Valhalla}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmBerserker00000]{Bersérker}</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>",
+      "effects": {
+        "zdUROHVtNHVtR4JL": {
+          "name": "［仮］Cuerno de Valhalla: Inmunidad A Condiciones",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>"
+        }
+      }
+    },
+    "dmgJavelinOfLigh": {
+      "name": "［仮］Jabalina del relámpago",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "": {}
+      }
+    },
+    "dmgLanternOfReve": {
+      "name": "［仮］Linterna reveladora",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Invisible apply=false]</p>"
+    },
+    "dmgLeadershipIou": {
+      "name": "［仮］Piedra ioun de liderazgo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>",
+      "effects": {
+        "DoQVfD1Ef0o1U8SP": {
+          "name": "［仮］Liderazgo Mejorado: Bonificador de Carisma",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgLeftPouch0000": {
+      "name": "［仮］Compartimento izquierdo"
+    },
+    "dmgLolthsSting00": {
+      "name": "［仮］Aguijón de la araña",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>&amp;Reference[Unconscious apply=false]</p>",
+      "effects": {
+        "MQXypBP5zuMEKEqm": {
+          "name": "［仮］Envenenado"
+        },
+        "zEQTKqd3uBj660cR": {
+          "name": "［仮］Inconsciente"
+        }
+      }
+    },
+    "dmgLongCompartme": {
+      "name": "［仮］Compartimento largo",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgLuckBlade0000": {
+      "name": "［仮］Espada de la suerte",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGlaive0000]{Guja}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatsword]{Espadón}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongsword0]{Espada larga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepRapier0000]{Estoque}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepSickle0000]{Hoz}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Espada corta}</p><p>[[/r 1d3#Cargas iniciales]]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "3hRQ0o8Q1nmj5WwB": {
+          "name": "［仮］Espada de la Suerte"
+        },
+        "bDZufQP0jaHOUY6j": {
+          "name": "［仮］Bonificador A Tiradas de Salvación",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgMaceOfDisrupt": {
+      "name": "［仮］Maza de disrupción",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepMace000000]{Maza}</p><p>&amp;Reference[Frightened apply=false]</p>",
+      "effects": {
+        "Z49QSPjltZ1NT28K": {
+          "name": "［仮］Asustado",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Frightened apply=false]</p>"
+        }
+      }
+    },
+    "dmgMaceOfSmiting": {
+      "name": "［仮］Maza de castigo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepMace000000]{Maza}</p>"
+    },
+    "dmgMaceOfTerror0": {
+      "name": "［仮］Maza del terror",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepMace000000]{Maza}</p><p>&amp;Reference[Frightened apply=false]</p>",
+      "effects": {
+        "amYapIKWPpJZ9EuO": {
+          "name": "［仮］Asustado"
+        }
+      }
+    },
+    "dmgMalice0000000": {
+      "name": "［仮］Malicia",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>&amp;Reference[Blinded apply=false]</p>",
+      "effects": {
+        "pzgyNngTSSV4O7ym": {
+          "name": "［仮］Envenenado y Cegado"
+        }
+      }
+    },
+    "dmgMantleOfSpell": {
+      "name": "［仮］Manto de resistencia a conjuros",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgManualOfBodil": {
+      "name": "［仮］Manual de salud corporal",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "7W1n7zchV0g7BKyq": {
+          "name": "［仮］Saludable"
+        }
+      }
+    },
+    "dmgManualOfGainf": {
+      "name": "［仮］Manual de ejercicio provechoso",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "ME2J4WX5cDLqGWDW": {
+          "name": "［仮］Bien Entrenado"
+        }
+      }
+    },
+    "dmgManualOfQuick": {
+      "name": "［仮］Manual de rapidez de acción",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "yjQAL2g65jahNoBP": {
+          "name": "［仮］Acción Rápida"
+        }
+      }
+    },
+    "dmgMasteryIounSt": {
+      "name": "［仮］Piedra ioun de maestría",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>",
+      "effects": {
+        "hLntpSMVY7paNuaE": {
+          "name": "［仮］Maestría Mejorada: Bonificador de Competencia",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgMedallionOfTh": {
+      "name": "［仮］Medallón de lectura de pensamientos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectThou]{Detectar pensamientos}</p>"
+    },
+    "dmgMidnightTears": {
+      "name": "［仮］Lágrimas de medianoche",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p>"
+    },
+    "dmgMidsizeCompar": {
+      "name": "［仮］Compartimento mediano",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgMindReadingCr": {
+      "name": "［仮］Bola de cristal de lectura mental",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplScrying000]{Escudriñar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectThou]{Detectar pensamientos}</p>"
+    },
+    "dmgMirrorOfLifeT": {
+      "name": "［仮］Espejo de atrapavidas",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgMithralArmor0": {
+      "name": "［仮］Armadura de mithral",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "iopwvJrcnzObDYSR": {
+          "name": "［仮］Armadura de Mithral"
+        }
+      }
+    },
+    "dmgNecklaceOfAda": {
+      "name": "［仮］Collar de adaptación",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p>"
+    },
+    "dmgNecklaceOfFir": {
+      "name": "［仮］Collar de bolas de fuego",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de fuego}</p>"
+    },
+    "dmgNecklaceOfPra": {
+      "name": "［仮］Collar de cuentas de oración",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d4 + 2#Cuentas mágicas]]</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgNecklaceOfPra caption=false rollable]</p>"
+    },
+    "dmgNineLivesStea": {
+      "name": "［仮］Robavidas",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d8 + 1]]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "qiwTWGRINh3WFPaA": {
+          "name": "［仮］Robavidas"
+        }
+      }
+    },
+    "dmgNolzursMarvel": {
+      "name": "［仮］Pigmentos maravillosos",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgOathbow000000": {
+      "name": "［仮］Arco del juramento",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongbow000]{Arco largo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepShortbow00]{Arco corto}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "L4ylYIFxr0vdht6M": {
+          "name": "［仮］Arco del Juramento"
+        },
+        "EWoLqkPJeK9dwYhn": {
+          "name": "［仮］Enemigo Jurado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgOilOfEthereal": {
+      "name": "［仮］Aceite de etereidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplEtherealne]{Excursion eterea}</p>",
+      "effects": {
+        "YIlD33DO4Py9aaRi": {
+          "name": "［仮］Etereidad"
+        }
+      }
+    },
+    "dmgOilOfSharpnes": {
+      "name": "［仮］Aceite de agudeza",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "qwUNBZRXUAvDcqDw": {
+          "name": "［仮］Aceitado"
+        },
+        "RcpoKs7oJMugW7ib": {
+          "name": "［仮］Munición Aceitada"
+        }
+      }
+    },
+    "dmgOilOfSlipperi": {
+      "name": "［仮］Aceite resbaladizo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFreedomofM]{Libertad de movimiento}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGrease0000]{Grasa}</p>"
+    },
+    "dmgOilOfTaggit00": {
+      "name": "［仮］Aceite de Taggit",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>&amp;Reference[Unconscious apply=false]</p>",
+      "effects": {
+        "H2a1ShsSWCmSWfW7": {
+          "name": "［仮］Envenenado E Inconsciente"
+        }
+      }
+    },
+    "dmgOrbOfDragonki": {
+      "name": "［仮］Orbe dracónico",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSuggestion]{Sugestión}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDisintegra]{Desintegrar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Curar heridas}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDaylight00]{Luz del día}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDeathWard0]{Guarda contra la muerte}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Detectar magia}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplScrying000]{Escudriñar}</p>",
+      "effects": {
+        "raPJlnmYfmMnMEE3": {
+          "name": "［仮］Hechizado"
+        }
+      }
+    },
+    "dmgPaleTincture0": {
+      "name": "［仮］Tintura pálida",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p>",
+      "effects": {
+        "o6ZuvxhWeXsg50MH": {
+          "name": "［仮］Envenenado y Reducir Máximo",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgPearlOfPower0": {
+      "name": "［仮］Perla de poder",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgPeriaptOfHeal": {
+      "name": "［仮］Periapt de salud",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p>"
+    },
+    "dmgPeriaptOfProo": {
+      "name": "［仮］Periapt de protección contra el veneno",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p>",
+      "effects": {
+        "4gvBhVBKAHuIetno": {
+          "name": "［仮］Protegido Contra el Veneno"
+        }
+      }
+    },
+    "dmgPeriaptOfWoun": {
+      "name": "［仮］Periapt de cierre de heridas",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgPhilterOfLove": {
+      "name": "［仮］Filtro de amor",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p>",
+      "effects": {
+        "MLhvjPiSXOX1tkUr": {
+          "name": "［仮］Enamorado"
+        }
+      }
+    },
+    "dmgPipeOfSmokeMo": {
+      "name": "［仮］Pipa de monstruos de humo",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgPipesOfHaunti": {
+      "name": "［仮］Flautas de inquietud",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Frightened apply=false]</p>",
+      "effects": {
+        "29Rm9ru4fP60YFj3": {
+          "name": "［仮］Asustado"
+        }
+      }
+    },
+    "dmgPipesOfTheSew": {
+      "name": "［仮］Flautas de las alcantarillas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmSwarmOfRats000]{Enjambre de ratas}</p>"
+    },
+    "dmgPlateArmorOfE": {
+      "name": "［仮］Armadura de placas de etereidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmHalfPlateA]{Armadura media}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmPlateArmor]{Armadura de placas}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplEtherealne]{Excursion eterea}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "Y44mAwCmfNroVwOJ": {
+          "name": "［仮］Armadura de Placas de Etereidad"
+        }
+      }
+    },
+    "dmgPoisonedDarts": {
+      "name": "［仮］Dardos envenenados",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d3]]</p><p>[[/check prc 15]]</p><p>[[/check prc 15]]</p>"
+    },
+    "dmgPoisonedNeedl": {
+      "name": "［仮］Aguja envenenada",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned apply=false]</p><p>[[/check prc 15]]</p><p>[[/check slt 15]]</p>",
+      "effects": {
+        "waWQ0QcVncE6pU5B": {
+          "name": "［仮］Aguja Envenenada"
+        }
+      }
+    },
+    "dmgPortableHole0": {
+      "name": "［仮］Agujero portátil",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Total Cover]</p>"
+    },
+    "dmgPotionOfAnima": {
+      "name": "［仮］Poción de amistad con los animales",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAnimalFrie]{Encantar animal}</p>"
+    },
+    "dmgPotionOfClair": {
+      "name": "［仮］Poción de clarividencia",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplClairvoyan]{Clarividencia}</p>"
+    },
+    "dmgPotionOfClimb": {
+      "name": "［仮］Poción de trepar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "D6fYii3nkDC4Tsbi": {
+          "name": "［仮］Trepador"
+        }
+      }
+    },
+    "dmgPotionOfDimin": {
+      "name": "［仮］Poción de disminución",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{Agrandar/Reducir}</p>"
+    },
+    "dmgPotionOfFlyin": {
+      "name": "［仮］Poción de volar",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "GIybtF2qEmtPCOZj": {
+          "name": "［仮］Volador"
+        }
+      }
+    },
+    "dmgPotionOfGaseo": {
+      "name": "［仮］Poción de forma gaseosa",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGaseousFor]{Forma gaseosa}</p>"
+    },
+    "dmgPotionOfGrowt": {
+      "name": "［仮］Poción de crecimiento",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{Agrandar/Reducir}</p>"
+    },
+    "dmgPotionOfHeali": {
+      "name": "［仮］Poción de curación",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgPotionOfHeroi": {
+      "name": "［仮］Poción de heroísmo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{Bendición}</p>",
+      "effects": {
+        "dHNT1jBXfvYuNH16": {
+          "name": "［仮］Bendecido",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgPotionOfInvis": {
+      "name": "［仮］Poción de invisibilidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Invisible apply=false]</p>",
+      "effects": {
+        "tsRnLFf1HtqAPphv": {
+          "name": "［仮］Invisible"
+        }
+      }
+    },
+    "dmgPotionOfInvul": {
+      "name": "［仮］Poción de invulnerabilidad",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "ojfKVnyWWyc5EPA2": {
+          "name": "［仮］Resistente"
+        }
+      }
+    },
+    "dmgPotionOfLonge": {
+      "name": "［仮］Poción de longevidad",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgPotionOfMindR": {
+      "name": "［仮］Poción de lectura de mentes",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectThou]{Detectar pensamientos}</p>"
+    },
+    "dmgPotionOfPoiso": {
+      "name": "［仮］Poción de veneno",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "lZOgSICPuR1fKxTL": {
+          "name": "［仮］Envenenado"
+        }
+      }
+    },
+    "dmgPotionOfResis": {
+      "name": "［仮］Poción de resistencia",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgPotionOfResis caption=false rollable]</p>",
+      "effects": {
+        "rp68qDxzWquL4KsY": {
+          "name": "［仮］Resistencia Al Ácido"
+        },
+        "En6oT73Shu6Alr46": {
+          "name": "［仮］Resistencia Al Frío"
+        },
+        "UI7peFQB9vCGuwpG": {
+          "name": "［仮］Resistencia Al Fuego"
+        },
+        "CuxyOkR4W9VP8KOM": {
+          "name": "［仮］Resistencia A la Fuerza"
+        },
+        "ZPdhGzt0bhaZyVd2": {
+          "name": "［仮］Resistencia Al Relámpago"
+        },
+        "29M8rjINOWKcHek6": {
+          "name": "［仮］Resistencia Necrótica"
+        },
+        "VAndQR2Hu88gg4NF": {
+          "name": "［仮］Resistencia Al Veneno"
+        },
+        "4YWphFJwC5ojd6Ib": {
+          "name": "［仮］Resistencia Psíquica"
+        },
+        "SH3poodOtfaaAiv8": {
+          "name": "［仮］Resistencia Radiante"
+        },
+        "hSarjVpqNwhqKOB1": {
+          "name": "［仮］Resistencia Al Trueno"
+        }
+      }
+    },
+    "dmgPotionOfSpeed": {
+      "name": "［仮］Poción de velocidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHaste00000]{Acelerar}</p>"
+    },
+    "dmgPotionOfVital": {
+      "name": "［仮］Poción de vitalidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Exhaustion apply=false]</p><p>&amp;Reference[Poisoned apply=false]</p>",
+      "effects": {
+        "GxutU47JS0FNfeoM": {
+          "name": "［仮］Lleno de Vitalidad"
+        }
+      }
+    },
+    "dmgPotionOfWater": {
+      "name": "［仮］Poción de respiración acuática",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "FuzyfcWOcC3IXsDB": {
+          "name": "［仮］Respiración Acuática"
+        }
+      }
+    },
+    "dmgPotionofGiant": {
+      "name": "［仮］Poción de fuerza de gigante",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgHillPotionOfG]{Poción de fuerza de gigante (colina)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFrostPotionOf]{Poción de fuerza de gigante (escarcha)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgStonePotionOf]{Poción de fuerza de gigante (piedra)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFirePotionOfG]{Poción de fuerza de gigante (fuego)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgCloudPotionOf]{Poción de fuerza de gigante (nube)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgStormPotionOf]{Poción de fuerza de gigante (tormenta)}</p>"
+    },
+    "dmgProtectionIou": {
+      "name": "［仮］Piedra ioun de protección",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>",
+      "effects": {
+        "DjgONYhHwEnVKjfF": {
+          "name": "［仮］Protección Mejorada: +1 CA",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgPurpleWormPoi": {
+      "name": "［仮］Veneno de gusano púrpura",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgQuaalsFeather": {
+      "name": "［仮］Ficha de pluma",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgQuaalsFeather caption=false rollable]</p>"
+    },
+    "dmgQuarterstaffO": {
+      "name": "［仮］Bastón del acróbata",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastón (Quarterstaff)}</p>"
+    },
+    "dmgQuiverOfEhlon": {
+      "name": "［仮］Carcaj eficiente",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgRedElementalG": {
+      "name": "［仮］Gema elemental (corindón rojo)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgElementalGem0]</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmFireElemental0]{Elemental de fuego}</p>"
+    },
+    "dmgRegnerationIo": {
+      "name": "［仮］Piedra ioun de regeneración",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p><p>[[/healing 15 type=healing]]</p>"
+    },
+    "dmgReserveIounSt": {
+      "name": "［仮］Piedra ioun de reserva",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p><p>[[/r 1d4#Spell Levels]]</p>"
+    },
+    "dmgRightPouch000": {
+      "name": "［仮］Bolsa derecha"
+    },
+    "dmgRingOfAnimalI": {
+      "name": "［仮］Anillo de influencia animal",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplAnimalFrie]{Encantar animal}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFear000000]{Terror}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithA]{Hablar con los animales}</p>"
+    },
+    "dmgRingOfDjinniS": {
+      "name": "［仮］Anillo de invocación de djinni",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmDjinni00000000]{Djinni}</p>"
+    },
+    "dmgRingOfElement": {
+      "name": "［仮］Anillo de mando elemental",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgAirRingOfElem]{Anillo de control de los elementales (aire)}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplChainLight]{Relampago en cadena}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFeatherFal]{Caída de pluma}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Ráfaga de viento}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWindWall00]{Muro de viento}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgEarthRingOfEl]{Anillo de control elemental (tierra)}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplEarthquake]{Terremoto}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplStoneShape]{Moldear la piedra}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplStoneskin0]{Piel pétrea}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofSton]{Muro de piedra}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgFireRingOfEle]{Anillo de control elemental (fuego)}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplBurningHan]{Manos ardientes}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireStorm0]{Tormenta de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofFire]{Muro de fuego}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgWaterRingOfEl]{Anillo acuático de mando elemental}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCreateorDe]{Crear o destruir agua}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplIceStorm00]{Tormenta de hielo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplTsunami000]{Tsunami}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofIce0]{Muro de hielo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWaterWalk0]{Caminar sobre las aguas}</p>"
+    },
+    "dmgRingOfEvasion": {
+      "name": "［仮］Anillo de evasión",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgRingOfFeather": {
+      "name": "［仮］Anillo de caída de pluma",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgRingOfFreeAct": {
+      "name": "［仮］Anillo de libertad de acción",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Difficult Terrain]</p><p>&amp;Reference[Paralyzed apply=false]</p><p>&amp;Reference[Restrained apply=false]</p>",
+      "effects": {
+        "4dTBPTD5GinKr7kC": {
+          "name": "［仮］Libertad de Acción",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgRingOfInvisib": {
+      "name": "［仮］Anillo de invisibilidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Invisible]</p>"
+    },
+    "dmgRingOfJumping": {
+      "name": "［仮］Anillo de salto",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplJump000000]{Salto}</p>"
+    },
+    "dmgRingOfMindShi": {
+      "name": "［仮］Anillo de escudo mental",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgRingOfProtect": {
+      "name": "［仮］Anillo de protección",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "vKSASCidlRLgY3lA": {
+          "name": "［仮］Anillo de Protección"
+        }
+      }
+    },
+    "dmgRingOfRegener": {
+      "name": "［仮］Anillo de regeneración",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d6 + 1]]</p>"
+    },
+    "dmgRingOfResista": {
+      "name": "［仮］Anillo de resistencia",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgsupRingofResi]{Anillo}</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgRingOfResista rollable caption=false]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "M9FSD0rpBM2XIEzQ": {
+          "name": "［仮］Resistencia Al Ácido"
+        },
+        "VEnkRUkJKOh6wKWS": {
+          "name": "［仮］Resistencia Al Frío"
+        },
+        "JQNsTcP2jKVGMuvh": {
+          "name": "［仮］Resistencia Al Fuego"
+        },
+        "jFl3BJMsLvcypLTS": {
+          "name": "［仮］Resistencia A la Fuerza"
+        },
+        "MNeyPXbTgvHvBZe5": {
+          "name": "［仮］Resistencia Al Relámpago"
+        },
+        "01YXdlZK1vD4LXv6": {
+          "name": "［仮］Resistencia Necrótica"
+        },
+        "zQi42zdJw8VZNATF": {
+          "name": "［仮］Resistencia Al Veneno"
+        },
+        "W0PypYGpeJur9AJl": {
+          "name": "［仮］Resistencia Psíquica"
+        },
+        "SnhlQBFtBdEB1OGB": {
+          "name": "［仮］Resistencia Radiante"
+        },
+        "1154actymx6hAYXS": {
+          "name": "［仮］Resistencia Al Trueno"
+        },
+        "dBl3gfYXWn7YguDb": {
+          "name": "［仮］Anillo de Resistencia (Ácido)"
+        },
+        "P5fYc9OEg5GKGgkR": {
+          "name": "［仮］Anillo de Resistencia (Frío)"
+        },
+        "8IIAYzI3gqAJIBYo": {
+          "name": "［仮］Anillo de Resistencia (Fuego)"
+        },
+        "ivnRnslXhD6UZH0L": {
+          "name": "［仮］Anillo de Resistencia (Fuerza)"
+        },
+        "96wcenml9tk62g37": {
+          "name": "［仮］Anillo de Resistencia (Relámpago)"
+        },
+        "9r8SX6QYbeLa780J": {
+          "name": "［仮］Anillo de Resistencia (Necrótico)"
+        },
+        "msSwrsX2i4sCvhLa": {
+          "name": "［仮］Anillo de Resistencia (Veneno)"
+        },
+        "ls5HwdyGS36zGNsf": {
+          "name": "［仮］Anillo de Resistencia (Psíquico)"
+        },
+        "zgCVJEc1e9dCj7Ut": {
+          "name": "［仮］Anillo de Resistencia (Radiante)"
+        },
+        "JA9aLSXZ6W3O0W9l": {
+          "name": "［仮］Anillo de Resistencia (Trueno)"
+        }
+      }
+    },
+    "dmgRingOfShootin": {
+      "name": "［仮］Anillo de estrellas fugaces",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Fuego feérico}</p><p>&amp;Reference[Total Cover apply=false]</p><p>[[/damage 4d12 lightning]]</p><p>[[/damage 2d6 lightning]]</p><p>[[/damage 5d4 lightning]]</p><p>[[/damage 2d4 lightning]]</p>"
+    },
+    "dmgRingOfSpellSt": {
+      "name": "［仮］Anillo de almacenamiento de conjuros",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d6 − 1]]</p>"
+    },
+    "dmgRingOfSpellTu": {
+      "name": "［仮］Anillo de reflejo de conjuros",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgRingOfSwimmin": {
+      "name": "［仮］Anillo de natación",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "o9qVDiEL3u8S742k": {
+          "name": "［仮］Nadador"
+        }
+      }
+    },
+    "dmgRingOfTelekin": {
+      "name": "［仮］Anillo de telequinesis",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplTelekinesi]{Telequinesis}</p>"
+    },
+    "dmgRingOfTheRam0": {
+      "name": "［仮］Anillo del carnero",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgRingOfThreeWi": {
+      "name": "［仮］Anillo de los tres deseos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>"
+    },
+    "dmgRingOfWarmth0": {
+      "name": "［仮］Anillo de calidez",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 2d8]]</p>"
+    },
+    "dmgRingOfWaterWa": {
+      "name": "［仮］Anillo de caminar sobre el agua",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWaterWalk0]{Caminar sobre las aguas}</p>"
+    },
+    "dmgRingOfXrayVis": {
+      "name": "［仮］Anillo de visión de rayos X",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Exhaustion]</p>",
+      "effects": {
+        "vj2uuYo0TMWWXExd": {
+          "name": "［仮］Visión de Rayos X"
+        }
+      }
+    },
+    "dmgRobeOfEyes000": {
+      "name": "［仮］Túnica de ojos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLight00000]{Luz}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDaylight00]{Luz del día}</p><p>&amp;Reference[Blinded]</p>",
+      "effects": {
+        "XYTd1ck6pd7NhWs7": {
+          "name": "［仮］Sentidos Especiales"
+        }
+      }
+    },
+    "dmgRobeOfScintil": {
+      "name": "［仮］Túnica de colores centelleantes",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "yQoovzqIXdUiUcU4": {
+          "name": "［仮］Aturdido"
+        }
+      }
+    },
+    "dmgRobeOfStars00": {
+      "name": "［仮］Túnica de estrellas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi]{Proyectil mágico}</p>",
+      "effects": {
+        "pRyM6fY5UQ1QiSpV": {
+          "name": "［仮］Túnica de Estrellas"
+        }
+      }
+    },
+    "dmgRobeOfTheArch": {
+      "name": "［仮］Túnica del archimago",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "pYCleIMCUWOJPtF9": {
+          "name": "［仮］Armadura del Archimago"
+        },
+        "pBVfmqYFHKSl662C": {
+          "name": "［仮］Mago de Guerra"
+        }
+      }
+    },
+    "dmgRobeOfUsefulI": {
+      "name": "［仮］Túnica de objetos útiles",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.KZUoiZrigDbovEu7]{Linterna de ojo de buey}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{Daga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagMirror00000]{Espejo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPole0000000]{Pértiga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.x8jC9e00t4cUYiKR]{Cuerda}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagSack0000000]{Saco}</p><p>[[/r 4d4]]</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgRobeOfUsefulI rollable]</p>"
+    },
+    "dmgRodOfAbsorpti": {
+      "name": "［仮］Vara de absorción",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d10]]</p>"
+    },
+    "dmgRodOfAlertnes": {
+      "name": "［仮］Vara de alerta",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectEvil]{Detectar el bien y el mal}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Detectar magia}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectPois]{Detectar venenos y enfermedades}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSeeInvisib]{Ver invisibilidad}</p>",
+      "effects": {
+        "fHNlrUKZ6KWRNTmy": {
+          "name": "［仮］Aura Protectora"
+        }
+      }
+    },
+    "dmgRodOfLordlyMi": {
+      "name": "［仮］Vara de poder señorial",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Paralyzed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>",
+      "effects": {
+        "cBnYRJkAGVoHDyiN": {
+          "name": "［仮］Asustado"
+        },
+        "vi5lX9Cyx51e2fNs": {
+          "name": "［仮］Paralizado"
+        }
+      }
+    },
+    "dmgRodOfResurrec": {
+      "name": "［仮］Vara de resurrección",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHeal000000]{Curar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplResurrecti]{Resurrección}</p><p>[[/r 1d20]]</p>"
+    },
+    "dmgRodOfRulershi": {
+      "name": "［仮］Vara de gobierno",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p>",
+      "effects": {
+        "x1imiHMHJdzBfnVe": {
+          "name": "［仮］Obediente"
+        }
+      }
+    },
+    "dmgRodOfSecurity": {
+      "name": "［仮］Vara de seguridad",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgRollingStone0": {
+      "name": "［仮］Piedra rodante",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d20 + 8]]</p><p>&amp;Reference[Difficult Terrain]</p><p>&amp;Reference[Prone apply=false]</p><p>[[/check inv 15]]</p>"
+    },
+    "dmgRopeOfClimbin": {
+      "name": "［仮］Cuerda de escalada",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgRopeOfEntangl": {
+      "name": "［仮］Cuerda de enmarañar",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained apply=false]</p>",
+      "effects": {
+        "sYzIZOD83JG2W6wh": {
+          "name": "［仮］Enredado"
+        }
+      }
+    },
+    "dmgRustBagofTric": {
+      "name": "［仮］Bolsa de trucos (oxidada)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.mmMonstersAtoZ00]{Monstruos}</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgRustBagOfTric rollable]</p>"
+    },
+    "dmgScarabOfProte": {
+      "name": "［仮］Escarabajo de protección",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "DipdCCMAnTnmNgpY": {
+          "name": "［仮］Protegido",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgScimitarOfSpe": {
+      "name": "［仮］Cimitarra de velocidad",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}</p>"
+    },
+    "dmgSendingStones": {
+      "name": "［仮］Piedras mensajeras",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSending000]{Recado}</p>"
+    },
+    "dmgSentinelShiel": {
+      "name": "［仮］Escudo centinela",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "bHeGysatAXUbusV0": {
+          "name": "［仮］Ventaja A Iniciativa"
+        }
+      }
+    },
+    "dmgSerpentVenom0": {
+      "name": "［仮］Veneno de serpiente",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgShield12or300": {
+      "name": "［仮］Escudo, +1, +2 o +3",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmShield0000]{Escudo}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "9X6TAHEQJAzN96cl": {
+          "name": "［仮］Escudo +1"
+        },
+        "86wCNLX808Ta78E8": {
+          "name": "［仮］Escudo +2"
+        },
+        "wLuGENzFYPzafiq7": {
+          "name": "［仮］Escudo +3"
+        }
+      }
+    },
+    "dmgShieldOfMissi": {
+      "name": "［仮］Escudo de atracción de proyectiles",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplRemoveCurs]{Levantar maldición}</p>"
+    },
+    "dmgShieldOfTheCa": {
+      "name": "［仮］Escudo del caballero",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Prone apply=false]</p>",
+      "effects": {
+        "TNWNbk14uUGiJGvv": {
+          "name": "［仮］Derribado"
+        }
+      }
+    },
+    "dmgShortCompartm": {
+      "name": "［仮］Compartimento corto",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgSilverHornOfV": {
+      "name": "［仮］Cuerno de Valhalla de plata",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgHornofValhall]{Cuerno de Valhalla}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmBerserker00000]{Bersérker}</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>",
+      "effects": {
+        "k8UhBonX9A2LPImO": {
+          "name": "［仮］Cuerno de Valhalla: Inmunidad A Condiciones",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>&amp;Reference[Frightened apply=false]</p>"
+        }
+      }
+    },
+    "dmgSlayingAmmuni": {
+      "name": "［仮］Munición de matanza",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgSlayingAmmuni rollable]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "4GIkMFeZQHZnfjvq": {
+          "name": "［仮］Munición de Matanza: Aberraciones"
+        },
+        "70bFeuTndNorjLBe": {
+          "name": "［仮］Munición de Matanza: Bestias"
+        },
+        "o4aDyFCK0ekd9w8j": {
+          "name": "［仮］Munición de Matanza: Celestiales"
+        },
+        "AvExH8PizzJN0jSM": {
+          "name": "［仮］Munición de Matanza: Constructos"
+        },
+        "VRMET3XgPTjBG91L": {
+          "name": "［仮］Munición de Matanza: Dragones"
+        },
+        "ku2JX8rDga8GUBul": {
+          "name": "［仮］Munición de Matanza: Elementales"
+        },
+        "ZssaQ07jWS7jFiej": {
+          "name": "［仮］Munición de Matanza: Humanoides"
+        },
+        "3JnW3nSByOVKu1LW": {
+          "name": "［仮］Munición de Matanza: Feéricos"
+        },
+        "ulADMO3yope7gn5R": {
+          "name": "［仮］Munición de Matanza: Infernales"
+        },
+        "MKSR9zEe2s3qVILa": {
+          "name": "［仮］Munición de Matanza: Gigantes"
+        },
+        "cFNisqoGRSTHYDI4": {
+          "name": "［仮］Munición de Matanza: Monstruosidades"
+        },
+        "3mSYXVx987sezjuS": {
+          "name": "［仮］Munición de Matanza: Cienos"
+        },
+        "BsXM9mDyGJ1R754S": {
+          "name": "［仮］Munición de Matanza: Plantas"
+        },
+        "4NXhqKrNtDQjBcc8": {
+          "name": "［仮］Munición de Matanza: No Muertos"
+        }
+      }
+    },
+    "dmgSlippersOfSpi": {
+      "name": "［仮］Zapatillas de trepar como araña",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgSovereignGlue": {
+      "name": "［仮］Pegamento soberano",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgOilOfSlipperi]{Aceite resbaladizo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgUniversalSolv]{Disolvente universal}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgOilOfEthereal]{Aceite de etereidad}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Deseo}</p>"
+    },
+    "dmgSpellScroll00": {
+      "name": "［仮］Pergamino de conjuro",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgSpellScroll1s": {
+      "name": "［仮］Pergamino de conjuro, nivel 1",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.equipment24.Item.dmgSpellScroll00 inline]</p>"
+    },
+    "dmgSpellScroll2n": {
+      "name": "［仮］Pergamino de conjuro, nivel 2",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.equipment24.Item.dmgSpellScroll00 inline]</p>"
+    },
+    "dmgSpellScroll3r": {
+      "name": "［仮］Pergamino de conjuro, nivel 3",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.equipment24.Item.dmgSpellScroll00 inline]</p>"
+    },
+    "dmgSpellScroll4t": {
+      "name": "［仮］Pergamino de conjuro, nivel 4",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.equipment24.Item.dmgSpellScroll00 inline]</p>"
+    },
+    "dmgSpellScroll5t": {
+      "name": "［仮］Pergamino de conjuro, nivel 5",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.equipment24.Item.dmgSpellScroll00 inline]</p>"
+    },
+    "dmgSpellScroll6t": {
+      "name": "［仮］Pergamino de conjuro, nivel 6",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.equipment24.Item.dmgSpellScroll00 inline]</p>"
+    },
+    "dmgSpellScroll7t": {
+      "name": "［仮］Pergamino de conjuro, nivel 7",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.equipment24.Item.dmgSpellScroll00 inline]</p>"
+    },
+    "dmgSpellScroll8t": {
+      "name": "［仮］Pergamino de conjuro, nivel 8",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.equipment24.Item.dmgSpellScroll00 inline]</p>"
+    },
+    "dmgSpellScroll9t": {
+      "name": "［仮］Pergamino de conjuro, nivel 9",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.equipment24.Item.dmgSpellScroll00 inline]</p>"
+    },
+    "dmgSpellScrollCa": {
+      "name": "［仮］Pergamino de conjuro, truco",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgSpellguardShi": {
+      "name": "［仮］Escudo guardaconjuros",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgSphereOfAnnih": {
+      "name": "［仮］Esfera de aniquilación",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGate000000]{Portal}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgPortableHole0]{Agujero portátil}</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgSphereOfAnnih]</p>"
+    },
+    "dmgSpikedPit0000": {
+      "name": "［仮］Foso con estacas",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/check inv 15]]</p>"
+    },
+    "dmgStaffOfCharmi": {
+      "name": "［仮］Bastón de encantamiento",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCharmPerso]{Hechizar persona}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Orden imperiosa}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplComprehend]{Entender idiomas}</p>"
+    },
+    "dmgStaffOfFire00": {
+      "name": "［仮］Bastón de fuego",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplBurningHan]{Manos ardientes}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofFire]{Muro de fuego}</p><p>[[/r 1d20]]</p>",
+      "effects": {
+        "Bc3ZPQcKlFVadTvE": {
+          "name": "［仮］Resistencia Al Fuego"
+        }
+      }
+    },
+    "dmgStaffOfFrost0": {
+      "name": "［仮］Bastón de escarcha",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplConeofCold]{Cono de frío}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplIceStorm00]{Tormenta de hielo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFogCloud00]{Nube de oscurecimiento}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofIce0]{Muro de hielo}</p><p>[[/r 1d20]]</p>",
+      "effects": {
+        "3IIEhRyQ20MTf7Rn": {
+          "name": "［仮］Resistencia Al Frío"
+        }
+      }
+    },
+    "dmgStaffOfHealin": {
+      "name": "［仮］Bastón de curación",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Curar heridas}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLesserRest]{Restablecimiento menor}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMassCureWo]{Curar heridas en masa}</p><p>[[/r 1d20]]</p>"
+    },
+    "dmgStaffOfPower0": {
+      "name": "［仮］Bastón de poder",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplConeofCold]{Cono de frío}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGlobeofInv]{Globo de invulnerabilidad}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldMonste]{Inmovilizar monstruo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLevitate00]{Levitar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{Relámpago}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi]{Proyectil mágico}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplRayofEnfee]{Rayo debilitador}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofForc]{Muro de fuerza}</p><p>[[/r 1d20]]</p><p>[[/r 1d8 + 2]]</p>",
+      "effects": {
+        "ufvqeQlTyGeTjKYq": {
+          "name": "［仮］Bastón de Poder"
+        }
+      }
+    },
+    "dmgStaffOfStriki": {
+      "name": "［仮］Bastón de golpe",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p><p>[[/r 1d20]]</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastón (Quarterstaff)}</p>"
+    },
+    "dmgStaffOfSwarmi": {
+      "name": "［仮］Bastón de enjambre de insectos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p><p>&amp;Reference[Heavily Obscured]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Ráfaga de viento}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGiantInsec]{Insecto gigante}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplInsectPlag]{Plaga de insectos}</p><p>[[/r 1d20]]</p>"
+    },
+    "dmgStaffOfTheMag": {
+      "name": "［仮］Bastón de los Magos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplArcaneLock]{Cerradura arcana}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplConjureEle]{Conjurar elemental}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Detectar magia}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Disipar magia}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{Agrandar/Reducir}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFlamingSph]{Esfera de llamas}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplIceStorm00]{Tormenta de hielo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]{Invisibilidad}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplKnock00000]{Abrir}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLight00000]{Luz}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{Relámpago}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMageHand00]{Mano de mago}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPasswall00]{Pasamuros}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPlaneShift]{Desplazamiento entre planos}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr]{Protección contra el bien y el mal}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplTelekinesi]{Telequinesis}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofFire]{Muro de fuego}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWeb0000000]{Telaraña}</p><p>[[/r 1d20]]</p><p>[[/r 1d12 + 1]]</p><p>[[/r 1d2]]</p>",
+      "effects": {
+        "Jinexib3GfyrMbrP": {
+          "name": "［仮］Bonificador de Ataque de Conjuro"
+        }
+      }
+    },
+    "dmgStaffOfThePyt": {
+      "name": "［仮］Bastón de la pitón",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p>"
+    },
+    "dmgStaffOfTheWoo": {
+      "name": "［仮］Bastón de los Bosques",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p><p>[[/r 1d20]]</p>",
+      "effects": {
+        "r6B9McDx4diFtkOt": {
+          "name": "［仮］Bonificador de Ataque de Conjuro"
+        }
+      }
+    },
+    "dmgStaffOfThunde": {
+      "name": "［仮］Bastón de trueno y relámpago",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p>",
+      "effects": {
+        "UTstWNbk0NXrKgS6": {
+          "name": "［仮］Aturdido"
+        },
+        "VdYJQUJUwgsuptnY": {
+          "name": "［仮］Sordo"
+        }
+      }
+    },
+    "dmgStaffOfWither": {
+      "name": "［仮］Bastón marchitador",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p>",
+      "effects": {
+        "x0R9R2vD4quIgYy2": {
+          "name": "［仮］Marchitado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgStoneOfContro": {
+      "name": "［仮］Piedra para controlar elementales de tierra",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmEarthElemental]{elemental de tierra}</p>"
+    },
+    "dmgStoneOfGoodLu": {
+      "name": "［仮］Piedra de buena suerte (piedra de la suerte)",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "FqUhrsOwuBjoJjwK": {
+          "name": "［仮］Afortunado"
+        }
+      }
+    },
+    "dmgStonePotionOf": {
+      "name": "［仮］Poción de fuerza de gigante (piedra)",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "ja1TakW2VVvY8HW3": {
+          "name": "［仮］Fuerza de Piedra"
+        }
+      }
+    },
+    "dmgStormPotionOf": {
+      "name": "［仮］Poción de fuerza de gigante (tormenta)",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "98b5DWX7ulcMSPks": {
+          "name": "［仮］Fuerza de las Tormentas"
+        }
+      }
+    },
+    "dmgStrengthIounS": {
+      "name": "［仮］Piedra ioun de fuerza",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>",
+      "effects": {
+        "AvjFlc6qmwT82JXZ": {
+          "name": "［仮］Fuerza Mejorada: Bonificador de Fuerza",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgSunBlade00000": {
+      "name": "［仮］Hoja solar",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongsword0]{Espada larga}</p>"
+    },
+    "dmgSuperiorPotio": {
+      "name": "［仮］Poción de curación (superior)",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgSupremePotion": {
+      "name": "［仮］Poción de curación (suprema)",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgSustenanceIou": {
+      "name": "［仮］Piedra ioun de sustento",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgIounStone0000]{Piedra ioun}</p>",
+      "effects": {
+        "4zVHEbOxu2Q1yP06": {
+          "name": "［仮］Sostenido",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgSwanBoatQuaal": {
+      "name": "［仮］Ficha de pluma (barca cisne)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgQuaalsFeather]{Ficha de pluma}</p>"
+    },
+    "dmgSwordOfLifeSt": {
+      "name": "［仮］Espada de robo de vida",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGlaive0000]{Guja}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatsword]{Espadón}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongsword0]{Espada larga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepRapier0000]{Estoque}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Espada corta}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "fSXff5Y6ILs6gJT7": {
+          "name": "［仮］Espada de Robo de Vida"
+        }
+      }
+    },
+    "dmgSwordOfSharpn": {
+      "name": "［仮］Espada de agudeza",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGlaive0000]{Guja}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatsword]{Espadón}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongsword0]{Espada larga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}</p><p>&amp;Reference[Exhaustion]</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "nxid1s2CZrB06HH8": {
+          "name": "［仮］Espada de Agudeza"
+        }
+      }
+    },
+    "dmgSwordOfWoundi": {
+      "name": "［仮］Espada de heridas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGlaive0000]{Guja}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatsword]{Espadón}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongsword0]{Espada larga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepRapier0000]{Estoque}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepShortsword]{Espada corta}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "tuFnPbghL64ioL04": {
+          "name": "［仮］Espada de Heridas"
+        },
+        "UeuDQeM3fRIB0aMN": {
+          "name": "［仮］Herido y No Puede Curarse"
+        }
+      }
+    },
+    "dmgTalismanOfPur": {
+      "name": "［仮］Talismán del bien puro",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "GokN8sbCQOAIBrCV": {
+          "name": "［仮］Símbolo Sagrado"
+        }
+      }
+    },
+    "dmgTalismanOfThe": {
+      "name": "［仮］Talismán de la esfera",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/skill arc]]</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgSphereOfAnnih]{Esfera de aniquilación}</p>"
+    },
+    "dmgTalismanOfUlt": {
+      "name": "［仮］Talismán del mal supremo",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "tBqJ9VbBK1VpE2JD": {
+          "name": "［仮］Símbolo Sagrado"
+        }
+      }
+    },
+    "dmgTanBagofTrick": {
+      "name": "［仮］Bolsa canela de trucos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.mmMonstersAtoZ00]{Monsters}</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgTanBagOfTrick rollable]</p>"
+    },
+    "dmgTelepathyCrys": {
+      "name": "［仮］Bola de cristal de telepatía",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplScrying000]{Escudriñar}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplSuggestion]{Sugestión}</p>"
+    },
+    "dmgThunderousGre": {
+      "name": "［仮］Gran garrote atronador",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatclub0]{Garrote grande}</p><p>[[/damage 3d8 type=thunder]]</p><p>[[/save con 20]]</p>",
+      "effects": {
+        "c8qf2gTNGwdg4hTP": {
+          "name": "［仮］Fuerza Atronadora"
+        },
+        "Rg9qnmIespepasJN": {
+          "name": "［仮］Derribado"
+        }
+      }
+    },
+    "dmgTomeOfClearTh": {
+      "name": "［仮］Tomo de pensamiento claro",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "nDtcdGVAy36CP4Wn": {
+          "name": "［仮］Mente Clara"
+        }
+      }
+    },
+    "dmgTomeOfLeaders": {
+      "name": "［仮］Tomo de liderazgo e influencia",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "9npFjYvEL3twc99F": {
+          "name": "［仮］Líder"
+        }
+      }
+    },
+    "dmgTomeOfUnderst": {
+      "name": "［仮］Tomo de comprensión",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "jXvtCEBoDCydH8fa": {
+          "name": "［仮］Comprensión"
+        }
+      }
+    },
+    "dmgTorpor0000000": {
+      "name": "［仮］Sopor",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned]</p><p>[[/r 4d6]]</p>",
+      "effects": {
+        "4fBr9e0P9LVogtyq": {
+          "name": "［仮］Envenenado"
+        }
+      }
+    },
+    "dmgTreeQuaalsFea": {
+      "name": "［仮］Ficha de pluma (árbol)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgQuaalsFeather]{Ficha de pluma}</p>"
+    },
+    "dmgTridentOfFish": {
+      "name": "［仮］Tridente de mando sobre peces",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepTrident000]{Tridente}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDominateBe]{Dominar bestia}</p>"
+    },
+    "dmgTrueSeeingCry": {
+      "name": "［仮］Bola de cristal de visión verdadera",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplScrying000]{Escudriñar}</p>"
+    },
+    "dmgTruthSerum000": {
+      "name": "［仮］Suero de la verdad",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Poisoned]</p>",
+      "effects": {
+        "tA62YPOpn76531tv": {
+          "name": "［仮］Envenenado"
+        }
+      }
+    },
+    "dmgUnarmedStrike": {
+      "name": "［仮］Ataque sin armas"
+    },
+    "dmgUniversalSolv": {
+      "name": "［仮］Disolvente universal",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgSovereignGlue]{Pegamento soberano}</p>"
+    },
+    "dmgViciousWeapon": {
+      "name": "［仮］Arma cruel",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "CzJMRNHYWlVNvnJN": {
+          "name": "［仮］Arma Cruel"
+        }
+      }
+    },
+    "dmgVorpalSword00": {
+      "name": "［仮］Espada vorpal",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGlaive0000]{Guja}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatsword]{Espadón}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepLongsword0]{Espada larga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepScimitar00]{Cimitarra}</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "mxrAgEyDsV2h5jla": {
+          "name": "［仮］Espada Vorpal"
+        }
+      }
+    },
+    "dmgWandOfBinding": {
+      "name": "［仮］Varita de inmovilización",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldMonste]{Inmovilizar monstruo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldPerson]{Inmovilizar persona}</p><p>[[/r 1d20]]</p>"
+    },
+    "dmgWandOfEnemyDe": {
+      "name": "［仮］Varita de detección de enemigos",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d20]]</p>"
+    },
+    "dmgWandOfFear000": {
+      "name": "［仮］Varita de miedo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Orden imperiosa}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFear000000]{Terror}</p><p>[[/r 1d20]]</p>"
+    },
+    "dmgWandOfFirebal": {
+      "name": "［仮］Varita de bolas de fuego",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Bola de fuego}</p><p>[[/r 1d20]]</p>"
+    },
+    "dmgWandOfLightni": {
+      "name": "［仮］Varita de relámpagos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{Relámpago}</p><p>[[/r 1d20]]</p>"
+    },
+    "dmgWandOfMagicDe": {
+      "name": "［仮］Varita de detección de magia",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Detectar magia}</p>"
+    },
+    "dmgWandOfMagicMi": {
+      "name": "［仮］Varita de misiles mágicos",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi]{Proyectil mágico}</p><p>[[/r 1d20]]</p>"
+    },
+    "dmgWandOfParalys": {
+      "name": "［仮］Varita de parálisis",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Paralyzed apply=false]</p><p>[[/r 1d20]]</p>",
+      "effects": {
+        "AwFDnHD5U7aOOzds": {
+          "name": "［仮］Paralizado"
+        }
+      }
+    },
+    "dmgWandOfPolymor": {
+      "name": "［仮］Varita de polimorfia",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{Polimorfar}</p><p>[[/r 1d20]]</p>"
+    },
+    "dmgWandOfSecrets": {
+      "name": "［仮］Varita de secretos",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgWandOfWeb0000": {
+      "name": "［仮］Varita de telaraña",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWeb0000000]{Telaraña}</p><p>[[/r 1d20]]</p>"
+    },
+    "dmgWandOfWonder0": {
+      "name": "［仮］Varita de maravillas",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d20]]</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgWandOfWonderE rollable caption=false]</p>",
+      "effects": {
+        "jSv9Ref3gLDObysC": {
+          "name": "［仮］Cegado"
+        }
+      }
+    },
+    "dmgWaterRingOfEl": {
+      "name": "［仮］Anillo acuático de mando elemental",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Charmed apply=false]</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplCreateorDe]{Crear o destruir agua}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplIceStorm00]{Tormenta de hielo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplTsunami000]{Tsunami}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofIce0]{Muro de hielo}</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplWaterWalk0]{Caminar sobre las aguas}</p>",
+      "effects": {
+        "cN85nWiTzfGzWR7D": {
+          "name": "［仮］Hechizado"
+        },
+        "T2Ca1y3uMstuVanT": {
+          "name": "［仮］Enfoque Acuático"
+        }
+      }
+    },
+    "dmgWeapon12or300": {
+      "name": "［仮］Arma, +1, +2 o +3",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "8Fd1n2gyqFB5lLKd": {
+          "name": "［仮］Arma +1"
+        },
+        "mYkdLd1Ym0LZHNtF": {
+          "name": "［仮］Arma +2"
+        },
+        "rg5pxhmtyQXBw86a": {
+          "name": "［仮］Arma +3"
+        }
+      }
+    },
+    "dmgWeaponOfWarni": {
+      "name": "［仮］Arma de advertencia",
+      "description": "<p>［日本語プレースホルダー］</p><p>@Embed[Compendium.dnd5e.content24.JournalEntry.dmgFoundryRefere.JournalEntryPage.Ok4iCgD25ENgoRxE cite=false caption=false classes=\"hide-in-embed\"]</p>",
+      "effects": {
+        "5rHVxAXfNzLO5zxx": {
+          "name": "［仮］Arma de Advertencia"
+        },
+        "n5EfmSzKBsi01b7Z": {
+          "name": "［仮］Presteza Sobrenatural: Ventaja en Iniciativa",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgWellOfManyWor": {
+      "name": "［仮］Pozo de muchos mundos",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d8 # Hours]]</p>"
+    },
+    "dmgWhipQuaalsFea": {
+      "name": "［仮］Ficha de pluma (látigo)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgQuaalsFeather]{Ficha de pluma}</p><p>@UUID[Compendium.dnd5e.actors24.Actor.dmgqftFloatingWh]{látigo flotante}</p>"
+    },
+    "dmgWindFan000000": {
+      "name": "［仮］Abanico de viento",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{Ráfaga de viento}</p><p>[[/r 1d5cs&gt;@item.uses.spent]]</p>"
+    },
+    "dmgWingedBoots00": {
+      "name": "［仮］Botas aladas",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "jKz5xLbftW2r0f3P": {
+          "name": "［仮］Alado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgWingsOfFlying": {
+      "name": "［仮］Alas voladoras",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/r 1d12]]</p>",
+      "effects": {
+        "JLR5JpSUgL3yYcvt": {
+          "name": "［仮］Alado",
+          "description": "<p>［日本語プレースホルダー］</p>"
+        }
+      }
+    },
+    "dmgWyvernPoison0": {
+      "name": "［仮］Veneno de wyvern",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgYellowElement": {
+      "name": "［仮］Gema elemental (diamante amarillo)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgElementalGem0]</p><p>@UUID[Compendium.dnd5e.actors24.Actor.mmEarthElemental]{Elemental de tierra}</p>"
+    },
+    "dmgcloBeltofGian": {
+      "name": "［仮］Cinturón de fuerza de gigante (nube)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</p>",
+      "effects": {
+        "dVP7XiBERjMWs7xK": {
+          "name": "［仮］Fuerza de Gigante de las Nubes"
+        }
+      }
+    },
+    "dmgfirBeltofGian": {
+      "name": "［仮］Cinturón de fuerza de gigante (fuego)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</p>",
+      "effects": {
+        "dVP7XiBERjMWs7xK": {
+          "name": "［仮］Fuerza de Gigante de Fuego"
+        }
+      }
+    },
+    "dmgfroBeltofGian": {
+      "name": "［仮］Cinturón de fuerza de gigante (escarcha)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</p>",
+      "effects": {
+        "dVP7XiBERjMWs7xK": {
+          "name": "［仮］Fuerza de Gigante de Escarcha"
+        }
+      }
+    },
+    "dmghilBeltofGian": {
+      "name": "［仮］Cinturón de fuerza de gigante (colina)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</p>",
+      "effects": {
+        "dLiEcoOg6cQcgIP8": {
+          "name": "［仮］Fuerza de Gigante de las Colinas"
+        }
+      }
+    },
+    "dmgspWaterfresh0": {
+      "name": "［仮］Agua, dulce (pinta)",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "dmgspWatersalt00": {
+      "name": "［仮］Agua, salada (pinta)"
+    },
+    "dmgstmBeltofGian": {
+      "name": "［仮］Cinturón de fuerza de gigante (tormenta)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</p>",
+      "effects": {
+        "dVP7XiBERjMWs7xK": {
+          "name": "［仮］Fuerza de Gigante de la Tormenta"
+        }
+      }
+    },
+    "dmgstoBeltofGian": {
+      "name": "［仮］Cinturón de fuerza de gigante (piedra)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.dmgBeltOfGiantSt]</p>",
+      "effects": {
+        "dVP7XiBERjMWs7xK": {
+          "name": "［仮］Fuerza de Gigante de Piedra"
+        }
+      }
+    },
+    "dmgsupBasicScrol": {
+      "name": "［仮］Pergamino"
+    },
+    "dmgsupRingofResi": {
+      "name": "［仮］Anillo"
+    },
+    "etKzfLUMWikSsi3R": {
+      "name": "［仮］Caja de yesca",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "gHOs5HRZJdnUwfng": {
+      "name": "［仮］Caja de yesca",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "gYKSyS7STTresmnS": {
+      "name": "［仮］Antorcha",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "iYwrPPLmuVD9eqfa": {
+      "name": "［仮］Abrojos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "HsbtDDdiWhk4d7WB": {
+          "name": "［仮］Ralentizado"
+        }
+      }
+    },
+    "jLcAY4Oph8ZEniG2": {
+      "name": "［仮］Toga",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "llmXULupnKVHUGuE": {
+      "name": "［仮］Raciones",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Malnutrition]</p>"
+    },
+    "nFFc8hnpFeiIhQWa": {
+      "name": "［仮］Raciones",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Malnutrition]</p>"
+    },
+    "nshr9PBVyB03T7wB": {
+      "name": "［仮］Agua bendita",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "oQRUfRQQjsMMXJhD": {
+      "name": "［仮］Disfraz",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbUnarmedStrike": {
+      "name": "［仮］Ataque sin armas",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[unarmedstrike]</p>",
+      "effects": {
+        "bdG1d6kwc7F8Gbfg": {
+          "name": "［仮］Agarrado"
+        },
+        "SfM8X3xktY0PR0Kz": {
+          "name": "［仮］Derribado"
+        }
+      }
+    },
+    "phbWaterpint0000": {
+      "name": "［仮］Agua (pinta)",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "phbafcCrystal000": {
+      "name": "［仮］Cristal",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Foco arcano (varía)}</p>"
+    },
+    "phbafcOrb0000000": {
+      "name": "［仮］Orbe",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Foco arcano (varía)}</p>"
+    },
+    "phbafcRod0000000": {
+      "name": "［仮］Vara",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Foco arcano (varía)}</p>"
+    },
+    "phbafcStaffalsoa": {
+      "name": "［仮］Bastón",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Foco arcano (varía)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastón (Quarterstaff)}</p>"
+    },
+    "phbafcWand000000": {
+      "name": "［仮］Varita",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Foco arcano (varía)}</p>"
+    },
+    "phbagAcid0000000": {
+      "name": "［仮］Ácido",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagAlchemistsF": {
+      "name": "［仮］Fuego de alquimista",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 1d4 type=fire]]</p><p>&amp;Reference[burning]</p>",
+      "effects": {
+        "HL12olRyPOCmmMQ5": {
+          "name": "［仮］Ardiendo.",
+          "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[burning]</p>"
+        }
+      }
+    },
+    "phbagAmmunitionV": {
+      "name": "［仮］Munición (varía)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Flechas}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Carcaj}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoBolts00000]{Virotes}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCaseCrossbo]{Estuche para virotes de ballesta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoBulletsFir]{Balas, arma de fuego}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Faltriquera}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoBulletsSli]{Balas, honda}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Faltriquera}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoNeedles000]{Agujas}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Faltriquera}</p>"
+    },
+    "phbagAntitoxin00": {
+      "name": "［仮］Antitoxina",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "DzWVacNiq6ggXbU9": {
+          "name": "［仮］Antitoxina"
+        }
+      }
+    },
+    "phbagArcaneFocus": {
+      "name": "［仮］Foco arcano (varía)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcCrystal000]{Cristal}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcOrb0000000]{Orbe}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcRod0000000]{Vara}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Bastón}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastón (Quarterstaff)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbafcWand000000]{Varita}</p>"
+    },
+    "phbagBackpack000": {
+      "name": "［仮］Mochila",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagBallBearing": {
+      "name": "［仮］Bolas de acero",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Prone]</p>",
+      "activities": {
+        "FCoYqKd4jqXjHFNN": {
+          "name": "［仮］Esparcir bolas de acero"
+        },
+        "IKk7iQcYsjxDfnmk": {
+          "name": "［仮］Recoger bolas de acero"
+        }
+      },
+      "effects": {
+        "Tripped": {
+          "name": "［仮］Derribado"
+        },
+        "zW4roNKVL8HcoNwV": {
+          "name": "［仮］Tripped"
+        }
+      }
+    },
+    "phbagBarrel00000": {
+      "name": "［仮］Barril",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagBasket00000": {
+      "name": "［仮］Cesta",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagBedroll0000": {
+      "name": "［仮］Rollo de cama",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000]{Gameplay Toolbox}</p>"
+    },
+    "phbagBell0000000": {
+      "name": "［仮］Campana",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagBlanket0000": {
+      "name": "［仮］Manta",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.xgLA30rErlkjIPAK]{Efectos ambientales}</p>"
+    },
+    "phbagBlockandTac": {
+      "name": "［仮］Polipasto",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagBook0000000": {
+      "name": "［仮］Libro",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagBottleGlass": {
+      "name": "［仮］Botella de cristal",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagBucket00000": {
+      "name": "［仮］Cubo",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagBurglarsPac": {
+      "name": "［仮］Mochila de ladrón",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{Mochila}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBallBearing]{Bolas de acero}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBell0000000]{Campana}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCandle00000]{Vela}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{Palanca}</p><p>@UUID[Compendium.dnd5e.items.Item.wjHtGnd05SPdURqE]{Farol con capucha}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{Aceite}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{Raciones}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{Cuerda}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{Caja de yesca}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagWaterskin00]{Odre}</p>"
+    },
+    "phbagCaltrops000": {
+      "name": "［仮］Abrojos",
+      "description": "<p>［日本語プレースホルダー］</p>",
+      "effects": {
+        "HsbtDDdiWhk4d7WB": {
+          "name": "［仮］Ralentizado"
+        }
+      }
+    },
+    "phbagCandle00000": {
+      "name": "［仮］Vela",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagCantripScro": {
+      "name": "［仮］Pergamino de conjuro (truco)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagSpellScroll]{Pergamino de conjuro, nivel 1}</p>"
+    },
+    "phbagCaseCrossbo": {
+      "name": "［仮］Estuche para virotes de ballesta",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagCaseMaporSc": {
+      "name": "［仮］Estuche para mapas o pergaminos",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagChain000000": {
+      "name": "［仮］Cadena",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Grappled]</p><p>&amp;Reference[Incapacitated]</p><p>&amp;Reference[Restrained]</p><p>&amp;Reference[Restrained]</p>"
+    },
+    "phbagChest000000": {
+      "name": "［仮］Cofre",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagClimbersKit": {
+      "name": "［仮］Equipo de escalada",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagClothesFine": {
+      "name": "［仮］Ropa fina",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagClothesTrav": {
+      "name": "［仮］Ropa de viajero",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagComponentPo": {
+      "name": "［仮］Bolsa de componentes",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagCostume0000": {
+      "name": "［仮］Disfraz",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagCrowbar0000": {
+      "name": "［仮］Palanca",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagDiplomatsPa": {
+      "name": "［仮］Mochila de diplomático",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagChest000000]{Cofre}</p><p>@UUID[Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi]{Ropa fina}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagInk00000000]{Tinta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagInkPen00000]{Pluma de tinta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagLamp0000000]{Lámpara}</p><p>@UUID[Compendium.dnd5e.items.Item.5mIeX824uMklU3xq]{Estuches para mapas o pergaminos}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{Aceite}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPaper000000]{Papel}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergamino}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPerfume0000]{Perfume}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{Caja de yesca}</p>"
+    },
+    "phbagDruidicFocu": {
+      "name": "［仮］Foco druídico (varía)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbdfcSprigofmis]{Ramita de muérdago}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbdfcWoodenstaf]{Bastón de madera}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastón (Quarterstaff)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbdfcYewwand000]{Varita de tejo}</p>"
+    },
+    "phbagDungeoneers": {
+      "name": "［仮］Mochila de explorador de mazmorras",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{Mochila}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCaltrops000]{Abrojos}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{Palanca}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{Aceite}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{Raciones}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{Cuerda}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{Caja de yesca}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTorch000000]{Antorcha}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagWaterskin00]{Odre}</p>"
+    },
+    "phbagEntertainer": {
+      "name": "［仮］Mochila de artista",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{Mochila}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBedroll0000]{Rollo de cama}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBell0000000]{Campana}</p><p>@UUID[Compendium.dnd5e.items.Item.UkWdyJYQTfVX2cJW]{Farol de ojo de buey}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCostume0000]{Disfraz}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagMirror00000]{Espejo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{Aceite}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{Raciones}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{Caja de yesca}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagWaterskin00]{Odre}</p>"
+    },
+    "phbagExplorersPa": {
+      "name": "［仮］Mochila de explorador",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{Mochila}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBedroll0000]{Rollo de cama}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{Aceite}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{Raciones}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{Cuerda}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{Caja de yesca}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTorch000000]{Antorcha}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagWaterskin00]{Odre}</p>"
+    },
+    "phbagFlask000000": {
+      "name": "［仮］Frasco",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagGrapplingHo": {
+      "name": "［仮］Garfio",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{Cuerda}</p>"
+    },
+    "phbagHealersKit0": {
+      "name": "［仮］Botiquín",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagHolySymbolV": {
+      "name": "［仮］Símbolo sagrado (varía)",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbhsyAmuletworn]{Amuleto}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbhsyEmblemborn]{Emblema}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbhsyReliquaryh]{Relicario}</p>"
+    },
+    "phbagHolyWater00": {
+      "name": "［仮］Agua bendita",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagHuntingTrap": {
+      "name": "［仮］Trampa de caza",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 1 type=piercing]]</p>",
+      "effects": {
+        "9jl46RZ5GOjs9QlJ": {
+          "name": "［仮］Atrapado"
+        }
+      }
+    },
+    "phbagInk00000000": {
+      "name": "［仮］Tinta",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagInkPen00000": {
+      "name": "［仮］Pluma de tinta",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagJug00000000": {
+      "name": "［仮］Jarra",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagLadder00000": {
+      "name": "［仮］Escalera",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagLamp0000000": {
+      "name": "［仮］Lámpara",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{Aceite}</p>"
+    },
+    "phbagLanternBull": {
+      "name": "［仮］Farol de ojo de buey",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagLanternHood": {
+      "name": "［仮］Farol con capucha",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagLock0000000": {
+      "name": "［仮］Candado",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbtulThievesToo]{Herramientas de ladrón}</p><p>[[/tool thief dex 15]]</p>"
+    },
+    "phbagMagnifyingG": {
+      "name": "［仮］Lupa",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagManacles000": {
+      "name": "［仮］Grilletes",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Grappled]</p><p>&amp;Reference[Incapacitated]</p><p>&amp;Reference[Restrained]</p><p>&amp;Reference[Restrained]</p><p>[[/tool thief dex 15]]</p>",
+      "effects": {
+        "hKJK8c3uwhFNdn5m": {
+          "name": "［仮］Con Grilletes"
+        }
+      }
+    },
+    "phbagMap00000000": {
+      "name": "［仮］Mapa",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagMirror00000": {
+      "name": "［仮］Espejo",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagNet00000000": {
+      "name": "［仮］Red",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Restrained]</p><p>[[/skill ath 10]]</p>",
+      "effects": {
+        "67ofG0FVqrrkAHKa": {
+          "name": "［仮］Atrapado en la Red"
+        }
+      }
+    },
+    "phbagOil00000000": {
+      "name": "［仮］Aceite",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 5 type=fire]]</p>"
+    },
+    "phbagPaper000000": {
+      "name": "［仮］Papel",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagParchment00": {
+      "name": "［仮］Pergamino",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagPerfume0000": {
+      "name": "［仮］Perfume",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagPoisonBasic": {
+      "name": "［仮］Veneno básico",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagPole0000000": {
+      "name": "［仮］Pértiga",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagPotIron0000": {
+      "name": "［仮］Olla de hierro",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagPotionofHea": {
+      "name": "［仮］Poción de curación",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagPouch000000": {
+      "name": "［仮］Faltriquera",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagPriestsPack": {
+      "name": "［仮］Mochila de sacerdote",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{Mochila}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBlanket0000]{Manta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagHolyWater00]{Agua bendita}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagLamp0000000]{Lámpara}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{Raciones}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Toga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{Caja de yesca}</p>"
+    },
+    "phbagQuiver00000": {
+      "name": "［仮］Carcaj",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagRamPortable": {
+      "name": "［仮］Ariete portátil",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagRations0000": {
+      "name": "［仮］Raciones",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Malnutrition]</p>"
+    },
+    "phbagRobe0000000": {
+      "name": "［仮］Toga",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagRope0000000": {
+      "name": "［仮］Cuerda",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Grappled]</p><p>&amp;Reference[Incapacitated]</p><p>&amp;Reference[Restrained]</p>"
+    },
+    "phbagSack0000000": {
+      "name": "［仮］Saco",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagScholarsPac": {
+      "name": "［仮］Mochila de erudito",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{Mochila}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{Libro}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagInk00000000]{Tinta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagInkPen00000]{Pluma de tinta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagLamp0000000]{Lámpara}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{Aceite}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergamino}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{Caja de yesca}</p>"
+    },
+    "phbagShovel00000": {
+      "name": "［仮］Pala",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagSignalWhist": {
+      "name": "［仮］Silbato de señales",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagSpellScroll": {
+      "name": "［仮］Pergamino de conjuro, nivel 1",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCantripScro]{Pergamino de conjuro (truco)}</p>"
+    },
+    "phbagSpikesIron0": {
+      "name": "［仮］Clavos de hierro",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagSpyglass100": {
+      "name": "［仮］Catalejo",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagString00000": {
+      "name": "［仮］Cordel",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagTent0000000": {
+      "name": "［仮］Tienda de campaña",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagTinderbox00": {
+      "name": "［仮］Caja de yesca",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagTorch000000": {
+      "name": "［仮］Antorcha",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagVial0000000": {
+      "name": "［仮］Vial",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbagWaterskin00": {
+      "name": "［仮］Odre",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[dehydration]</p>"
+    },
+    "phbamoArrows0000": {
+      "name": "［仮］Flechas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Carcaj}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAmmunitionV]{Munición (varía)}</p>"
+    },
+    "phbamoBolts00000": {
+      "name": "［仮］Virotes",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCaseCrossbo]{Estuche para virotes de ballesta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAmmunitionV]{Munición (varía)}</p>"
+    },
+    "phbamoBulletsFir": {
+      "name": "［仮］Balas, arma de fuego",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Faltriquera}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAmmunitionV]{Munición (varía)}</p>"
+    },
+    "phbamoBulletsSli": {
+      "name": "［仮］Balas, honda",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Faltriquera}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAmmunitionV]{Munición (varía)}</p>"
+    },
+    "phbamoNeedles000": {
+      "name": "［仮］Agujas",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Faltriquera}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAmmunitionV]{Munición (varía)}</p>"
+    },
+    "phbarmBreastplat": {
+      "name": "［仮］Coraza"
+    },
+    "phbarmChainMail0": {
+      "name": "［仮］Cota de malla"
+    },
+    "phbarmChainShirt": {
+      "name": "［仮］Camisote de malla"
+    },
+    "phbarmHalfPlateA": {
+      "name": "［仮］Armadura media"
+    },
+    "phbarmHideArmor0": {
+      "name": "［仮］Armadura de pieles"
+    },
+    "phbarmLeatherArm": {
+      "name": "［仮］Armadura de cuero"
+    },
+    "phbarmPaddedArmo": {
+      "name": "［仮］Armadura acolchada"
+    },
+    "phbarmPlateArmor": {
+      "name": "［仮］Armadura de placas"
+    },
+    "phbarmRingMail00": {
+      "name": "［仮］Armadura de anillas"
+    },
+    "phbarmScaleMail0": {
+      "name": "［仮］Cota de escamas"
+    },
+    "phbarmShield0000": {
+      "name": "［仮］Escudo",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbarmSplintArmo": {
+      "name": "［仮］Armadura de bandas"
+    },
+    "phbarmStuddedLea": {
+      "name": "［仮］Armadura de cuero tachonado"
+    },
+    "phbdfcSprigofmis": {
+      "name": "［仮］Ramita de muérdago",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagDruidicFocu]{Foco druídico (varía)}</p>"
+    },
+    "phbdfcWoodenstaf": {
+      "name": "［仮］Bastón de madera",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagDruidicFocu]{Foco druídico (varía)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastón (Quarterstaff)}</p>"
+    },
+    "phbdfcYewwand000": {
+      "name": "［仮］Varita de tejo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagDruidicFocu]{Foco druídico (varía)}</p>"
+    },
+    "phbgstDice000000": {
+      "name": "［仮］Dados",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbgstDragonches": {
+      "name": "［仮］Ajedrez dracónico",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbgstPlayingcar": {
+      "name": "［仮］Cartas de juego",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbgstThreedrago": {
+      "name": "［仮］Apuesta de tres dragones",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbhsyAmuletworn": {
+      "name": "［仮］Amuleto",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Símbolo sagrado (varía)}</p>"
+    },
+    "phbhsyEmblemborn": {
+      "name": "［仮］Emblema",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Símbolo sagrado (varía)}</p>"
+    },
+    "phbhsyReliquaryh": {
+      "name": "［仮］Relicario",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Símbolo sagrado (varía)}</p>"
+    },
+    "phbmusBagpipes00": {
+      "name": "［仮］Gaita",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmusDrum000000": {
+      "name": "［仮］Tambor",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmusDulcimer00": {
+      "name": "［仮］Dulcémele",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmusFlute00000": {
+      "name": "［仮］Flauta",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmusHorn000000": {
+      "name": "［仮］Cuerno",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmusLute000000": {
+      "name": "［仮］Laúd",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmusLyre000000": {
+      "name": "［仮］Lira",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmusPanflute00": {
+      "name": "［仮］Flauta de pan",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmusShawm00000": {
+      "name": "［仮］Chirimía",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbmusViol000000": {
+      "name": "［仮］Viola",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbtulAlchemists": {
+      "name": "［仮］Suministros de alquimista",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAcid0000000]{Ácido}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAlchemistsF]{Fuego de alquimista}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagComponentPo]{Bolsa de componentes}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{Aceite}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPaper000000]{Papel}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPerfume0000]{Perfume}</p>"
+    },
+    "phbtulBrewersSup": {
+      "name": "［仮］Suministros de cervecero",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAntitoxin00]{Antitoxina}</p>"
+    },
+    "phbtulCalligraph": {
+      "name": "［仮］Suministros de calígrafo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagInk00000000]{Tinta}</p>"
+    },
+    "phbtulCarpenters": {
+      "name": "［仮］Herramientas de carpintero",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepClub000000]{Garrote}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatclub0]{Garrote grande}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastón (Quarterstaff)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBarrel00000]{Barril}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagChest000000]{Cofre}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagLadder00000]{Escalera}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPole0000000]{Pértiga}</p><p>@UUID[Compendium.dnd5e.items.Item.srTRzwTfWKO5opOo]{Ariete portátil}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTorch000000]{Antorcha}</p>"
+    },
+    "phbtulCartograph": {
+      "name": "［仮］Herramientas de cartógrafo",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagMap00000000]{Mapa}</p>"
+    },
+    "phbtulCobblersTo": {
+      "name": "［仮］Herramientas de zapatero",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagClimbersKit]{Equipo de escalada}</p>"
+    },
+    "phbtulCooksUtens": {
+      "name": "［仮］Utensilios de cocina",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{Raciones}</p>"
+    },
+    "phbtulDisguiseKi": {
+      "name": "［仮］Kit de disfraz",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCostume0000]{Disfraz}</p>"
+    },
+    "phbtulForgeryKit": {
+      "name": "［仮］Kit de falsificación",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbtulGlassblowe": {
+      "name": "［仮］Herramientas de soplador de vidrio",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.items.Item.HZp69hhyNZUUCipF]{Botella de vidrio}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagMagnifyingG]{Lupa}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagSpyglass100]{Catalejo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagVial0000000]{Vial}</p>"
+    },
+    "phbtulHerbalismK": {
+      "name": "［仮］Kit de herboristería",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAntitoxin00]{Antitoxina}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCandle00000]{Vela}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagHealersKit0]{Botiquín}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPotionofHea]{Poción de curación}</p>"
+    },
+    "phbtulJewelersTo": {
+      "name": "［仮］Herramientas de joyero",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbtulLeatherwor": {
+      "name": "［仮］Herramientas de peletero",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepSling00000]{Honda}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepWhip000000]{Látigo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmHideArmor0]{Armadura de pieles}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{Armadura de cuero}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmStuddedLea]{Armadura de cuero tachonado}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{Mochila}</p><p>@UUID[Compendium.dnd5e.items.Item.eJtPBiZtr2pp6ynt]{Carcaj de virotes}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCaseMaporSc]{Estuche para mapas o pergaminos}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{Pergamino}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Faltriquera}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Carcaj}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagWaterskin00]{Odre}</p>"
+    },
+    "phbtulMasonsTool": {
+      "name": "［仮］Herramientas de albañil",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBlockandTac]{Polipasto}</p>"
+    },
+    "phbtulNavigators": {
+      "name": "［仮］Herramientas de navegante",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbtulPaintersSu": {
+      "name": "［仮］Suministros de pintor",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbtulPoisonersK": {
+      "name": "［仮］Kit de envenenador",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagPoisonBasic]{Veneno básico}</p>"
+    },
+    "phbtulPottersToo": {
+      "name": "［仮］Herramientas de alfarero",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagJug00000000]{Jarra}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagLamp0000000]{Lámpara}</p>"
+    },
+    "phbtulSmithsTool": {
+      "name": "［仮］Herramientas de herrero",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBallBearing]{Bolas de acero}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBucket00000]{Cubo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCaltrops000]{Abrojos}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagChain000000]{Cadena}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{Palanca}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoBulletsFir]{Balas, arma de fuego}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagGrapplingHo]{Garfio}</p><p>@UUID[Compendium.dnd5e.items.Item.M8xM8BLK4tpUayEE]{Olla de hierro}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagSpikesIron0]{Clavos de hierro}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoBulletsSli]{Balas, honda}</p>"
+    },
+    "phbtulThievesToo": {
+      "name": "［仮］Herramientas de ladrón",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "phbtulTinkersToo": {
+      "name": "［仮］Herramientas de calderero",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepMusket0000]{Mosquete}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepPistol0000]{Pistola}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBell0000000]{Campana}</p><p>@UUID[Compendium.dnd5e.items.Item.UkWdyJYQTfVX2cJW]{Farol de ojo de buey}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagFlask000000]{Frasco}</p><p>@UUID[Compendium.dnd5e.items.Item.wjHtGnd05SPdURqE]{Farol encapuchado}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagHuntingTrap]{Trampa de caza}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagLock0000000]{Candado}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagManacles000]{Grilletes}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagMirror00000]{Espejo}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagShovel00000]{Pala}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagSignalWhist]{Silbato de señales}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{Caja de yesca}</p>"
+    },
+    "phbtulWeaversToo": {
+      "name": "［仮］Herramientas de tejedor",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbarmPaddedArmo]{Armadura acolchada}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBasket00000]{Cesta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBedroll0000]{Rollo de cama}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagBlanket0000]{Manta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagClothesFine]{Ropa fina}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagNet00000000]{Red}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{Toga}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{Cuerda}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagSack0000000]{Saco}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagString00000]{Cordel}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagTent0000000]{Tienda de campaña}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagClothesTrav]{Ropa de viajero}</p>"
+    },
+    "phbtulWoodcarver": {
+      "name": "［仮］Herramientas de tallista de madera",
+      "description": "<p>［日本語プレースホルダー］</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepClub000000]{Garrote}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatclub0]{Garrote grande}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{Bastón (Quarterstaff)}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Flechas}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoBolts00000]{Virotes}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagInkPen00000]{Pluma de tinta}</p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbamoNeedles000]{Agujas}</p>"
+    },
+    "phbwepBattleaxe0": {
+      "name": "［仮］Hacha de batalla"
+    },
+    "phbwepBlowgun000": {
+      "name": "［仮］Cerbatana"
+    },
+    "phbwepClub000000": {
+      "name": "［仮］Garrote"
+    },
+    "phbwepDagger0000": {
+      "name": "［仮］Daga"
+    },
+    "phbwepDart000000": {
+      "name": "［仮］Dardo"
+    },
+    "phbwepFlail00000": {
+      "name": "［仮］Mayal"
+    },
+    "phbwepGlaive0000": {
+      "name": "［仮］Guja"
+    },
+    "phbwepGreataxe00": {
+      "name": "［仮］Hacha a dos manos"
+    },
+    "phbwepGreatclub0": {
+      "name": "［仮］Garrote grande"
+    },
+    "phbwepGreatsword": {
+      "name": "［仮］Espadón"
+    },
+    "phbwepHalberd000": {
+      "name": "［仮］Alabarda"
+    },
+    "phbwepHandCrossb": {
+      "name": "［仮］Ballesta de mano"
+    },
+    "phbwepHandaxe000": {
+      "name": "［仮］Hacha de mano"
+    },
+    "phbwepHeavyCross": {
+      "name": "［仮］Ballesta pesada"
+    },
+    "phbwepJavelin000": {
+      "name": "［仮］Jabalina",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/attack extended]]</p><p>[[/damage extended]]</p>"
+    },
+    "phbwepLance00000": {
+      "name": "［仮］Lanza de caballería"
+    },
+    "phbwepLightCross": {
+      "name": "［仮］Ballesta ligera"
+    },
+    "phbwepLightHamme": {
+      "name": "［仮］Martillo ligero"
+    },
+    "phbwepLongbow000": {
+      "name": "［仮］Arco largo"
+    },
+    "phbwepLongsword0": {
+      "name": "［仮］Espada larga"
+    },
+    "phbwepMace000000": {
+      "name": "［仮］Maza"
+    },
+    "phbwepMaul000000": {
+      "name": "［仮］Gran maza"
+    },
+    "phbwepMorningsta": {
+      "name": "［仮］Lucero del alba"
+    },
+    "phbwepMusket0000": {
+      "name": "［仮］Mosquete"
+    },
+    "phbwepPike000000": {
+      "name": "［仮］Pica"
+    },
+    "phbwepPistol0000": {
+      "name": "［仮］Pistola"
+    },
+    "phbwepQuartersta": {
+      "name": "［仮］Bastón (Quarterstaff)"
+    },
+    "phbwepRapier0000": {
+      "name": "［仮］Estoque"
+    },
+    "phbwepScimitar00": {
+      "name": "［仮］Cimitarra"
+    },
+    "phbwepShortbow00": {
+      "name": "［仮］Arco corto"
+    },
+    "phbwepShortsword": {
+      "name": "［仮］Espada corta"
+    },
+    "phbwepSickle0000": {
+      "name": "［仮］Hoz"
+    },
+    "phbwepSling00000": {
+      "name": "［仮］Honda"
+    },
+    "phbwepSpear00000": {
+      "name": "［仮］Lanza"
+    },
+    "phbwepTrident000": {
+      "name": "［仮］Tridente"
+    },
+    "phbwepWarPick000": {
+      "name": "［仮］Pico de guerra"
+    },
+    "phbwepWarhammer0": {
+      "name": "［仮］Martillo de guerra"
+    },
+    "phbwepWhip000000": {
+      "name": "［仮］Látigo"
+    },
+    "phiPN9UzkXk3i5xh": {
+      "name": "［仮］Libro",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "pjxpIVbJEfOvM240": {
+      "name": "［仮］Ropa fina",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "q6nVEb4XnTWxqA81": {
+      "name": "［仮］Aceite",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 5 type=fire]]</p>"
+    },
+    "rIuY5ZDJh6ctfUwG": {
+      "name": "［仮］Yesquero",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "rZATMqE6y9uD3uzz": {
+      "name": "［仮］Papel",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "rvz6gQc3OcOMgIQz": {
+      "name": "［仮］Palanca",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "rwITntQ6OAy0neX8": {
+      "name": "［仮］Aceite",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 5 type=fire]]</p>"
+    },
+    "ts2DfyhdfsR092Td": {
+      "name": "［仮］Vela",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "uBvsyY44RP4LJLzp": {
+      "name": "［仮］Pluma de tinta",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "vi0j4PYnO596a2L1": {
+      "name": "［仮］Tinta",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "x8jC9e00t4cUYiKR": {
+      "name": "［仮］Cuerda",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Grappled]</p><p>&amp;Reference[Incapacitated]</p><p>&amp;Reference[Restrained]</p>"
+    },
+    "x9BzTUcsOj6K6OJE": {
+      "name": "［仮］Pluma de tinta",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "xP6OWuEaxQbDUfJV": {
+      "name": "［仮］Raciones",
+      "description": "<p>［日本語プレースホルダー］</p><p>&amp;Reference[Malnutrition]</p>"
+    },
+    "yoRKNd2QddQp1XuX": {
+      "name": "［仮］Perfume",
+      "description": "<p>［日本語プレースホルダー］</p>"
+    },
+    "dmgManualOfGolem": {
+      "name": "［仮］Manual de gólems",
+      "description": "<p>［日本語プレースホルダー］</p><p>[[/damage 6d6 type=psychic]]</p><p>@Embed[Compendium.dnd5e.tables24.RollTable.dmgManualOfGolem rollable]</p>"
+    }
+  }
+}

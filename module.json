@@ -1,0 +1,74 @@
+{
+  "id": "translate-dnd5e-sdr2-ja",
+  "title": "D&D 5e SRD 2024 Japanese Translation (Babele)",
+  "description": "Japanese translation for the official D&D 5e SRD 2024 compendiums using Babele. Includes structured mappings, activities, effects, and converters. Japanese body text is currently placeholder.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351"
+  },
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ja",
+      "name": "日本語",
+      "path": "lang/ja.json"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "manifest": "https://raw.githubusercontent.com/foundryvtt/dnd5e/master/system.json",
+        "compatibility": {
+          "minimum": "5.2.1",
+          "verified": "5.2.5"
+        },
+        "type": "system"
+      }
+    ],
+    "requires": [
+      {
+        "id": "babele",
+        "type": "module",
+        "manifest": "https://gitlab.com/riccisi/foundryvtt-babele/raw/master/module/module.json",
+        "compatibility": {
+          "minimum": "2.7.5",
+          "verified": "2.7.5"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "dnd-monster-manual",
+        "type": "module",
+        "manifest": "https://foundryvtt.com/packages/dnd-monster-manual",
+        "compatibility": {
+          "minimum": "1.3.0",
+          "verified": "1.3.0"
+        },
+        "reason": "Optional but recommended to resolve external embeds in dnd5e.content24."
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/converters.js",
+    "scripts/babele-register.js"
+  ],
+  "authors": [
+    {
+      "name": "mantanikenichi"
+    }
+  ],
+  "url": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja",
+  "manifest": "https://raw.githubusercontent.com/mantanikenichi/translate-dnd5e-sdr2-ja/main/module.json",
+  "download": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja/releases/latest/download/translate-dnd5e-sdr2-ja.zip",
+  "bugs": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja/issues",
+  "readme": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja/blob/main/README.md",
+  "changelog": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja/releases",
+  "license": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja/blob/main/LICENSE"
+}
