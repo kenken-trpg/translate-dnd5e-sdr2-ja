@@ -19,7 +19,14 @@ Foundry VTT の **dnd5e** システム向け、公式 **D&D 5e SRD 5.2.x (2024 �
 
 実装はスペイン語版 [translate-dnd5e-sdr2-es](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-sdr2-es) を参考にした **Babele** 構成です。
 
-> **注意:** `monsterfeatures24` の名称は2014公式対訳表で一部補完済み（本文は未）。未ヒット条目・装備の一部区画などはプレースホルダーのまま。一括適用は `apply_srd2024_ja.py` / `apply_glossary_jp.py` を参照。Babele の `folders` は英語のまま、日本語フォルダ名は `lang/folders-ja.json`。
+> **注意:** SRD/PHB/DMG 由来の日本語を一括適用済み（`apply_srd2024_ja.py`）。Babele の `folders` は英語 identity のまま。`lang/folders-ja.json` は将来のフォルダ日本語表示用で、**現時点では module 未配線・UI には未反映**です。`@UUID[...]{…}` の非CJK カスタムラベルは apply 時に除去します。
+
+### monsterfeatures24 の方針（固定）
+
+- **(a)** 現状は **英語のまま**（名称・本文とも）。SRD/PHB/DMG 側に `monsterfeatures24` 相当の JA パックが無いため一括適用対象外。
+- **(c)** 将来、対応する日本語ソースパックが用意できた時点で apply パイプラインに追加する（それまで無理に 2014 用語集だけで本文を作らない）。
+
+未マッチの装備（Spell Scroll レベル別、バッグ内 Pouch など）は PHB/DMG 残り JSON にもキーが無く、用語集のパターン補完かローカル上書きが必要です。詳細は `dev-tools/reports/unmatched_fillability.md`。
 
 ---
 
@@ -29,7 +36,7 @@ Foundry VTT の **dnd5e** システム向け、公式 **D&D 5e SRD 5.2.x (2024 �
 - Spells (`dnd5e.spells24`)
 - Feats (`dnd5e.feats24`)
 - Equipment (`dnd5e.equipment24`)
-- Monster Features (`dnd5e.monsterfeatures24`)
+- Monster Features (`dnd5e.monsterfeatures24`) — 上記方針どおり英語のまま
 - Actors (`dnd5e.actors24`)
 - Origins (`dnd5e.origins24`)
 - Tables (`dnd5e.tables24`)
@@ -48,9 +55,27 @@ Foundry VTT の **dnd5e** システム向け、公式 **D&D 5e SRD 5.2.x (2024 �
 ## インストール（開発）
 
 1. 本リポジトリを Foundry の `Data/modules/translate-dnd5e-sdr2-ja` に配置
-2. モジュール一覧で有効化
+2. モジュール一覧で有効化（**Babele** も有効）
 3. Foundry の言語を **日本語 (ja)** に設定
 4. Babele がコンペンディアムを差し替えることを確認
+
+### 実機スモーク（手動）
+
+エージェント環境からは Foundry UI を起動できないため、ローカルで以下を確認する。
+
+1. 世界を開き、言語 `ja` + Babele + 本モジュールが有効
+2. Compendium **Classes** から任意クラスを1つ開き、名前・特徴説明が日本語であること
+3. **Spells** から任意呪文を1つ開き、名前・本文・materials が破綻していないこと
+4. **Actors** からモンスター1体とプレメイド英雄1体を開き、名前／biography／埋め込みアイテム名を確認
+5. コンソールに Babele / converter の Traceback が無いこと
+
+品質ゲート（CLI）:
+
+```bash
+.venv/bin/python dev-tools/buildScripts/apply_srd2024_ja.py --verify-only
+```
+
+プレースホルダー・`name`/`tokenName` の余分な空白・非CJK の `@UUID[...]{label}` が残っていると失敗します。
 
 ---
 

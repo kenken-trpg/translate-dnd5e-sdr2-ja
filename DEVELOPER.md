@@ -6,7 +6,8 @@
 - Preserve Foundry macros (`@UUID`, `@Embed`, `&Reference`, inline rolls)
 - Keep translations resilient to upstream dnd5e updates
 - Prefer *mapping-first* + *converter-second* for maintainability
-- Keep Babele `folders` in English; Japanese folder labels live in `lang/folders-ja.json`
+- Keep Babele `folders` in English (identity map)
+- `lang/folders-ja.json` is a **future** Japanese folder-label table — not wired to `module.json` / Babele yet; do not expect it to affect Foundry UI today
 
 ## Converters
 
@@ -39,13 +40,17 @@ JA sources (read-only under `SRD2024_DIR`):
 
 Per pack, sources are merged by English entry key (SRD → PHB → DMG; later overlays duplicates). Mapping to our Babele `_id` keys uses dnd5e YAML, same as before.
 
-Quality guards (apply_srd2024_ja.py ≥ 1.3.1):
+Quality guards (apply_srd2024_ja.py ≥ 1.3.5):
 
 - Short English names: exact / normalized match only
 - Known bad upstream labels (`Cardinal Directions`→`枢機卿の*`) fall back to English
 - Pack overrides: creature `Tough` → `タフ` (feat Tough stays 追加HP)
 - Nested accidental actor blobs under entries are stripped
-- `folders-ja` override: `Appendices` → `付録`
+- `name` / `tokenName` are `.strip()`'d (drop upstream newlines / padding)
+- `@UUID[...]{label}`: drop non-CJK custom labels (Spanish scaffold residue); keep Japanese labels
+- Pattern names: `Spell Scroll, Nth Level` → `呪文の巻物（Nレベル）`
+- content24 journals without YAML `_id`: match srd JA by page English keys (e.g. How to Use a Monster)
+- `folders-ja` file override only: `Appendices` → `付録` (table still unused at runtime)
 
 ```bash
 python3 -m venv .venv
@@ -62,10 +67,10 @@ export DND5E_SOURCE_DIR=/path/to/dnd5e/packs/_source
 Outputs:
 
 - `compendium/dnd5e.*.json` — Babele translations (`folders` stay English)
-- `lang/folders-ja.json` — Japanese folder label table (separate)
+- `lang/folders-ja.json` — **future** folder-label table (written/updated by pipelines; not registered in the module yet)
 - `dev-tools/reports/apply_srd2024_ja_report.json`
 
-Unmatched entries (heroes, Ice Knife, etc.) and `monsterfeatures24` remain placeholders.
+Unmatched entries (heroes, some equipment, etc.) may keep English names. `monsterfeatures24` has no srd2024/PHB/DMG JA pack (glossary/English only).
 
 ## Applying 2014 official JP glossary
 
@@ -84,7 +89,7 @@ export DND5E_SOURCE_DIR=/path/to/dnd5e/packs/_source
 What it does (deterministic, exact match only):
 
 - Fill `［仮］…` entry / item / page names when YAML English has a glossary hit
-- Fill empty `lang/folders-ja.json` values
+- Fill empty values in `lang/folders-ja.json` (future table only; not runtime-wired)
 - Does **not** overwrite already-translated Japanese from srd2024
 - Does **not** invent description prose
 
@@ -114,3 +119,28 @@ Lookup order (deterministic):
 4. Optional Spanish babel descriptions: number fingerprint only (never copies Spanish text)
 
 Report: `dev-tools/reports/restore_english_from_source_report.json`
+
+## Quality gate (`--verify-only`)
+
+`apply_srd2024_ja.py --verify-only` **fails** (exit 1) when any compendium pack still has:
+
+- `［仮］` / `［日本語プレースホルダー］`
+- `name` / `tokenName` with leading/trailing whitespace
+- `@UUID[...]{label}` whose label has no CJK (Spanish/English hard labels)
+
+English names without placeholders (intentional unmatched / monsterfeatures24) are allowed.
+
+## Unmatched fillability
+
+See `dev-tools/reports/unmatched_fillability.md`.
+
+Summary:
+
+- Remaining **DMG_1 / DMG_4 / DMG_5** JA files are bastions/maps/features — they do **not** fill Spell Scroll / Pouch gaps.
+- Spell Scroll levels + bag Pouches: glossary pattern only (no English keys in PHB/DMG packs).
+- Hero premade **names** already JA via glossary; full entry JA blobs are absent upstream.
+- `mmMonsterManual1` / “How to Use a Monster” **is** in srd2024 (`モンスターの使い方`) but lacks YAML `_id` in free `content24` — needs catalog/page-key match.
+
+## tables24 `id_guess` audit (2026-07-25)
+
+All currently shipped table titles that differ from English YAML look like legitimate Japanese (e.g. Confusion Behavior → コンフュージョン時の行動, Trinkets → 珍品奇品). No false “枢機卿”-style mismatches found in the live `dnd5e.tables24.json`. The 7 `mm*` tables listed as unmatched still carry prior Japanese titles and should not be force-rematched from unused DMG files.
