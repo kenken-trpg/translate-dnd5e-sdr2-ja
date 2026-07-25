@@ -28,8 +28,10 @@ export function actorFullById(actor, translation) {
         actor.system.details.biography.value = bio;
     }
 
-    // --- 3) Prototype token name (opcional pero útil)
-    const tTokenName = translation?.prototypeToken?.name;
+    // --- 3) Prototype token name (Babele tokenName or nested prototypeToken.name)
+    const tTokenName =
+        (typeof translation?.tokenName === "string" ? translation.tokenName : null) ??
+        translation?.prototypeToken?.name;
     if (typeof tTokenName === "string") {
         actor.prototypeToken = actor.prototypeToken ?? {};
         actor.prototypeToken.name = tTokenName;
