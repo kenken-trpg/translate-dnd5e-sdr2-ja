@@ -290,7 +290,7 @@
       "materials": "食べ物の一切れ"
     },
     "phbsplAnimalShap": {
-      "name": " アニマル・シェイプス",
+      "name": "アニマル・シェイプス",
       "description": "<p>射程内に見える任意の数の同意するクリーチャーを選ぶこと。各目標は、サイズが大型以下で脅威度4以下の❝野獣❞に変化する。。それぞれ異なる形態を選ぶことができる。以降のターンで、魔法アクションを行って目標を再度変身させることができる。</p><p>目標のゲーム的なデータは選んだ野獣のデータに置き換わるが、目標のクリーチャー種別、ヒット・ポイント、ヒット・ポイント・ダイス、属性、意思疎通能力、【知力】、【判断力】、【魅力】の値はそのまま維持される。目標の行動は変化後の形態の性質に左右され、呪文を唱えることはできない。また、目標の装備は新たな形態に融合し、その形態を取る間は装備品の使用はできない。</p><p>目標は野獣形態のヒット・ポイントに等しい数の一時的ヒット・ポイントを得る。変身は持続時間中、目標が一時的ヒット・ポイントを持っている限り、または目標がボーナス・アクションで元の形態に戻るまで続く。</p>",
       "activities": {
         "LvwieXlKiCmNPEZW": {
@@ -355,7 +355,7 @@
       "materials": "鉄の粉"
     },
     "phbsplAntipathyS": {
-      "name": " アンティパシー/シンパシー",
+      "name": "アンティパシー/シンパシー",
       "description": "<p>呪文を唱える際に、反感（Antipathy）または共感（Sympathy）を作成するかを選び、超大型サイズ以下の1体のクリーチャーまたは1つの物体を目標にする。その後、レッド・ドラゴン、ゴブリン、ヴァンパイアなど、特定の種類のクリーチャーを指定する。指定された種類のクリーチャーは、目標の120フィート以内に入るときに【判断力】セーヴィング・スローを行う。成功すれば何も起こらないが、失敗すれば以下のように効果を受ける。</p><p><strong>反感（Antipathy）: </strong>クリーチャーは恐怖状態となり、そのクリーチャーはターンごとに移動を使って目標からできるだけ遠ざかろうとする。移動は最も安全な経路で行う。</p><p><strong>共感（Sympathy）: </strong>クリーチャーは魅了状態となり、そのクリーチャーはターンごとに移動を使って目標にできるだけ近づこうとする。最も安全な経路で移動し、目標から5フィート以内にいる場合は自発的に離れることができない。もし目標が魅了されたクリーチャーにダメージを与えた場合、そのクリーチャーは【判断力】セーヴィング・スローを行い、成功すれば効果が終了する。</p><p><strong>効果の終了: </strong>恐怖または魅了状態のクリーチャーが目標から120フィート以上離れた場所でターンを終了した場合、そのクリーチャーは【判断力】セーヴィング・スローを行う。成功すれば、クリーチャーはもはや目標から影響を受けなくなる。この効果に成功したクリーチャーは1分間、その影響に完全耐性を持つが、その後再び影響を受ける可能性がある。</p>",
       "activities": {
         "BcL0t9o1WyOIZ5El": {
@@ -390,7 +390,7 @@
       "materials": "酢と蜂蜜の混合物"
     },
     "phbsplArcaneEye0": {
-      "name": " アーケイン・アイ",
+      "name": "アーケイン・アイ",
       "description": "<p>射程内に透明で無敵の目を作り出し、持続時間中ホバリングさせる。君はその目から視覚情報を受け取り、全方向を視ることができる。また、その目は30フィートの射程で暗視を持つ。</p><p>ボーナス・アクションとして、目を任意の方向に最大30フィートまで移動させることができる。固体の障壁は目の移動を妨げるが、目は直径1インチの隙間を通過することができる。</p>",
       "activities": {
         "dnd5eactivity000": {
@@ -402,7 +402,7 @@
       "materials": "コウモリの毛皮ひときれ"
     },
     "phbsplArcaneLock": {
-      "name": " アーケイン・ロック",
+      "name": "アーケイン・ロック",
       "description": "<p>閉じた扉、窓、門、宝箱、または閉じられた開口部を持つ物体に触れて、それを呪文の持続時間中魔法で施錠する。この錠は非魔法的な手段では解除できない。呪文を唱えるときに指定したクリーチャーや、君自身は、施錠を解除しないでその物体を開閉できる。また、物体の5フィート以内で話すと錠が1分間解除される合言葉を設定することができる。</p>",
       "activities": {
         "dnd5eactivity000": {
@@ -458,7 +458,7 @@
       "materials": "呪文の目標ごとに1,000GP以上の価値があるヒヤシンス1つと100GP以上の銀の棒1つ、この呪文はそれらを消費する"
     },
     "phbsplAugury0000": {
-      "name": " オーギュリイ",
+      "name": "オーギュリイ",
       "description": "<p>次の30分以内に行う予定の行動の結果について、異界の存在から予兆を受け取る。DMは「予兆の表」から予兆を選ぶ。</p><table><thead><tr><td>予兆</td><td>結果</td></tr></thead><tbody><tr><td>吉兆（Weal）</td><td>良い</td></tr><tr><td>凶兆（Woe）</td><td>悪い</td></tr><tr><td>吉凶混合（Weal and Woe）</td><td>良いことと悪いこと</td></tr><tr><td>無関心（Indifference）</td><td>良くも悪くもない</td></tr></tbody></table><p>呪文は他の呪文など、結果を変える可能性のある状況を考慮しない。</p><p>この呪文を大休憩を終える前に複数回唱えた場合、2回目以降の使用には25%の累積確率で回答が得られない。</p>",
       "activities": {
         "dnd5eactivity000": {
@@ -470,7 +470,7 @@
       "materials": "特別に印を付けた棒、骨、カード、その他の占い用具で、価値が25GP以上のもの"
     },
     "phbsplAuraofLife": {
-      "name": " オーラ・オヴ・ライフ",
+      "name": "オーラ・オヴ・ライフ",
       "description": "<p>持続時間中、君を中心に30フィートの放射状にオーラが放たれる。オーラ内にいる間、君と味方は［死霊］ダメージに対する抵抗を持ち、ヒット・ポイントの最大値は減少しない。オーラ内でターンを開始するヒット・ポイント0の味方は、ヒット・ポイントを1点回復する。</p>",
       "activities": {
         "dnd5eactivity000": {
@@ -499,7 +499,7 @@
       "materials": "1,000GP以上の価値の瑪瑙。これは呪文によって消費される"
     },
     "phbsplBane000000": {
-      "name": " ベイン",
+      "name": "ベイン",
       "description": "<p>射程内に見える最大3体のクリーチャーを目標に選ぶこと。各目標は【魅力】セーヴィング・スローを行う。失敗した目標は、呪文が終了するまでの間、攻撃ロールまたはセーヴィング・スローを行うたびに1d4を引かなければならない。</p><p><strong>高レベル呪文スロットの使用:</strong> 1レベル以上の呪文スロットを使用するごとに、1体のクリーチャーを追加で目標にできる。</p>",
       "activities": {
         "dnd5eactivity000": {
@@ -516,7 +516,7 @@
       "materials": "血液１滴"
     },
     "phbsplBanishment": {
-      "name": " バニッシュメント",
+      "name": "バニッシュメント",
       "description": "<p>射程内で視認できるクリーチャー1体は、【魅力】セーヴィング・スローに成功しなければならず、失敗すると、持続時間中、安全な疑似次元界に転送される。転送されている間、目標は&amp;Reference[Incapacitated apply=false] となる。呪文が終了したとき、目標は元いた場所に再出現するが、その場所が占有されている場合は最も近い何ものにも占められていない場所に出現する。</p><p>目標が異形、セレスチャル、エレメンタル、フェイ、またはフィーンドである場合、呪文が1分間続いたとき、目標は戻ってこない。その代わり、目標はそのクリーチャー種別に関連した次元界(DMの選択) にランダムに転送される。</p><p><strong>高レベル呪文スロットの使用</strong>レベル4以上の呪文スロットを使用した場合、スロットレベルごとに追加で1体のクリーチャーを目標にできる。</p>",
       "activities": {
         "dnd5eactivity000": {
@@ -577,7 +577,7 @@
       "effects": {
         "KjjRlnccDwmAY7gG": {
           "name": "Befuddled",
-          "description": "<p>On a failed save, the target takes 10d12 Psychic damage and can’t cast spells or take the Magic action. At the end of every 30 days, the target repeats the [[/save ability=wis]] save, ending the effect on a success. The effect can also be ended by the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Greater Restoration}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHeal000000]{Heal}</em>, or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Wish}</em> spell.</p>"
+          "description": "<p>On a failed save, the target takes 10d12 Psychic damage and can’t cast spells or take the Magic action. At the end of every 30 days, the target repeats the [[/save ability=wis]] save, ending the effect on a success. The effect can also be ended by the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHeal000000]</em>, or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]</em> spell.</p>"
         }
       },
       "advancement": {},
@@ -2291,7 +2291,7 @@
           "name": "防壁の作成"
         },
         "9IBiOeIf2PC1wcLp": {
-          "name": "禁制クリーチャーへのダメージ "
+          "name": "禁制クリーチャーへのダメージ"
         }
       },
       "effects": {},
@@ -2714,7 +2714,7 @@
       "effects": {
         "NEFWcyysYgsE6de3": {
           "name": "Hasted",
-          "description": "<p>Until the spell ends, the target’s Speed is doubled, it gains a +2 bonus to Armor Class, it has Advantage on Dexterity saving throws, and it gains an additional action on each of its turns. That action can be used to take only the Attack (one attack only), Dash, Disengage, Hide, or Utilize action.</p><p>When the spell ends, the target is Incapacitated and has a Speed of 0 until the end of its next turn, as a @UUID[Compendium.dnd5e.spells24.Item.phbsplHaste00000.ActiveEffect.S5XcFawnnNHO8bUr]{wave of lethargy} washes over it.</p>"
+          "description": "<p>Until the spell ends, the target’s Speed is doubled, it gains a +2 bonus to Armor Class, it has Advantage on Dexterity saving throws, and it gains an additional action on each of its turns. That action can be used to take only the Attack (one attack only), Dash, Disengage, Hide, or Utilize action.</p><p>When the spell ends, the target is Incapacitated and has a Speed of 0 until the end of its next turn, as a @UUID[Compendium.dnd5e.spells24.Item.phbsplHaste00000.ActiveEffect.S5XcFawnnNHO8bUr] washes over it.</p>"
         },
         "S5XcFawnnNHO8bUr": {
           "name": "Lethargy",
@@ -2962,7 +2962,7 @@
       "materials": "紙吹雪ひとつまみ"
     },
     "phbsplIceKnife00": {
-      "name": " アイス・ナイフ",
+      "name": "アイス・ナイフ",
       "description": "<p>君は氷の破片を作り、それを射程内の1体のクリーチャーに投げつける。目標に対して遠隔呪文攻撃を行い、命中すると目標は1d10の[刺突]ダメージを受ける。命中するかしないかに関わらず、破片はその後爆発する。目標とその5フィート以内にいるすべてのクリーチャーは【敏捷力】セーヴィング・スローを行い、失敗すると2d6の[冷気]ダメージを受ける。</p> <p><strong>高レベル呪文スロットの使用。</strong> 1レベルを超える呪文スロットを使用するごとに、[冷気]ダメージが1d6ずつ増加する。</p>",
       "activities": {
         "dnd5eactivity000": {
@@ -3085,7 +3085,7 @@
       "materials": "イナゴ"
     },
     "phbsplInvisibili": {
-      "name": " インヴィジビリティ",
+      "name": "インヴィジビリティ",
       "description": "<p>触れたクリーチャー1体は呪文が終了するまで不可視状態となる。目標が攻撃ロールを行う、ダメージを与える、または呪文を発動した直後に呪文は早期に終了する。</p><p><strong>高レベル呪文スロットの使用:</strong> レベル2以上の呪文スロットを使用すると、1レベルごとに追加のクリーチャーを目標にすることができる。</p>",
       "activities": {
         "dnd5eactivity000": {
@@ -4028,7 +4028,7 @@
       "effects": {
         "cCQh7iXKnT8PKmc1": {
           "name": "Petrifying (Indigo)",
-          "description": "<p>The target has the &amp;Reference[Restrained apply=false] condition and makes a [[/save ability=con format=long]] at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Greater Restoration}</em> spell. The successes and failures needn’t be consecutive; keep track of both until the target collects three of a kind.</p>"
+          "description": "<p>The target has the &amp;Reference[Restrained apply=false] condition and makes a [[/save ability=con format=long]] at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]</em> spell. The successes and failures needn’t be consecutive; keep track of both until the target collects three of a kind.</p>"
         },
         "jFAGct9YCYvLJodW": {
           "name": "Teleporting (Violet)",
@@ -4062,7 +4062,7 @@
         },
         "CbAuJQPoOViKebWs": {
           "name": "Restrained (Indigo)",
-          "description": "<p>The target has the &amp;Reference[Restrained apply=false] condition and makes a [[/save ability=con dc=@attributes.spell.dc]] format=long]] at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Greater Restoration}</em> spell.</p>"
+          "description": "<p>The target has the &amp;Reference[Restrained apply=false] condition and makes a [[/save ability=con dc=@attributes.spell.dc]] format=long]] at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the &amp;Reference[Petrified] condition until it is freed by an effect like the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]</em> spell.</p>"
         },
         "EIaFpuWAfQKSkFyp": {
           "name": "Blinded (Violet)",
@@ -4580,7 +4580,7 @@
       "materials": "雲母ひとかけら"
     },
     "phbsplShield0000": {
-      "name": " シールド",
+      "name": "シールド",
       "description": "<p>感知されない魔法の力場が君を守る。次のターンの開始時まで、君は AC に+5 のボーナスを得る。これには、発動条件となった攻撃に対しても適用さる。また、 <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMagicMissi] からのダメージを受けない</em></p>",
       "activities": {
         "dnd5eactivity000": {
@@ -5482,7 +5482,7 @@
           "name": "クリエイト・サークル"
         },
         "dMiM7Qec4keU3w7B": {
-          "name": " 通過セーヴ"
+          "name": "通過セーヴ"
         }
       },
       "effects": {},

@@ -1,5 +1,5 @@
 {
-  "script_version": "1.3.2",
+  "script_version": "1.3.5",
   "fuzzy_min_ratio": 0.9,
   "id_guess_min_ratio": 0.85,
   "srd2024": "/Users/mantanikenichi/mydevelop/srd2024",
@@ -265,6 +265,9 @@
       "folder_ja_filled": 0,
       "folder_ja_total": 28,
       "nested_blobs_removed": 0,
+      "uuid_labels_cleaned": 15,
+      "page_key_matches": 0,
+      "pattern_name_fills": 0,
       "still_placeholder_after_match": [],
       "ja_sources": [
         "for_use_dnd-5e-srd-class-features_srd2024_1_ja_JP.json",
@@ -321,6 +324,9 @@
       "folder_ja_filled": 0,
       "folder_ja_total": 12,
       "nested_blobs_removed": 0,
+      "uuid_labels_cleaned": 3,
+      "page_key_matches": 0,
+      "pattern_name_fills": 0,
       "still_placeholder_after_match": [],
       "ja_sources": [
         "for_use_dnd-5e-srd-class-features_srd2024_2_ja_JP.json",
@@ -571,6 +577,9 @@
       "folder_ja_filled": 0,
       "folder_ja_total": 44,
       "nested_blobs_removed": 0,
+      "uuid_labels_cleaned": 393,
+      "page_key_matches": 0,
+      "pattern_name_fills": 9,
       "still_placeholder_after_match": [],
       "ja_sources": [
         "for_use_dnd-5e-srd-class-features_srd2024_3_ja_JP.json",
@@ -735,6 +744,9 @@
       "folder_ja_filled": 10,
       "folder_ja_total": 10,
       "nested_blobs_removed": 0,
+      "uuid_labels_cleaned": 88,
+      "page_key_matches": 0,
+      "pattern_name_fills": 0,
       "still_placeholder_after_match": [],
       "ja_sources": [
         "for_use_dnd-5e-srd-class-features_srd2024_4_ja_JP.json",
@@ -834,6 +846,9 @@
       "folder_ja_filled": 0,
       "folder_ja_total": 4,
       "nested_blobs_removed": 0,
+      "uuid_labels_cleaned": 0,
+      "page_key_matches": 0,
+      "pattern_name_fills": 0,
       "still_placeholder_after_match": [],
       "ja_sources": [
         "for_use_dnd-5e-srd-class-features_srd2024_5_ja_JP.json",
@@ -938,6 +953,9 @@
       "folder_ja_filled": 0,
       "folder_ja_total": 11,
       "nested_blobs_removed": 0,
+      "uuid_labels_cleaned": 2,
+      "page_key_matches": 0,
+      "pattern_name_fills": 0,
       "still_placeholder_after_match": [],
       "ja_sources": [
         "for_use_dnd-5e-srd-class-features_srd2024_6_ja_JP.json",
@@ -1106,6 +1124,9 @@
       "folder_ja_filled": 0,
       "folder_ja_total": 30,
       "nested_blobs_removed": 0,
+      "uuid_labels_cleaned": 37,
+      "page_key_matches": 0,
+      "pattern_name_fills": 0,
       "still_placeholder_after_match": [],
       "ja_sources": [
         "for_use_dnd-5e-srd-class-features_srd2024_7_ja_JP.json",
@@ -1127,20 +1148,13 @@
       "pack": "content24",
       "our_entries": 53,
       "ja_entries": 94,
-      "matched": 47,
+      "matched": 53,
       "exact": 43,
       "normalized": 0,
       "fuzzy": 0,
       "id_guess": 4,
-      "unmatched": 6,
-      "unmatched_ids": [
-        "mmAppendixMonste",
-        "mmMonsterManual1",
-        "phbAppendixBackg",
-        "phbAppendixClass",
-        "phbAppendixSpeci",
-        "phbIntroduction0"
-      ],
+      "unmatched": 0,
+      "unmatched_ids": [],
       "unused_ja_keys": [
         "Adventure Examples",
         "Adventure Rewards",
@@ -1192,14 +1206,17 @@
         "Welcome to Adventure"
       ],
       "nested": {
-        "pages_mapped": 819,
-        "pages_unmatched_ja": 158,
+        "pages_mapped": 975,
+        "pages_unmatched_ja": 136,
         "items_mapped": 0,
         "items_unmatched_ja": 0
       },
       "folder_ja_filled": 12,
       "folder_ja_total": 12,
       "nested_blobs_removed": 0,
+      "uuid_labels_cleaned": 95,
+      "page_key_matches": 6,
+      "pattern_name_fills": 0,
       "still_placeholder_after_match": [],
       "ja_sources": [
         "for_use_dnd-5e-srd-class-features_srd2024_ja_JP.json",

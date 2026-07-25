@@ -47,7 +47,7 @@ from typing import Any
 
 import yaml
 
-SCRIPT_VERSION = "1.3.2"
+SCRIPT_VERSION = "1.3.5"
 FUZZY_MIN_RATIO = 0.90
 ID_GUESS_MIN_RATIO = 0.85
 # Short English names: exact / normalized only (no fuzzy / id_guess / greedy).
@@ -147,10 +147,125 @@ SKIP_PACKS = ("monsterfeatures24",)
 PLACEHOLDER_NAME_PREFIX = "［仮］"
 PLACEHOLDER_BODY = "［日本語プレースホルダー］"
 
+# @UUID[...]{label} — drop non-CJK labels (Spanish scaffold / stale English)
+UUID_WITH_LABEL_RE = re.compile(r"(@UUID\[[^\]]+\])\{([^}]*)\}")
+
+# Spell Scroll, 1st Level / Spell Scroll, Level 1 → 呪文の巻物（1レベル）
+SPELL_SCROLL_ORDINAL_RE = re.compile(
+    r"^Spell Scroll,\s*(\d+)(?:st|nd|rd|th)\s+Level$",
+    re.IGNORECASE,
+)
+SPELL_SCROLL_LEVEL_RE = re.compile(
+    r"^Spell Scroll,\s*Level\s*(\d+)$",
+    re.IGNORECASE,
+)
 
 # ---------------------------------------------------------------------------
 # Normalization / fuzzy matching (deterministic)
 # ---------------------------------------------------------------------------
+
+def has_cjk(s: str) -> bool:
+    return any("\u3040" <= ch <= "\u30ff" or "\u4e00" <= ch <= "\u9fff" for ch in s)
+
+
+def clean_display_text(s: str | None) -> str | None:
+    """Strip surrounding whitespace / newlines from display labels."""
+    if not isinstance(s, str):
+        return s
+    return s.strip()
+
+
+def pattern_ja_name(english: str | None) -> str | None:
+    """Deterministic JA display names from English patterns (no upstream key)."""
+    if not isinstance(english, str):
+        return None
+    en = english.strip()
+    m = SPELL_SCROLL_ORDINAL_RE.match(en) or SPELL_SCROLL_LEVEL_RE.match(en)
+    if m:
+        return f"呪文の巻物（{int(m.group(1))}レベル）"
+    return None
+
+
+def babel_page_key_set(entry: dict) -> frozenset[str]:
+    """English page identity keys from a Babele journal entry (key field or map key)."""
+    pages = entry.get("pages")
+    if not isinstance(pages, dict):
+        return frozenset()
+    keys: set[str] = set()
+    for pk, page in pages.items():
+        if isinstance(page, dict) and isinstance(page.get("key"), str) and page["key"].strip():
+            keys.add(page["key"].strip())
+        elif isinstance(pk, str) and re.search(r"[A-Za-z]", pk) and not has_cjk(pk):
+            keys.add(pk)
+    return frozenset(keys)
+
+
+def build_ja_journal_by_page_keys(ja_entries: dict) -> dict[frozenset[str], str]:
+    """Map frozenset(page English keys) -> JA entry key."""
+    out: dict[frozenset[str], str] = {}
+    for ja_key, ja_entry in ja_entries.items():
+        if not isinstance(ja_entry, dict):
+            continue
+        pages = ja_entry.get("pages")
+        if not isinstance(pages, dict) or not pages:
+            continue
+        # srd2024 journals use English page map keys
+        pkeys = frozenset(str(k) for k in pages.keys() if isinstance(k, str) and k.strip())
+        if pkeys and pkeys not in out:
+            out[pkeys] = str(ja_key)
+    return out
+
+
+def sanitize_uuid_labels(text: str) -> tuple[str, int]:
+    """
+    Remove @UUID[...]{label} custom labels when label has no CJK.
+    Foundry then shows the live document name (JA via Babele when available).
+    Japanese labels are kept.
+    """
+    if not isinstance(text, str) or "@UUID[" not in text:
+        return text, 0
+    count = 0
+
+    def repl(match: re.Match[str]) -> str:
+        nonlocal count
+        prefix, label = match.group(1), match.group(2)
+        if has_cjk(label):
+            return match.group(0)
+        count += 1
+        return prefix
+
+    return UUID_WITH_LABEL_RE.sub(repl, text), count
+
+
+def sanitize_tree(obj: Any) -> int:
+    """Strip name/tokenName-like fields and clean UUID labels in all strings."""
+    fixed = 0
+    if isinstance(obj, dict):
+        for key, val in list(obj.items()):
+            if key in ("name", "tokenName") and isinstance(val, str):
+                cleaned = clean_display_text(val)
+                if cleaned != val:
+                    obj[key] = cleaned
+                    fixed += 1
+                continue
+            if isinstance(val, str):
+                new_val, n = sanitize_uuid_labels(val)
+                if n:
+                    obj[key] = new_val
+                    fixed += n
+            else:
+                fixed += sanitize_tree(val)
+    elif isinstance(obj, list):
+        for i, val in enumerate(obj):
+            if isinstance(val, str):
+                new_val, n = sanitize_uuid_labels(val)
+                if n:
+                    obj[i] = new_val
+                    fixed += n
+            else:
+                fixed += sanitize_tree(val)
+    return fixed
+
 
 def normalize_name(s: str) -> str:
     s = s.strip().lower()
@@ -215,12 +330,13 @@ def display_name_from_ja(
     if english_key and pack:
         override = PACK_JA_NAME_OVERRIDES.get(pack, {}).get(english_key)
         if override:
-            return override
+            return clean_display_text(override)
     if not isinstance(ja_name, str):
         return ja_name
-    if english_key and ja_name in BAD_JA_NAME_FOR_ENGLISH.get(english_key, set()):
+    cleaned = clean_display_text(ja_name)
+    if english_key and cleaned in BAD_JA_NAME_FOR_ENGLISH.get(english_key, set()):
         return english_key
-    return ja_name
+    return cleaned
 
 def token_overlap_ok(a: str, b: str) -> bool:
     """Require at least one significant shared token (blocks cardinal≠枢機卿 style only partially)."""
@@ -586,7 +702,7 @@ def merge_effects(our_effects: dict | None, ja_effects: dict | None) -> dict:
 def merge_item_entry(our_item: dict, ja_item: dict) -> dict:
     out = deepcopy(our_item)
     if isinstance(ja_item.get("name"), str):
-        out["name"] = ja_item["name"]
+        out["name"] = clean_display_text(ja_item["name"])
     if isinstance(ja_item.get("description"), str):
         out["description"] = ja_item["description"]
     if "activities" in out or "activities" in ja_item:
@@ -601,7 +717,7 @@ def merge_item_entry(our_item: dict, ja_item: dict) -> dict:
 def merge_page_entry(our_page: dict, ja_page: dict) -> dict:
     out = deepcopy(our_page)
     if isinstance(ja_page.get("name"), str):
-        out["name"] = ja_page["name"]
+        out["name"] = clean_display_text(ja_page["name"])
     if isinstance(ja_page.get("text"), str):
         out["text"] = ja_page["text"]
     # preserve our `key` (English Babele key) when present
@@ -718,6 +834,12 @@ def merge_entry(
                 folder = folder[len(PLACEHOLDER_NAME_PREFIX) :]
             out["folder"] = folder
 
+    # Always normalize display labels after merge
+    if isinstance(out.get("name"), str):
+        out["name"] = clean_display_text(out["name"])
+    if isinstance(out.get("tokenName"), str):
+        out["tokenName"] = clean_display_text(out["tokenName"])
+
     return out
 
 
@@ -821,6 +943,9 @@ def process_pack(
     our_ids = sorted(our_entries.keys())
 
     stats = resolve_entries(our_ids, index.id_to_name, set(ja_entries.keys()))
+    ja_by_page_keys = build_ja_journal_by_page_keys(ja_entries) if pack == "content24" else {}
+    page_key_matches = 0
+    pattern_name_fills = 0
 
     nested_stats = {
         "pages_mapped": 0,
@@ -834,17 +959,46 @@ def process_pack(
     for oid, our_entry in our_entries.items():
         english_folder = index.id_to_folder_name.get(oid)
         ja_key = stats.matched.get(oid)
+        match_via = "resolve" if ja_key else None
+
+        # content24: journals missing from YAML — match srd JA by page English keys
+        if not ja_key and pack == "content24" and isinstance(our_entry, dict):
+            pkeys = babel_page_key_set(our_entry)
+            if pkeys and pkeys in ja_by_page_keys:
+                ja_key = ja_by_page_keys[pkeys]
+                stats.matched[oid] = ja_key
+                if oid in stats.unmatched_ids:
+                    stats.unmatched_ids.remove(oid)
+                    stats.unmatched = max(0, stats.unmatched - 1)
+                page_key_matches += 1
+                match_via = "page_keys"
+
         if not ja_key:
             entry = deepcopy(our_entry)
             if isinstance(entry, dict) and "folder" in entry and english_folder:
                 entry["folder"] = english_folder
+            # Pattern fill for display name only (e.g. Spell Scroll, Nth Level)
+            en_name = index.id_to_name.get(oid)
+            patterned = pattern_ja_name(en_name)
+            if patterned and isinstance(entry, dict):
+                cur = entry.get("name")
+                if cur == en_name or (isinstance(cur, str) and not has_cjk(cur)):
+                    entry["name"] = patterned
+                    pattern_name_fills += 1
             new_entries[oid] = entry
             continue
+
         ja_entry = ja_entries[ja_key]
         nested_map: dict[str, str] | None = None
 
         if pack == "content24" and isinstance(ja_entry.get("pages"), dict):
             page_en = index.journal_pages.get(oid, {})
+            # When YAML has no page map (premium journal), map JA page keys → our page ids via Babele key
+            if not page_en and isinstance(our_entry.get("pages"), dict):
+                page_en = {}
+                for pid, page in our_entry["pages"].items():
+                    if isinstance(page, dict) and isinstance(page.get("key"), str) and page["key"].strip():
+                        page_en[page["key"].strip()] = str(pid)
             nested_map, unused_pages = resolve_nested(
                 page_en,
                 ja_entry["pages"],
@@ -871,10 +1025,25 @@ def process_pack(
             english_folder=english_folder,
             english_key=ja_key,
         )
+        _ = match_via  # reserved for future report detail
+
+    # Pattern names also for matched entries still carrying English scroll titles
+    for oid, entry in new_entries.items():
+        if not isinstance(entry, dict):
+            continue
+        en_name = index.id_to_name.get(oid)
+        patterned = pattern_ja_name(en_name)
+        if not patterned:
+            continue
+        cur = entry.get("name")
+        if cur == en_name or (isinstance(cur, str) and not has_cjk(cur)):
+            entry["name"] = patterned
+            pattern_name_fills += 1
 
     out = deepcopy(our)
     out["entries"] = new_entries
     nested_removed = strip_nested_document_blobs(out["entries"])
+    uuid_labels_cleaned = sanitize_tree(out["entries"])
 
     # folders in Babele JSON: keep English labels (key -> same English string)
     our_folders = out.get("folders") if isinstance(out.get("folders"), dict) else {}
@@ -912,6 +1081,9 @@ def process_pack(
         "folder_ja_filled": sum(1 for v in folder_ja.values() if v),
         "folder_ja_total": len(folder_ja),
         "nested_blobs_removed": nested_removed,
+        "uuid_labels_cleaned": uuid_labels_cleaned,
+        "page_key_matches": page_key_matches,
+        "pattern_name_fills": pattern_name_fills,
         "still_placeholder_after_match": sorted(
             oid
             for oid, ja_key in stats.matched.items()
@@ -924,6 +1096,65 @@ def process_pack(
 def dump_json(path: Path, data: dict) -> None:
     text = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
     path.write_text(text, encoding="utf-8")
+
+
+def quality_gate_compendium(repo: Path, packs: list[str] | None = None) -> list[str]:
+    """
+    Hard quality gate for shipped Babele JSON.
+    Fails on placeholders, dirty name/tokenName, and non-CJK @UUID{label}.
+    """
+    errors: list[str] = []
+    packs = packs or (list(PACK_SOURCES) + list(SKIP_PACKS))
+    uuid_label_re = re.compile(r"@UUID\[[^\]]+\]\{([^}]*)\}")
+
+    def walk_strings(obj: Any, path: str, pack: str) -> None:
+        if isinstance(obj, dict):
+            for k, v in obj.items():
+                walk_strings(v, f"{path}.{k}", pack)
+        elif isinstance(obj, list):
+            for i, v in enumerate(obj):
+                walk_strings(v, f"{path}[{i}]", pack)
+        elif isinstance(obj, str):
+            if obj.startswith(PLACEHOLDER_NAME_PREFIX) or PLACEHOLDER_BODY in obj:
+                errors.append(f"{pack}: placeholder at {path}: {obj[:60]!r}")
+                return
+            for m in uuid_label_re.finditer(obj):
+                label = m.group(1)
+                if label and not has_cjk(label):
+                    errors.append(
+                        f"{pack}: non-CJK @UUID label at {path}: {{{label[:40]}}}"
+                    )
+
+    for pack in packs:
+        path = repo / "compendium" / f"dnd5e.{pack}.json"
+        if not path.exists():
+            errors.append(f"missing {path}")
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        entries = data.get("entries") or {}
+        for oid, entry in entries.items():
+            if not isinstance(entry, dict):
+                continue
+            for fld in ("name", "tokenName"):
+                val = entry.get(fld)
+                if isinstance(val, str) and val != val.strip():
+                    errors.append(f"{pack}:{oid}.{fld} has leading/trailing whitespace")
+            walk_strings(entry, f"entries.{oid}", pack)
+        folders = data.get("folders") or {}
+        if isinstance(folders, dict):
+            non_english = [k for k, v in folders.items() if v != k]
+            if non_english:
+                errors.append(f"{pack}: folders not English identity ({len(non_english)} keys)")
+        if pack == "spells24":
+            mapping = data.get("mapping") or {}
+            if mapping.get("materials") != "system.materials.value":
+                errors.append(f"{pack}: materials mapping missing")
+    # Cap noise
+    if len(errors) > 40:
+        head = errors[:40]
+        head.append(f"... +{len(errors) - 40} more quality issues")
+        return head
+    return errors
 
 
 def verify_outputs(repo: Path, reports: list[dict]) -> list[str]:
@@ -941,20 +1172,17 @@ def verify_outputs(repo: Path, reports: list[dict]) -> list[str]:
             errors.append(
                 f"{pack}: entry count changed {rep['our_entries']} -> {len(entries)}"
             )
-        # matched entries should not remain placeholders (name prefix)
-        # Allow if JA itself used placeholder-like text (unlikely)
         for oid in rep.get("still_placeholder_after_match") or []:
             errors.append(f"{pack}:{oid} still placeholder after match")
-        if pack == "spells24":
-            mapping = data.get("mapping") or {}
-            if mapping.get("materials") != "system.materials.value":
-                errors.append(f"{pack}: materials mapping missing")
-        folders = data.get("folders") or {}
-        if isinstance(folders, dict):
-            non_english = [k for k, v in folders.items() if v != k]
-            if non_english:
-                errors.append(f"{pack}: folders not English identity ({len(non_english)} keys)")
-    return errors
+    errors.extend(quality_gate_compendium(repo, [r["pack"] for r in reports] + list(SKIP_PACKS)))
+    # dedupe while preserving order
+    seen: set[str] = set()
+    out: list[str] = []
+    for e in errors:
+        if e not in seen:
+            seen.add(e)
+            out.append(e)
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -1033,39 +1261,28 @@ def main() -> int:
     print(f"repo={repo}")
 
     if args.verify_only:
-        errors: list[str] = []
+        errors = quality_gate_compendium(repo)
         for pack in list(PACK_SOURCES) + list(SKIP_PACKS):
             path = repo / "compendium" / f"dnd5e.{pack}.json"
             if not path.exists():
-                errors.append(f"missing {path}")
                 continue
             data = json.loads(path.read_text(encoding="utf-8"))
-            if pack == "spells24":
-                if (data.get("mapping") or {}).get("materials") != "system.materials.value":
-                    errors.append("spells24 materials mapping missing")
-            folders = data.get("folders") or {}
-            if isinstance(folders, dict) and folders:
-                non_english = [k for k, v in folders.items() if v != k]
-                if non_english:
-                    errors.append(f"{pack}: folders not English identity ({len(non_english)})")
-            if pack in SKIP_PACKS:
-                continue
-            names = [e.get("name", "") for e in data["entries"].values()]
+            names = [e.get("name", "") for e in (data.get("entries") or {}).values()]
             translated = sum(
                 1 for n in names if isinstance(n, str) and not n.startswith(PLACEHOLDER_NAME_PREFIX)
             )
-            print(f"verify {pack}: translated_names={translated}/{len(names)}")
-            if translated == 0:
-                errors.append(f"{pack}: no translated names found")
+            print(f"verify {pack}: names={translated}/{len(names)} (non-placeholder)")
+            if pack not in SKIP_PACKS and translated == 0:
+                errors.append(f"{pack}: no non-placeholder names found")
         if folders_ja_path.exists():
             folder_table = json.loads(folders_ja_path.read_text(encoding="utf-8"))
-            print(f"verify folders-ja packs={len(folder_table)}")
+            print(f"verify folders-ja packs={len(folder_table)} (future table; not runtime-wired)")
         else:
-            errors.append(f"missing folders table: {folders_ja_path}")
+            print("verify folders-ja: missing (optional future table)")
         if errors:
             print("VERIFY FAIL:", *errors, sep="\n  ")
             return 1
-        print("VERIFY OK")
+        print("VERIFY OK (quality gate: placeholders / dirty names / non-CJK UUID labels)")
         return 0
 
     try:
@@ -1129,6 +1346,16 @@ def main() -> int:
         )
         if rep["nested"]["pages_mapped"] or rep["nested"]["items_mapped"]:
             print(f"  nested={rep['nested']}")
+        if rep.get("uuid_labels_cleaned") or rep.get("nested_blobs_removed"):
+            print(
+                f"  cleanup nested_blobs={rep.get('nested_blobs_removed', 0)} "
+                f"uuid_labels={rep.get('uuid_labels_cleaned', 0)}"
+            )
+        if rep.get("page_key_matches") or rep.get("pattern_name_fills"):
+            print(
+                f"  fills page_key_matches={rep.get('page_key_matches', 0)} "
+                f"pattern_names={rep.get('pattern_name_fills', 0)}"
+            )
 
     # Include skipped packs' English folder keys with empty JA values
     for pack in SKIP_PACKS:
@@ -1137,9 +1364,12 @@ def main() -> int:
             continue
         data = json.loads(our_path.read_text(encoding="utf-8"))
         folders = data.get("folders") if isinstance(data.get("folders"), dict) else {}
-        # Normalize skipped pack folders to English identity as well when writing
-        if folders and not args.dry_run:
+        # Normalize skipped pack folders to English identity; sanitize labels/UUIDs
+        if isinstance(data.get("entries"), dict):
+            sanitize_tree(data["entries"])
+        if folders:
             data["folders"] = {str(k): str(k) for k in folders.keys()}
+        if not args.dry_run:
             outputs[pack] = data
         folders_ja_table[f"dnd5e.{pack}"] = {str(k): "" for k in folders.keys()}
 

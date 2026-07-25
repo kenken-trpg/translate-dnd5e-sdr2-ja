@@ -401,7 +401,7 @@
     },
     "mmBlazingLight00": {
       "name": "Blazing Light",
-      "description": "<p>The [[lookup @name lowercase]]{monster} uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplScorchingR]{Scorching Ray}.</em></p>",
+      "description": "<p>The [[lookup @name lowercase]]{monster} uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplScorchingR].</em></p>",
       "activities": {
         "2AFrdtUxjSnJPHVX": {
           "name": ""
@@ -691,7 +691,7 @@
     },
     "mmCharm000000000": {
       "name": "恵み",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDominatePe]{Dominate Person}</em> (level 8 version), requiring no spell components and using Charisma as the spellcasting ability (spell save DC [[lookup @attributes.spell.dc]]).</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDominatePe]</em> (level 8 version), requiring no spell components and using Charisma as the spellcasting ability (spell save DC [[lookup @attributes.spell.dc]]).</p>",
       "activities": {
         "fcRXSTOlFJShCl52": {
           "name": ""
@@ -792,7 +792,7 @@
     },
     "mmCommandingPres": {
       "name": "Commanding Presence",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Command}</em> (level 2 version). The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]</em> (level 2 version). The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
       "activities": {
         "Ouie1mEfXPRou9cj": {
           "name": ""
@@ -887,7 +887,7 @@
     },
     "mmCorrosiveForm0": {
       "name": "腐食性の体",
-      "description": "<p class=\"feature\">A creature that hits the [[lookup @name lowercase]]{monster} with a melee attack roll takes [[/damage average]] damage. Nonmagical ammunition is destroyed immediately after hitting the [[lookup @name lowercase]]{monster} and dealing any damage. Any nonmagical weapon takes a cumulative −1 penalty to attack rolls immediately after dealing damage to the [[lookup @name lowercase]]{monster} and coming into contact with it. The weapon is destroyed if the penalty reaches −5. The penalty can be removed by casting the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]{Mending}</em> spell on the weapon.</p><p class=\"feature\">In 1 minute, the [[lookup @name lowercase]]{monster} can eat through 2 feet of nonmagical wood or metal.</p><section id=\"secret-NtgKYdQoCuiAaxOa\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature provides an <strong>Attack Penalty</strong> active effect that will modify a targeted weapon. Since this penalty can be applied multiple times to multiple nonmagical weapons, this active effect needs to be dragged from this item's Effect tab onto the target Item's weapons.</p></section>",
+      "description": "<p class=\"feature\">A creature that hits the [[lookup @name lowercase]]{monster} with a melee attack roll takes [[/damage average]] damage. Nonmagical ammunition is destroyed immediately after hitting the [[lookup @name lowercase]]{monster} and dealing any damage. Any nonmagical weapon takes a cumulative −1 penalty to attack rolls immediately after dealing damage to the [[lookup @name lowercase]]{monster} and coming into contact with it. The weapon is destroyed if the penalty reaches −5. The penalty can be removed by casting the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]</em> spell on the weapon.</p><p class=\"feature\">In 1 minute, the [[lookup @name lowercase]]{monster} can eat through 2 feet of nonmagical wood or metal.</p><section id=\"secret-NtgKYdQoCuiAaxOa\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>This feature provides an <strong>Attack Penalty</strong> active effect that will modify a targeted weapon. Since this penalty can be applied multiple times to multiple nonmagical weapons, this active effect needs to be dragged from this item's Effect tab onto the target Item's weapons.</p></section>",
       "activities": {
         "OzlTY1z1gup4C2Qq": {
           "name": ""
@@ -914,7 +914,7 @@
     },
     "mmCovenMagic0000": {
       "name": "Coven Magic",
-      "description": "<p class=\"feature\">While within 30 feet of at least two hag allies, the [[lookup @name lowercase]]{monster} can cast one of the following spells, requiring no Material components, using the spell's normal casting time, and using Intelligence as the spellcasting ability (spell save DC [[lookup @abilities.int.dc]]): <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplAugury0000]{Augury}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFindFamili]{Find Familiar}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplIdentify00]{Identify}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLocateObje]{Locate Object}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplScrying000]{Scrying}</em>, or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplUnseenServ]{Unseen Servant}</em>. The [[lookup @name lowercase]]{monster} must finish a Long Rest before using this trait to cast that spell again.</p>",
+      "description": "<p class=\"feature\">While within 30 feet of at least two hag allies, the [[lookup @name lowercase]]{monster} can cast one of the following spells, requiring no Material components, using the spell's normal casting time, and using Intelligence as the spellcasting ability (spell save DC [[lookup @abilities.int.dc]]): <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplAugury0000]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFindFamili]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplIdentify00]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLocateObje]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplScrying000]</em>, or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplUnseenServ]</em>. The [[lookup @name lowercase]]{monster} must finish a Long Rest before using this trait to cast that spell again.</p>",
       "activities": {
         "8ju3sHk7cBC4KmcD": {
           "name": ""
@@ -940,7 +940,7 @@
     },
     "mmCreateSpecter0": {
       "name": "スペクター創造",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} targets a Humanoid corpse within [[lookup @range.value activity=ypIQdXr13u7LATUP]] feet of itself that has been dead for no longer than 1 minute. The target's spirit rises as a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmSpecter0000000]{Specter}</strong> in the space of its corpse or in the nearest unoccupied space. The specter is under the [[lookup @name lowercase]]{monster}'s control. The [[lookup @name lowercase]]{monster} can have no more than seven specters under its control at a time.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} targets a Humanoid corpse within [[lookup @range.value activity=ypIQdXr13u7LATUP]] feet of itself that has been dead for no longer than 1 minute. The target's spirit rises as a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmSpecter0000000]</strong> in the space of its corpse or in the nearest unoccupied space. The specter is under the [[lookup @name lowercase]]{monster}'s control. The [[lookup @name lowercase]]{monster} can have no more than seven specters under its control at a time.</p>",
       "activities": {
         "ypIQdXr13u7LATUP": {
           "name": "Spirit Rises"
@@ -1174,7 +1174,7 @@
     },
     "mmDissolvingPseu": {
       "name": "Dissolving Pseudopod",
-      "description": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]]. Nonmagical armor worn by the target takes a -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]{Mending}</em> spell on the armor.</p>",
+      "description": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]]. Nonmagical armor worn by the target takes a -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMending000]</em> spell on the armor.</p>",
       "activities": {
         "HGEMC3ouhGsC1a1a": {
           "name": ""
@@ -1190,7 +1190,7 @@
     },
     "mmDivineAid00000": {
       "name": "Divine Aid",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{Bless}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]{Dispel Magic}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHealingWor]{Healing Word}</em>, or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLesserRest]{Lesser Restoration}</em>, using the same spellcasting ability as Spellcasting.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDispelMagi]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHealingWor]</em>, or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLesserRest]</em>, using the same spellcasting ability as Spellcasting.</p>",
       "activities": {
         "V0Qrt1uTAqiU9SCm": {
           "name": ""
@@ -1278,7 +1278,7 @@
     },
     "mmDrainingSwipe0": {
       "name": "Draining Swipe",
-      "description": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]], and the target's Strength score decreases by [[/r 1d4]]. The target dies if this reduces that score to 0. If a Humanoid is slain by this attack, a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmShadow00000000]{Shadow}</strong> rises from the corpse [[/r 1d4]] hours later.</p><section class=\"secret\" id=\"secret-qqwbOYJqDuTP2N5e\"><p><strong>Foundry Note</strong></p><p>This feature also provides an <strong>Active Effect (AE)</strong> to modify the target's <strong>Strength Score</strong>. When the target roll's their d4 to determine the loss, you can apply the respective AE to the target's sheet.</p></section>",
+      "description": "<p class=\"feature\">[[/attack extended]]. [[/damage average extended]], and the target's Strength score decreases by [[/r 1d4]]. The target dies if this reduces that score to 0. If a Humanoid is slain by this attack, a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmShadow00000000]</strong> rises from the corpse [[/r 1d4]] hours later.</p><section class=\"secret\" id=\"secret-qqwbOYJqDuTP2N5e\"><p><strong>Foundry Note</strong></p><p>This feature also provides an <strong>Active Effect (AE)</strong> to modify the target's <strong>Strength Score</strong>. When the target roll's their d4 to determine the loss, you can apply the respective AE to the target's sheet.</p></section>",
       "activities": {
         "pZ84SpChkTN52eO6": {
           "name": ""
@@ -1300,7 +1300,7 @@
     },
     "mmDreadCommand00": {
       "name": "Dread Command",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]{Command}</em> (level 2 version), using the same spellcasting ability as Spellcasting. The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCommand000]</em> (level 2 version), using the same spellcasting ability as Spellcasting. The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
       "activities": {
         "9RQr4xjb1zKIXBxn": {
           "name": "Command"
@@ -1459,7 +1459,7 @@
     },
     "mmEtherealness00": {
       "name": "イセリアルネス／エーテル化",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplEtherealne]{Etherealness}</em> spell, requiring no spell components and using Charisma as the spellcasting ability. The [[lookup @name lowercase]]{monster} is visible on the Material Plane while on the Border Ethereal and vice versa, but it can't affect or be affected by anything on the other plane.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplEtherealne]</em> spell, requiring no spell components and using Charisma as the spellcasting ability. The [[lookup @name lowercase]]{monster} is visible on the Material Plane while on the Border Ethereal and vice versa, but it can't affect or be affected by anything on the other plane.</p>",
       "activities": {
         "N5QCNM4uIBjpu6sD": {
           "name": "Etherealness"
@@ -1556,7 +1556,7 @@
     },
     "mmFieryRays00000": {
       "name": "Fiery Rays",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplScorchingR]{Scorching Ray}</em>. The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplScorchingR]</em>. The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
       "activities": {
         "EA1U9O6Z71z2lUZV": {
           "name": ""
@@ -1755,7 +1755,7 @@
     },
     "mmFrighteningGaz": {
       "name": "恐怖の凝視",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFear000000]{Fear}</em>, using the same spellcasting ability as Spellcasting. The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFear000000]</em>, using the same spellcasting ability as Spellcasting. The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
       "activities": {
         "7RiCnWnmXG61xpkE": {
           "name": ""
@@ -1766,7 +1766,7 @@
     },
     "mmFrightfulPrese": {
       "name": "畏怖すべき存在",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFear000000]{Fear}</em>, requiring no Material components and using Charisma as the spellcasting ability (spell save DC [[lookup @abilities.cha.dc]]). The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFear000000]</em>, requiring no Material components and using Charisma as the spellcasting ability (spell save DC [[lookup @abilities.cha.dc]]). The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
       "activities": {
         "lbzj4R6LBDa4r4Hk": {
           "name": ""
@@ -1917,7 +1917,7 @@
     },
     "mmGuidingLight00": {
       "name": "Guiding Light",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGuidingBol]{Guiding Bolt}</em> (level 2 version).</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGuidingBol]</em> (level 2 version).</p>",
       "activities": {
         "zm9pGaRN3rgfVgGl": {
           "name": ""
@@ -2010,7 +2010,7 @@
     },
     "mmHellfireSpellc": {
       "name": "Hellfire Spellcasting",
-      "description": "<p class=\"feature\">The pit fiend casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{Fireball}</em> (level 5 version) twice, requiring no Material components and using Charisma as the spellcasting ability (spell save DC [[lookup @abilities.cha.dc]]).. It can replace one <em>Fireball</em> with <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldMonste]{Hold Monster}</em> (level 7 version) or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofFire]{Wall of Fire}.</em></p>",
+      "description": "<p class=\"feature\">The pit fiend casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]</em> (level 5 version) twice, requiring no Material components and using Charisma as the spellcasting ability (spell save DC [[lookup @abilities.cha.dc]]).. It can replace one <em>Fireball</em> with <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplHoldMonste]</em> (level 7 version) or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofFire].</em></p>",
       "activities": {
         "fN8SjzxRhERq8DlF": {
           "name": ""
@@ -2027,7 +2027,7 @@
     },
     "mmHellishRestora": {
       "name": "Hellish Restoration",
-      "description": "<p class=\"feature\">If the [[lookup @name lowercase]]{monster} dies in the Nine Hells, it revives with all its Hit Points in [[/r 1d10]] days unless it is killed by a creature under the effects of a <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{Bless}</em> spell or its remains are sprinkled with Holy Water.</p>",
+      "description": "<p class=\"feature\">If the [[lookup @name lowercase]]{monster} dies in the Nine Hells, it revives with all its Hit Points in [[/r 1d10]] days unless it is killed by a creature under the effects of a <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]</em> spell or its remains are sprinkled with Holy Water.</p>",
       "activities": {
         "aIkY2fb7N8SFgV2z": {
           "name": "Revive: Days"
@@ -2144,7 +2144,7 @@
     },
     "mmIceWall0000000": {
       "name": "Ice Wall",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofIce0]{Wall of Ice}</em> (level 8 version), requiring no spell components and using Intelligence as the spellcasting ability (spell save DC [[lookup @abilities.int.dc]]).</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWallofIce0]</em> (level 8 version), requiring no spell components and using Intelligence as the spellcasting ability (spell save DC [[lookup @abilities.int.dc]]).</p>",
       "activities": {
         "EAYOqr0SbvmvajZ4": {
           "name": ""
@@ -2173,7 +2173,7 @@
     },
     "mmIllusoryAppear": {
       "name": "幻の姿",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDisguiseSe]{Disguise Self}</em>, using Constitution as the spellcasting ability (spell save DC [[lookup @attributes.spell.dc]]). The spell's duration is [[lookup @duration.value activity=qY8e7Xm7QYQDXqsd]] [[lookup @duration.units activity=qY8e7Xm7QYQDXqsd]]s.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDisguiseSe]</em>, using Constitution as the spellcasting ability (spell save DC [[lookup @attributes.spell.dc]]). The spell's duration is [[lookup @duration.value activity=qY8e7Xm7QYQDXqsd]] [[lookup @duration.units activity=qY8e7Xm7QYQDXqsd]]s.</p>",
       "activities": {
         "qY8e7Xm7QYQDXqsd": {
           "name": ""
@@ -2198,7 +2198,7 @@
     },
     "mmIncubusForm000": {
       "name": "Incubus Form",
-      "description": "<p class=\"feature\">When the [[lookup @name lowercase]]{monster} finishes a Long Rest, it can shape-shift into an <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]{Incubus}</strong>, using that stat block instead of this one.</p>",
+      "description": "<p class=\"feature\">When the [[lookup @name lowercase]]{monster} finishes a Long Rest, it can shape-shift into an <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]</strong>, using that stat block instead of this one.</p>",
       "activities": {
         "Owl7RGIwLt3N0Vaj": {
           "name": "Incubus"
@@ -2423,7 +2423,7 @@
     },
     "mmLoathsomeLimbs": {
       "name": "切り落とされても動く手足",
-      "description": "<p class=\"feature\">If the [[lookup @name lowercase]]{monster} ends any turn Bloodied and took 15+ Slashing damage during that turn, one of the [[lookup @name lowercase]]{monster}l's limbs is severed, falls into the [[lookup @name lowercase]]{monster}'s space, and becomes a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmTrollLimb00000]{Troll Limb}</strong>. The limb acts immediately after the [[lookup @name lowercase]]{monster}'s turn. The [[lookup @name lowercase]]{monster} has 1 &amp;Reference[Exhaustion apply=false] level for each missing limb, and it grows replacement limbs the next time it regains Hit Points.</p><section class=\"secret\" id=\"secret-01PBOuaZ8xS1KYt6\"><p><strong>Foundry Note</strong></p><p>This feature provides an <strong>Active Effect</strong> condition in the character sheet's Effects tab to enable each level of Exhaustion. Since the condition can be applied multiple times, the GM must manually manage the level of Exhaustion. There is an active effect available for each level of exhaustion.</p></section>",
+      "description": "<p class=\"feature\">If the [[lookup @name lowercase]]{monster} ends any turn Bloodied and took 15+ Slashing damage during that turn, one of the [[lookup @name lowercase]]{monster}l's limbs is severed, falls into the [[lookup @name lowercase]]{monster}'s space, and becomes a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmTrollLimb00000]</strong>. The limb acts immediately after the [[lookup @name lowercase]]{monster}'s turn. The [[lookup @name lowercase]]{monster} has 1 &amp;Reference[Exhaustion apply=false] level for each missing limb, and it grows replacement limbs the next time it regains Hit Points.</p><section class=\"secret\" id=\"secret-01PBOuaZ8xS1KYt6\"><p><strong>Foundry Note</strong></p><p>This feature provides an <strong>Active Effect</strong> condition in the character sheet's Effects tab to enable each level of Exhaustion. Since the condition can be applied multiple times, the GM must manually manage the level of Exhaustion. There is an active effect available for each level of exhaustion.</p></section>",
       "activities": {
         "1RdczIOwv3VBCELH": {
           "name": "Troll Limb"
@@ -2475,7 +2475,7 @@
     },
     "mmMagicOfTheSpid": {
       "name": "Magic of the Spider Queen",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{Darkness}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{Faerie Fire}</em>, or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWeb0000000]{Web}</em>, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC [[lookup @attributes.spell.dc]]).</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]</em>, or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWeb0000000]</em>, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC [[lookup @attributes.spell.dc]]).</p>",
       "activities": {
         "ErB1BoIjo8Wj9KXS": {
           "name": ""
@@ -2517,7 +2517,7 @@
     },
     "mmMindInvasion00": {
       "name": "Mind Invasion",
-      "description": "<p class=\"feature\">The dragon uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMindSpike0]{Mind Spike}</em> (level 3 version).</p>",
+      "description": "<p class=\"feature\">The dragon uses [[/item Spellcasting]] to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMindSpike0]</em> (level 3 version).</p>",
       "activities": {
         "SxaXUPLBRHtYL9As": {
           "name": ""
@@ -2528,7 +2528,7 @@
     },
     "mmMindJolt000000": {
       "name": "Mind Jolt",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses Spellcasting to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMindSpike0]{Mind Spike}</em> (level 4 version). The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses Spellcasting to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMindSpike0]</em> (level 4 version). The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
       "activities": {
         "f3Q5Cky4bKFVdOT2": {
           "name": ""
@@ -2571,7 +2571,7 @@
     },
     "mmMistyStep00000": {
       "name": "ミスティ・ステップ／霧渡り",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]{Misty Step}</em>, using the same spellcasting ability as Spellcasting.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMistyStep0]</em>, using the same spellcasting ability as Spellcasting.</p>",
       "activities": {
         "sstmyMnemXbXqI5Y": {
           "name": ""
@@ -2717,7 +2717,7 @@
     },
     "mmNightmareHaunt": {
       "name": "つきまとう悪夢",
-      "description": "<p class=\"feature\">While on the Ethereal Plane, the [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDream00000]{Dream}</em>, using the same spellcasting ability as Spellcasting. Only the [[lookup @name lowercase]]{monster} can serve as the spell's messenger, and the target must be a [[lookup @target.affects.type activity=4GGGVhvLSrHgHdb9]] the [[lookup @name lowercase]]{monster} can see [[lookup @target.affects.special activity=4GGGVhvLSrHgHdb9]]. The spell fails and is wasted if the target is under the effect of the <em>@UUID[Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr]{Protection from Evil and Good}</em> spell or within a <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicCircl]{Magic Circle}</em> spell.</p><p class=\"feature\">If the target takes damage from the <em>Dream</em> spell, the target's Hit Point maximum decreases by an amount equal to that damage. If the spell kills the target, its soul is trapped in the [[lookup @name lowercase]]{monster}'s soul bag, and the target can't be raised from the dead until its soul is released.</p>",
+      "description": "<p class=\"feature\">While on the Ethereal Plane, the [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDream00000]</em>, using the same spellcasting ability as Spellcasting. Only the [[lookup @name lowercase]]{monster} can serve as the spell's messenger, and the target must be a [[lookup @target.affects.type activity=4GGGVhvLSrHgHdb9]] the [[lookup @name lowercase]]{monster} can see [[lookup @target.affects.special activity=4GGGVhvLSrHgHdb9]]. The spell fails and is wasted if the target is under the effect of the <em>@UUID[Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr]</em> spell or within a <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicCircl]</em> spell.</p><p class=\"feature\">If the target takes damage from the <em>Dream</em> spell, the target's Hit Point maximum decreases by an amount equal to that damage. If the spell kills the target, its soul is trapped in the [[lookup @name lowercase]]{monster}'s soul bag, and the target can't be raised from the dead until its soul is released.</p>",
       "activities": {
         "4GGGVhvLSrHgHdb9": {
           "name": ""
@@ -2974,7 +2974,7 @@
     },
     "mmPhantasms00000": {
       "name": "身がわりの幻",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMirrorImag]{Mirror Image}</em> spell, requiring no spell components and using Wisdom as the spellcasting ability. The spell ends early if the [[lookup @name lowercase]]{monster} starts or ends its turn in Bright Light.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMirrorImag]</em> spell, requiring no spell components and using Wisdom as the spellcasting ability. The spell ends early if the [[lookup @name lowercase]]{monster} starts or ends its turn in Bright Light.</p>",
       "activities": {
         "4GBMAwbnCOrMQ4Gf": {
           "name": ""
@@ -3114,7 +3114,7 @@
     },
     "mmProtectiveMagi": {
       "name": "Protective Magic",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCounterspe]{Counterspell}</em> or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplShield0000]{Shield}</em> in response to the spell's trigger, using the same spellcasting ability as Spellcasting.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCounterspe]</em> or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplShield0000]</em> in response to the spell's trigger, using the same spellcasting ability as Spellcasting.</p>",
       "activities": {
         "Jc8kZLhCdTcbaImH": {
           "name": ""
@@ -3298,7 +3298,7 @@
     },
     "mmReadThoughts00": {
       "name": "思考読解",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectThou]{Detect Thoughts}</em>, requiring no spell components and using Charisma as the spellcasting ability (spell save DC [[lookup @abilities.cha.dc]]).</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectThou]</em>, requiring no spell components and using Charisma as the spellcasting ability (spell save DC [[lookup @abilities.cha.dc]]).</p>",
       "activities": {
         "pZvAlG6vpOmPZ3KP": {
           "name": ""
@@ -3331,7 +3331,7 @@
     },
     "mmReflectiveCara": {
       "name": "反射甲羅",
-      "description": "<p class=\"feature\">If the [[lookup @name lowercase]]{monster} is targeted by a <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi]{Magic Missile}</em> spell or a spell that requires a ranged attack roll, roll [[/r 1d6]].</p><p class=\"feature\">On a <strong>1–5</strong>, the [[lookup @name lowercase]]{monster} is unaffected.</p><p class=\"feature\">On a <strong>6</strong>, the [[lookup @name lowercase]]{monster} is unaffected and reflects the spell, turning the caster into the target.</p>",
+      "description": "<p class=\"feature\">If the [[lookup @name lowercase]]{monster} is targeted by a <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMagicMissi]</em> spell or a spell that requires a ranged attack roll, roll [[/r 1d6]].</p><p class=\"feature\">On a <strong>1–5</strong>, the [[lookup @name lowercase]]{monster} is unaffected.</p><p class=\"feature\">On a <strong>6</strong>, the [[lookup @name lowercase]]{monster} is unaffected and reflects the spell, turning the caster into the target.</p>",
       "activities": {
         "x2XgvljysagWUIK7": {
           "name": "Roll d6"
@@ -3582,7 +3582,7 @@
     },
     "mmSenseMagic0000": {
       "name": "魔法感知",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} senses magic within 120 feet of itself. This trait otherwise works like the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Detect Magic}</em> spell but isn't itself magical.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} senses magic within 120 feet of itself. This trait otherwise works like the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]</em> spell but isn't itself magical.</p>",
       "activities": {},
       "effects": {},
       "advancement": {}
@@ -3769,7 +3769,7 @@
     },
     "mmSlow0000000000": {
       "name": "スロー／減速",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplSlow000000]{Slow}</em> spell, requiring no spell components and using Constitution as the spellcasting ability (spell save DC [[lookup @attributes.spell.dc]]).</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplSlow000000]</em> spell, requiring no spell components and using Constitution as the spellcasting ability (spell save DC [[lookup @attributes.spell.dc]]).</p>",
       "activities": {
         "NJu26YkznURRXRCV": {
           "name": ""
@@ -3826,7 +3826,7 @@
     },
     "mmSonicBoom00000": {
       "name": "Sonic Boom",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses Spellcasting to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplShatter000]{Shatter}</em>. The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} uses Spellcasting to cast <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplShatter000]</em>. The [[lookup @name lowercase]]{monster} can't take this action again until the start of its next turn.</p>",
       "activities": {
         "ijIOufHOvI06vyN3": {
           "name": ""
@@ -3858,7 +3858,7 @@
     },
     "mmSpellcasting00": {
       "name": "呪文発動能力",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts one of the following spells, requiring no spell components and using Wisdom as the spellcasting ability (spell save DC [[lookup @attributes.spell.dc]]):</p><p class=\"feature-trait\"><strong>At Will:</strong> <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectEvil]{Detect Evil and Good}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]{Detect Magic}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectThou]{Detect Thoughts}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplShapechang]{Shapechange}</em> (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)</p><p class=\"feature-trait\"><strong>1/Day Each:</strong> <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCreateFood]{Create Food and Water}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDream00000]{Dream}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{Greater Restoration}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplScrying000]{Scrying}</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplSleep00000]{Sleep}</em></p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts one of the following spells, requiring no spell components and using Wisdom as the spellcasting ability (spell save DC [[lookup @attributes.spell.dc]]):</p><p class=\"feature-trait\"><strong>At Will:</strong> <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectEvil]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectMagi]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDetectThou]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplShapechang]</em> (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)</p><p class=\"feature-trait\"><strong>1/Day Each:</strong> <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCreateFood]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDream00000]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplScrying000]</em>, <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplSleep00000]</em></p>",
       "activities": {
         "3MkhXZwZstyLUC3q": {
           "name": ""
@@ -3887,7 +3887,7 @@
     },
     "mmSpiritualWeapo": {
       "name": "スピリチュアル・ウェポン／心霊武器",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplSpiritualW]{Spiritual Weapon}</em> spell, using the same spellcasting ability as Spellcasting.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} casts the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplSpiritualW]</em> spell, using the same spellcasting ability as Spellcasting.</p>",
       "activities": {
         "X8EhZV0KcZv64V4J": {
           "name": ""
@@ -4038,7 +4038,7 @@
     },
     "mmSuccubusForm00": {
       "name": "Succubus Form",
-      "description": "<p class=\"feature\">When the [[lookup @name lowercase]]{monster} finishes a Long Rest, it can shape-shift into a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]{Succubus}</strong>, using that stat block instead of this one. Any equipment it is wearing or carrying isn't transformed.</p>",
+      "description": "<p class=\"feature\">When the [[lookup @name lowercase]]{monster} finishes a Long Rest, it can shape-shift into a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]</strong>, using that stat block instead of this one. Any equipment it is wearing or carrying isn't transformed.</p>",
       "activities": {
         "t0iCIk7tfwvsOkXE": {
           "name": "Shape-Shift: Succubus"
@@ -4473,7 +4473,7 @@
     },
     "mmTrollSpawn0000": {
       "name": "Troll Spawn",
-      "description": "<p class=\"feature\">The limb uncannily has the same senses as a whole [[lookup @name lowercase]]{monster}. If the limb isn't destroyed within 24 hours, roll [[/r 1d12#On a 12, the limb turns into a troll]]{roll 1d12}. On a 12, the limb turns into a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmTroll000000000]{Troll}</strong>. Otherwise, the limb withers away.</p>",
+      "description": "<p class=\"feature\">The limb uncannily has the same senses as a whole [[lookup @name lowercase]]{monster}. If the limb isn't destroyed within 24 hours, roll [[/r 1d12#On a 12, the limb turns into a troll]]{roll 1d12}. On a 12, the limb turns into a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmTroll000000000]</strong>. Otherwise, the limb withers away.</p>",
       "activities": {
         "6Um1z9LMOVV2qdcS": {
           "name": "Troll"
@@ -4525,7 +4525,7 @@
     },
     "mmUnicornsBlessi": {
       "name": "Unicorn's Blessing",
-      "description": "<p>The [[lookup @name]]{monster} touches another creature with its horn and casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{Cure Wounds}</em> or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLesserRest]{Lesser Restoration}</em> on that creature, using the same spellcasting ability as Spellcasting.</p>",
+      "description": "<p>The [[lookup @name]]{monster} touches another creature with its horn and casts <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]</em> or <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplLesserRest]</em> on that creature, using the same spellcasting ability as Spellcasting.</p>",
       "activities": {
         "OghPbiZjhgIJ5llC": {
           "name": ""
@@ -4882,7 +4882,7 @@
     },
     "mmWishes00000000": {
       "name": "ウィッシズ（願い）",
-      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} has a [[/r 1d100cs&lt;31#Knows Wish on 1]]{30 percent} chance of knowing the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{Wish}</em> spell. If the [[lookup @name lowercase]]{monster} knows it, the [[lookup @name lowercase]]{monster} can cast it only on behalf of a non-genie creature who communicates a wish in a way the [[lookup @name lowercase]]{monster} can understand. If the [[lookup @name lowercase]]{monster} casts the spell for the creature, the [[lookup @name lowercase]]{monster} suffers none of the spell's stress. Once the [[lookup @name lowercase]]{monster} has cast it three times, the [[lookup @name lowercase]]{monster} can't do so again for 365 days.</p>",
+      "description": "<p class=\"feature\">The [[lookup @name lowercase]]{monster} has a [[/r 1d100cs&lt;31#Knows Wish on 1]]{30 percent} chance of knowing the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]</em> spell. If the [[lookup @name lowercase]]{monster} knows it, the [[lookup @name lowercase]]{monster} can cast it only on behalf of a non-genie creature who communicates a wish in a way the [[lookup @name lowercase]]{monster} can understand. If the [[lookup @name lowercase]]{monster} casts the spell for the creature, the [[lookup @name lowercase]]{monster} suffers none of the spell's stress. Once the [[lookup @name lowercase]]{monster} has cast it three times, the [[lookup @name lowercase]]{monster} can't do so again for 365 days.</p>",
       "activities": {
         "A8OOJwSm8E8QPzkX": {
           "name": "Cast Wish"
