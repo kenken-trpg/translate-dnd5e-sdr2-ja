@@ -19,7 +19,7 @@ Foundry VTT の **dnd5e** システム向け、公式 **D&D 5e SRD 5.2.x (2024 �
 
 実装はスペイン語版 [translate-dnd5e-sdr2-es](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-sdr2-es) を参考にした **Babele** 構成です。
 
-> **注意:** 現状の日本語本文はすべてプレースホルダー（`［仮］…` / `［日本語プレースホルダー］`）です。構造・ID・マッピング・マクロ保護の足場のみ用意しています。
+> **注意:** `monsterfeatures24` の名称は2014公式対訳表で一部補完済み（本文は未）。未ヒット条目・装備の一部区画などはプレースホルダーのまま。一括適用は `apply_srd2024_ja.py` / `apply_glossary_jp.py` を参照。Babele の `folders` は英語のまま、日本語フォルダ名は `lang/folders-ja.json`。
 
 ---
 
