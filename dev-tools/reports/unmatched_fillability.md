@@ -16,7 +16,7 @@ Based on `apply_srd2024_ja_report.json` unmatched IDs vs srd2024/PHB/DMG keys an
 
 | English | In PHB/DMG/SRD keys? | Glossary | Fill path |
 |---------|----------------------|----------|-----------|
-| Central / Left / Right Pouch | No | `pouch`→ポーチ only | Pattern/hand: 中央/左/右ポーチ（親バッグ部品） |
+| Central / Left / Right Pouch | No | `pouch`→ポーチ only | **英語維持**（パターン補完しない） |
 | Spell Scroll, Nth Level (1–9) | No | `Spell Scroll`→呪文の巻物 | **Done (v1.3.5):** `呪文の巻物（Nレベル）` |
 | Pipe of Smoke Monsters | (already JA in babel) | — | Done |
 
@@ -43,8 +43,9 @@ All sample-hero premades (`Akra`, `Quillathe`, …) and `Nothic`:
 
 Already Japanese names in babel (prior looser match). Current unmatched = no YAML name in index for truncated `mm*` ids. **Do not re-fill from unused DMG files.**
 
-## Recommended next fills (if desired)
+## Remaining English (by policy)
 
-1. Local pattern map for Spell Scroll levels + three Pouches (glossary-based).
-2. content24: match `mmMonsterManual1` via English-key catalog / page keys → `モンスターの使い方`.
-3. Leave hero biographies until a dedicated JA actor pack exists.
+1. Spell Scroll levels + How to Use a Monster: already filled via apply pipeline.
+2. Central / Left / Right Pouch: **keep English** (no invented pattern fill).
+3. Hero biographies / item blobs: **keep English** until a dedicated JA actor pack exists.
+4. `monsterfeatures24`: **keep English** until a matching JA source pack exists.

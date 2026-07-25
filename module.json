@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "compatibility": {
     "minimum": "13",
-    "verified": "13.351"
+    "verified": "14.365"
   },
   "languages": [
     {
@@ -26,7 +26,7 @@
         "manifest": "https://raw.githubusercontent.com/foundryvtt/dnd5e/master/system.json",
         "compatibility": {
           "minimum": "5.2.1",
-          "verified": "5.2.5"
+          "verified": "6.0.0"
         },
         "type": "system"
       }
@@ -61,14 +61,14 @@
   ],
   "authors": [
     {
-      "name": "mantanikenichi"
+      "name": "kenken-trpg"
     }
   ],
-  "url": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja",
-  "manifest": "https://raw.githubusercontent.com/mantanikenichi/translate-dnd5e-sdr2-ja/main/module.json",
-  "download": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja/releases/latest/download/translate-dnd5e-sdr2-ja.zip",
-  "bugs": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja/issues",
-  "readme": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja/blob/main/README.md",
-  "changelog": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja/releases",
-  "license": "https://github.com/mantanikenichi/translate-dnd5e-sdr2-ja/blob/main/LICENSE"
+  "url": "https://github.com/kenken-trpg/translate-dnd5e-sdr2-ja",
+  "manifest": "https://raw.githubusercontent.com/kenken-trpg/translate-dnd5e-sdr2-ja/main/module.json",
+  "download": "https://github.com/kenken-trpg/translate-dnd5e-sdr2-ja/releases/latest/download/translate-dnd5e-sdr2-ja.zip",
+  "bugs": "https://github.com/kenken-trpg/translate-dnd5e-sdr2-ja/issues",
+  "readme": "https://github.com/kenken-trpg/translate-dnd5e-sdr2-ja/blob/main/README.md",
+  "changelog": "https://github.com/kenken-trpg/translate-dnd5e-sdr2-ja/releases",
+  "license": "https://github.com/kenken-trpg/translate-dnd5e-sdr2-ja/blob/main/LICENSE"
 }

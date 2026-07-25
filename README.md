@@ -1,7 +1,7 @@
 # D&D 5e SRD 2024 – 日本語翻訳 (Babele)
 
-![Foundry v13](https://img.shields.io/badge/Foundry-v13-green)
-![dnd5e 5.2.x](https://img.shields.io/badge/dnd5e-5.2.x-blue)
+![Foundry v14](https://img.shields.io/badge/Foundry-v14-green)
+![dnd5e 6.0.0](https://img.shields.io/badge/dnd5e-6.0.0-blue)
 ![Babele Required](https://img.shields.io/badge/Babele-required-orange)
 
 ### 本モジュールは Wizards of the Coast とは無関係です。
@@ -21,12 +21,13 @@ Foundry VTT の **dnd5e** システム向け、公式 **D&D 5e SRD 5.2.x (2024 �
 
 > **注意:** SRD/PHB/DMG 由来の日本語を一括適用済み（`apply_srd2024_ja.py`）。Babele の `folders` は英語 identity のまま。`lang/folders-ja.json` は将来のフォルダ日本語表示用で、**現時点では module 未配線・UI には未反映**です。`@UUID[...]{…}` の非CJK カスタムラベルは apply 時に除去します。
 
-### monsterfeatures24 の方針（固定）
+### 英語維持の方針（固定）
 
-- **(a)** 現状は **英語のまま**（名称・本文とも）。SRD/PHB/DMG 側に `monsterfeatures24` 相当の JA パックが無いため一括適用対象外。
-- **(c)** 将来、対応する日本語ソースパックが用意できた時点で apply パイプラインに追加する（それまで無理に 2014 用語集だけで本文を作らない）。
+- **monsterfeatures24**: 名称・本文とも **英語のまま**。SRD/PHB/DMG 側に相当 JA パックが無いため一括適用対象外。将来ソースができたら apply に追加（2014 用語集だけで本文を作らない）。
+- **プレメイド英雄の biography / 所持品本文**: 表示名は日本語化済みでも、本文 blob は上流に無いので **英語のまま**。
+- **Central / Left / Right Pouch**: PHB/DMG に対応キーが無いため **英語のまま**（パターン補完で無理に埋めない）。
 
-未マッチの装備（Spell Scroll レベル別、バッグ内 Pouch など）は PHB/DMG 残り JSON にもキーが無く、用語集のパターン補完かローカル上書きが必要です。詳細は `dev-tools/reports/unmatched_fillability.md`。
+詳細は `dev-tools/reports/unmatched_fillability.md`。
 
 ---
 
@@ -46,28 +47,36 @@ Foundry VTT の **dnd5e** システム向け、公式 **D&D 5e SRD 5.2.x (2024 �
 
 ## 必要環境
 
-- Foundry VTT v13+
-- dnd5e SRD 5.2.x
-- [Babele](https://gitlab.com/riccisi/foundryvtt-babele)
+- Foundry VTT v13+（**verified: 14.365**）
+- dnd5e 5.2.1+（**verified: 6.0.0** / SRD 2024 `*24` packs）
+- [Babele](https://gitlab.com/riccisi/foundryvtt-babele) 2.7.5+
 
 ---
 
 ## インストール（開発）
 
-1. 本リポジトリを Foundry の `Data/modules/translate-dnd5e-sdr2-ja` に配置
+1. 本リポジトリを Foundry の `Data/modules/translate-dnd5e-sdr2-ja` へ **symlink**（コピーより推奨。編集が即反映される）
+
+```bash
+ln -sfn /path/to/translate-dnd5e-sdr2-ja \
+  "$HOME/Library/Application Support/FoundryVTT/Data/modules/translate-dnd5e-sdr2-ja"
+```
+
+モジュール追加・差し替え後は Foundry を再起動してパッケージ一覧を再スキャンする。
+
 2. モジュール一覧で有効化（**Babele** も有効）
 3. Foundry の言語を **日本語 (ja)** に設定
 4. Babele がコンペンディアムを差し替えることを確認
 
-### 実機スモーク（手動）
-
-エージェント環境からは Foundry UI を起動できないため、ローカルで以下を確認する。
+### 実機スモーク
 
 1. 世界を開き、言語 `ja` + Babele + 本モジュールが有効
 2. Compendium **Classes** から任意クラスを1つ開き、名前・特徴説明が日本語であること
 3. **Spells** から任意呪文を1つ開き、名前・本文・materials が破綻していないこと
-4. **Actors** からモンスター1体とプレメイド英雄1体を開き、名前／biography／埋め込みアイテム名を確認
+4. **Actors** からモンスター1体を開き、名前／埋め込み特徴が日本語であること（英雄 biography は英語維持で可）
 5. コンソールに Babele / converter の Traceback が無いこと
+
+ローカル実機（Foundry 14.365 / dnd5e 6.0.0）で上記を確認済み。
 
 品質ゲート（CLI）:
 
