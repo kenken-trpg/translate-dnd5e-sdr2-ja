@@ -1,0 +1,82 @@
+{
+  "script_version": "1.1.0",
+  "dnd5e_source": "/Users/mantanikenichi/mydevelop/dnd5e/packs/_source",
+  "srd2024": "/Users/mantanikenichi/mydevelop/srd2024",
+  "es_compendium": "/private/tmp/es-actors24.json",
+  "indexed_ids": 15523,
+  "packs": [
+    {
+      "pack": "actors24",
+      "restored": 12,
+      "before": 12,
+      "after": 0,
+      "miss_count": 0,
+      "miss_sample": []
+    },
+    {
+      "pack": "classes24",
+      "restored": 0,
+      "before": 0,
+      "after": 0,
+      "miss_count": 0,
+      "miss_sample": []
+    },
+    {
+      "pack": "content24",
+      "restored": 0,
+      "before": 0,
+      "after": 0,
+      "miss_count": 0,
+      "miss_sample": []
+    },
+    {
+      "pack": "equipment24",
+      "restored": 0,
+      "before": 0,
+      "after": 0,
+      "miss_count": 0,
+      "miss_sample": []
+    },
+    {
+      "pack": "feats24",
+      "restored": 0,
+      "before": 0,
+      "after": 0,
+      "miss_count": 0,
+      "miss_sample": []
+    },
+    {
+      "pack": "monsterfeatures24",
+      "restored": 0,
+      "before": 0,
+      "after": 0,
+      "miss_count": 0,
+      "miss_sample": []
+    },
+    {
+      "pack": "origins24",
+      "restored": 0,
+      "before": 0,
+      "after": 0,
+      "miss_count": 0,
+      "miss_sample": []
+    },
+    {
+      "pack": "spells24",
+      "restored": 0,
+      "before": 0,
+      "after": 0,
+      "miss_count": 0,
+      "miss_sample": []
+    },
+    {
+      "pack": "tables24",
+      "restored": 0,
+      "before": 0,
+      "after": 0,
+      "miss_count": 0,
+      "miss_sample": []
+    }
+  ],
+  "total_after": 0
+}

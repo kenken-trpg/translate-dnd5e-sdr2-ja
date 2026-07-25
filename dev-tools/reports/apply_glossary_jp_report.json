@@ -1,0 +1,645 @@
+{
+  "script_version": "1.0.0",
+  "glossary": "/Users/mantanikenichi/Downloads/DnD_Glossary_JP_utf8.txt",
+  "dnd5e_source": "/Users/mantanikenichi/mydevelop/dnd5e/packs/_source",
+  "glossary_rows": 17159,
+  "unique_en": 16706,
+  "packs": [
+    {
+      "pack": "actors24",
+      "entry_name_filled": 0,
+      "entry_name_miss_placeholder": 0,
+      "activity_name_filled": 0,
+      "effect_name_filled": 0,
+      "examples": [],
+      "miss_placeholders": []
+    },
+    {
+      "pack": "classes24",
+      "entry_name_filled": 0,
+      "entry_name_miss_placeholder": 0,
+      "activity_name_filled": 0,
+      "effect_name_filled": 0,
+      "examples": [],
+      "miss_placeholders": []
+    },
+    {
+      "pack": "content24",
+      "entry_name_filled": 0,
+      "entry_name_miss_placeholder": 1,
+      "activity_name_filled": 0,
+      "effect_name_filled": 0,
+      "examples": [],
+      "miss_placeholders": [
+        {
+          "id": "mmMonsterManual1",
+          "en": null
+        }
+      ]
+    },
+    {
+      "pack": "equipment24",
+      "entry_name_filled": 0,
+      "entry_name_miss_placeholder": 15,
+      "activity_name_filled": 0,
+      "effect_name_filled": 0,
+      "examples": [],
+      "miss_placeholders": [
+        {
+          "id": "dmgCentralPouch0",
+          "en": "Central Pouch"
+        },
+        {
+          "id": "dmgLeftPouch0000",
+          "en": "Left Pouch"
+        },
+        {
+          "id": "dmgLongCompartme",
+          "en": "Long Compartment"
+        },
+        {
+          "id": "dmgMidsizeCompar",
+          "en": "Midsize Compartment"
+        },
+        {
+          "id": "dmgRightPouch000",
+          "en": "Right Pouch"
+        },
+        {
+          "id": "dmgShortCompartm",
+          "en": "Short Compartment"
+        },
+        {
+          "id": "dmgSpellScroll1s",
+          "en": "Spell Scroll, 1st Level"
+        },
+        {
+          "id": "dmgSpellScroll2n",
+          "en": "Spell Scroll, 2nd Level"
+        },
+        {
+          "id": "dmgSpellScroll3r",
+          "en": "Spell Scroll, 3rd Level"
+        },
+        {
+          "id": "dmgSpellScroll4t",
+          "en": "Spell Scroll, 4th Level"
+        },
+        {
+          "id": "dmgSpellScroll5t",
+          "en": "Spell Scroll, 5th Level"
+        },
+        {
+          "id": "dmgSpellScroll6t",
+          "en": "Spell Scroll, 6th Level"
+        },
+        {
+          "id": "dmgSpellScroll7t",
+          "en": "Spell Scroll, 7th Level"
+        },
+        {
+          "id": "dmgSpellScroll8t",
+          "en": "Spell Scroll, 8th Level"
+        },
+        {
+          "id": "dmgSpellScroll9t",
+          "en": "Spell Scroll, 9th Level"
+        }
+      ]
+    },
+    {
+      "pack": "feats24",
+      "entry_name_filled": 0,
+      "entry_name_miss_placeholder": 0,
+      "activity_name_filled": 0,
+      "effect_name_filled": 0,
+      "examples": [],
+      "miss_placeholders": []
+    },
+    {
+      "pack": "monsterfeatures24",
+      "entry_name_filled": 0,
+      "entry_name_miss_placeholder": 189,
+      "activity_name_filled": 0,
+      "effect_name_filled": 0,
+      "examples": [],
+      "miss_placeholders": [
+        {
+          "id": "mmAbduct00000000",
+          "en": "Abduct"
+        },
+        {
+          "id": "mmAbyssalGlaive0",
+          "en": "Abyssal Glaive"
+        },
+        {
+          "id": "mmAdhesive000000",
+          "en": "Adhesive (Object Form Only)"
+        },
+        {
+          "id": "mmAgile000000000",
+          "en": "Agile"
+        },
+        {
+          "id": "mmAmphibious0000",
+          "en": "Amphibious"
+        },
+        {
+          "id": "mmAquaticCharge0",
+          "en": "Aquatic Charge"
+        },
+        {
+          "id": "mmArcaneBurst000",
+          "en": "Arcane Burst"
+        },
+        {
+          "id": "mmArcaneProwl000",
+          "en": "Arcane Prowl"
+        },
+        {
+          "id": "mmAttach00000000",
+          "en": "Attach"
+        },
+        {
+          "id": "mmAuraOfAuthorit",
+          "en": "Aura of Authority"
+        },
+        {
+          "id": "mmAversionToFire",
+          "en": "Aversion to Fire"
+        },
+        {
+          "id": "mmBalefulCommand",
+          "en": "Baleful Command"
+        },
+        {
+          "id": "mmBanish00000000",
+          "en": "Banish"
+        },
+        {
+          "id": "mmBeaks000000000",
+          "en": "Beaks"
+        },
+        {
+          "id": "mmBeguile0000000",
+          "en": "Beguile"
+        },
+        {
+          "id": "mmBladedArm00000",
+          "en": "Bladed Arm"
+        },
+        {
+          "id": "mmBlazingLight00",
+          "en": "Blazing Light"
+        },
+        {
+          "id": "mmBloodiedFrenzy",
+          "en": "Bloodied Frenzy"
+        },
+        {
+          "id": "mmBloodiedFury00",
+          "en": "Bloodied Fury"
+        },
+        {
+          "id": "mmBlurredForm000",
+          "en": "Blurred Form"
+        },
+        {
+          "id": "mmBoneBow0000000",
+          "en": "Bone Bow"
+        },
+        {
+          "id": "mmBoneCudgel0000",
+          "en": "Bone Cudgel"
+        },
+        {
+          "id": "mmBoulder0000000",
+          "en": "Boulder"
+        },
+        {
+          "id": "mmBoulderToss000",
+          "en": "Boulder Toss"
+        },
+        {
+          "id": "mmBubbleDash0000",
+          "en": "Bubble Dash"
+        },
+        {
+          "id": "mmBurn0000000000",
+          "en": "Burn"
+        },
+        {
+          "id": "mmBurningHammer0",
+          "en": "Burning Hammer"
+        },
+        {
+          "id": "mmBurstofIngenui",
+          "en": "Burst of Ingenuity"
+        },
+        {
+          "id": "mmCacophony00000",
+          "en": "Cacophony"
+        },
+        {
+          "id": "mmCaptainsCharm0",
+          "en": "Captain's Charm"
+        }
+      ]
+    },
+    {
+      "pack": "origins24",
+      "entry_name_filled": 0,
+      "entry_name_miss_placeholder": 0,
+      "activity_name_filled": 0,
+      "effect_name_filled": 0,
+      "examples": [],
+      "miss_placeholders": []
+    },
+    {
+      "pack": "spells24",
+      "entry_name_filled": 0,
+      "entry_name_miss_placeholder": 0,
+      "activity_name_filled": 0,
+      "effect_name_filled": 0,
+      "examples": [],
+      "miss_placeholders": []
+    },
+    {
+      "pack": "tables24",
+      "entry_name_filled": 0,
+      "entry_name_miss_placeholder": 0,
+      "activity_name_filled": 0,
+      "effect_name_filled": 0,
+      "examples": [],
+      "miss_placeholders": []
+    }
+  ],
+  "folders": {
+    "filled_this_run": 0,
+    "already": 68,
+    "miss": 87,
+    "filled": 0,
+    "filled_keys": [],
+    "miss_keys": [
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Conjurations"
+      },
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Conjured Elementals"
+      },
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Giant Insects"
+      },
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Level 1"
+      },
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Level 11"
+      },
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Level 17"
+      },
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Level 5"
+      },
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Otherworldly Steeds"
+      },
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Premades"
+      },
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Summon Templates"
+      },
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Swarm"
+      },
+      {
+        "pack": "dnd5e.actors24",
+        "en": "Vehicles"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Bard"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Circle of Land"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Cleric"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Draconic Sorcery"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Eldritch Invocation Options"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Fiend Patron"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Fighter"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Lore"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Metamagic Options"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Paladin"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Ranger"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Subclass Features"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Warlock"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Warrior of the Open Hand"
+      },
+      {
+        "pack": "dnd5e.classes24",
+        "en": "Wizard"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Ammunition"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Arcane Focus"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Armor"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Bags of Tricks"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Belts of Giant Strength"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Consumables"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Containers"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Druidic Focus"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Elemental Gems"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Feather Tokens"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Figurines"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Gaming Set"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Holy Symbol"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Horns of Valhalla"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Ioun Stones"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Magical"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Martial Melee"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Martial Ranged"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Musical Instrument"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Mysterious Deck Cards"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Other"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Potions"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Potions of Giant Strength"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Rings"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Rods"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Scrolls"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Simple Melee"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Simple Ranged"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Spell Scrolls"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Spellcasting Focuses"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Staff"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Supplemental"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Wands"
+      },
+      {
+        "pack": "dnd5e.equipment24",
+        "en": "Weapons"
+      },
+      {
+        "pack": "dnd5e.feats24",
+        "en": "Epic Boon Feats"
+      },
+      {
+        "pack": "dnd5e.feats24",
+        "en": "Fighting Style Feats"
+      },
+      {
+        "pack": "dnd5e.feats24",
+        "en": "General Feats"
+      },
+      {
+        "pack": "dnd5e.feats24",
+        "en": "Origin Feats"
+      },
+      {
+        "pack": "dnd5e.monsterfeatures24",
+        "en": "Actions"
+      },
+      {
+        "pack": "dnd5e.monsterfeatures24",
+        "en": "Attacks"
+      },
+      {
+        "pack": "dnd5e.monsterfeatures24",
+        "en": "Legendary Actions"
+      },
+      {
+        "pack": "dnd5e.monsterfeatures24",
+        "en": "Traits"
+      },
+      {
+        "pack": "dnd5e.origins24",
+        "en": "Dragonborn"
+      },
+      {
+        "pack": "dnd5e.origins24",
+        "en": "Dwarf"
+      },
+      {
+        "pack": "dnd5e.origins24",
+        "en": "Elf"
+      },
+      {
+        "pack": "dnd5e.origins24",
+        "en": "Gnome"
+      },
+      {
+        "pack": "dnd5e.origins24",
+        "en": "Species"
+      },
+      {
+        "pack": "dnd5e.origins24",
+        "en": "Tiefling"
+      },
+      {
+        "pack": "dnd5e.origins24",
+        "en": "Traits"
+      },
+      {
+        "pack": "dnd5e.spells24",
+        "en": "1st Level"
+      },
+      {
+        "pack": "dnd5e.spells24",
+        "en": "2nd Level"
+      },
+      {
+        "pack": "dnd5e.spells24",
+        "en": "3rd Level"
+      },
+      {
+        "pack": "dnd5e.spells24",
+        "en": "4th Level"
+      },
+      {
+        "pack": "dnd5e.spells24",
+        "en": "5th Level"
+      },
+      {
+        "pack": "dnd5e.spells24",
+        "en": "6th Level"
+      },
+      {
+        "pack": "dnd5e.spells24",
+        "en": "7th Level"
+      },
+      {
+        "pack": "dnd5e.spells24",
+        "en": "8th Level"
+      },
+      {
+        "pack": "dnd5e.spells24",
+        "en": "9th Level"
+      },
+      {
+        "pack": "dnd5e.spells24",
+        "en": "Cantrips"
+      },
+      {
+        "pack": "dnd5e.spells24",
+        "en": "Supplemental Items"
+      }
+    ]
+  },
+  "remaining_placeholder_names": {
+    "actors24": 0,
+    "classes24": 0,
+    "content24": 1,
+    "equipment24": 15,
+    "feats24": 0,
+    "monsterfeatures24": 189,
+    "origins24": 0,
+    "spells24": 0,
+    "tables24": 0
+  }
+}
