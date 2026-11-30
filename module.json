@@ -2,7 +2,7 @@
   "id": "translate-dnd5e-sdr2-ja",
   "title": "D&D 5e SRD 2024 Japanese Translation (Babele)",
   "description": "【dnd5ejaに統合済み】本モジュールのSRD 2024（dnd5e.*24）翻訳は「日本語化（DnD5版）」(dnd5eja) に統合されました。通常はdnd5ejaを使用してください。dnd5ejaと同時に有効化しないでください（*24の訳・パック名が二重に上書きされます）。 / Merged into dnd5eja. Use dnd5eja instead and do not enable both modules at the same time.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "compatibility": {
     "minimum": "13",
     "verified": "14.365"
