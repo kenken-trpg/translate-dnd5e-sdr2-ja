@@ -4,6 +4,14 @@
 ![dnd5e 6.0.0](https://img.shields.io/badge/dnd5e-6.0.0-blue)
 ![Babele Required](https://img.shields.io/badge/Babele-required-orange)
 
+> [!IMPORTANT]
+> **本モジュールの SRD 2024（`dnd5e.*24`）翻訳は [dnd5eja（日本語化（DnD5版））](https://github.com/BrotherSharper/dnd5eja) に統合済みです。**
+> dnd5eja の 6.x 対応（dnd5e 6.1.1 / Foundry VTT 14.367 以降）で `*24` 辞典が同梱されました（[`compendium/SRD-2024-NOTICE.txt`](https://github.com/BrotherSharper/dnd5eja/blob/master/compendium/SRD-2024-NOTICE.txt) にクレジットがあります）。
+>
+> - 通常の利用では **dnd5eja を使ってください**。本モジュールのインストールは不要です。
+> - **dnd5eja と本モジュールを同時に有効化しないでください。** `*24` の訳やパック名が二重に上書きされます。
+> - 本リポジトリは dnd5e 6.0.0 時点の翻訳ソース・開発ツールの参照用として残しています。
+
 ### 本モジュールは Wizards of the Coast とは無関係です。
 ### 非 SRD コンテンツは含みません。
 
